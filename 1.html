@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 1: Niat dan Keikhlasan — Hadis Arba'in | Ayu Annisa, S.Pd, Gr</title>
+<meta name="description" content="Materi Pertemuan 1 Hadis Arba'in: Hadis ke-1 Niat dan Keikhlasan — sanad, takhrij, syarh, tabel perbandingan, dalil, studi kasus, dan uji formatif.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --green-900:#0b3d2e; --green-800:#10523c; --green-700:#14663f; --green-600:#1a7a4a;
+    --green-100:#e8f5ee; --green-050:#f2f9f5; --gold:#c9a227; --gold-light:#e6c65a;
+    --ink:#1f2937; --muted:#5b6b60; --card:#ffffff; --line:#dce8e0;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Poppins',sans-serif;color:var(--ink);background:#f7faf8;line-height:1.75}
+  .ar{font-family:'Amiri',serif;direction:rtl;text-align:right}
+  .container{max-width:960px;margin:0 auto;padding:0 22px}
+  h1,h2,h3,h4{font-family:'Playfair Display',serif;color:var(--green-900)}
+  a{color:var(--green-700)}
+
+  /* NAV */
+  nav{position:sticky;top:0;z-index:50;background:rgba(11,61,46,.95);backdrop-filter:blur(8px);color:#fff}
+  .nav-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 22px;max-width:960px;margin:0 auto;flex-wrap:wrap}
+  .brand{font-family:'Playfair Display',serif;font-weight:700;font-size:1.05rem;color:#fff;text-decoration:none}
+  .brand span{color:var(--gold-light)}
+  .nav-links{display:flex;gap:18px;flex-wrap:wrap}
+  .nav-links a{color:#d9efe2;text-decoration:none;font-size:.85rem;font-weight:500}
+  .nav-links a:hover{color:var(--gold-light)}
+
+  /* HERO */
+  .hero{background:linear-gradient(135deg,var(--green-900),var(--green-700));color:#fff;padding:56px 0 46px;text-align:center}
+  .hero .badge{display:inline-block;background:var(--gold);color:#2c2300;font-weight:700;border-radius:999px;padding:6px 18px;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:16px}
+  .hero h1{color:#fff;font-size:2.1rem;line-height:1.2;margin-bottom:12px}
+  .hero p{color:#cfe6d8;max-width:640px;margin:0 auto 26px;font-weight:300}
+  .hero .ar-hadith{font-size:1.15rem;color:var(--gold-light);margin-bottom:18px}
+  .btn{display:inline-block;text-decoration:none;font-weight:600;border-radius:999px;padding:11px 24px;font-size:.88rem;transition:.2s;margin:4px}
+  .btn-gold{background:var(--gold);color:#2c2300}
+  .btn-gold:hover{background:var(--gold-light);transform:translateY(-2px)}
+  .btn-ghost{border:1.5px solid rgba(255,255,255,.5);color:#fff}
+  .btn-ghost:hover{border-color:var(--gold-light);color:var(--gold-light)}
+
+  /* SECTIONS */
+  section.block{padding:44px 0;border-bottom:1px solid var(--line)}
+  section.block h2{font-size:1.55rem;margin-bottom:18px;padding-bottom:8px;border-bottom:3px solid var(--gold)}
+  section.block h3{font-size:1.2rem;margin:26px 0 12px;color:var(--green-800)}
+  section.block h4{font-size:1.02rem;margin:18px 0 8px;color:var(--green-800)}
+  section.block p{margin-bottom:14px;color:#374151}
+  ul,ol{margin:0 0 14px 22px;color:#374151}
+  li{margin-bottom:6px}
+
+  .hadith-card{background:var(--green-050);border:1px solid var(--line);border-left:5px solid var(--gold);border-radius:12px;padding:26px;margin:22px 0}
+  .hadith-card .ar{font-size:1.35rem;line-height:2.1;color:var(--green-900);margin-bottom:12px}
+  .hadith-card .tr{font-style:italic;color:#374151;margin-bottom:10px}
+  .hadith-card .src{font-size:.8rem;color:var(--muted);font-weight:600}
+  .ayat{background:#fdf8e7;border:1px solid #ecd9a0;border-left:5px solid var(--gold);border-radius:12px;padding:20px 26px;margin:18px 0}
+  .ayat .ar{font-size:1.3rem;line-height:2.1;margin-bottom:8px}
+  .ayat .tr{font-style:italic;font-size:.92rem}
+  .ayat .ref{font-size:.8rem;color:var(--green-800);font-weight:600;margin-top:6px}
+
+  .box{border-radius:12px;padding:20px 24px;margin:20px 0;font-size:.92rem}
+  .box h4{margin-top:0}
+  .box.kunci{background:var(--green-100);border:1px solid #c8e6d4}
+  .box.kasus{background:#fff;border:1px solid var(--line);border-left:5px solid var(--green-600)}
+  .box.refleksi{background:#eef7ff;border:1px solid #cfe6f7;border-left:5px solid #2f80c3}
+  .box.tips{background:#f3fff0;border:1px solid #cdecc6;border-left:5px solid #2f9e44}
+  .box.waspada{background:#fff5f5;border:1px solid #f3d1d1;border-left:5px solid #d64545}
+  .box.teori{background:#f8f6ff;border:1px solid #e2dcf5;border-left:5px solid #7048e8}
+
+  .video{background:linear-gradient(135deg,#0b3d2e,#14663f);color:#fff;border-radius:14px;padding:26px;text-align:center;margin:24px 0}
+  .video h4{color:var(--gold-light);margin-bottom:6px}
+  .video p{color:#cfe6d8;font-size:.88rem;margin-bottom:14px}
+  .video .play{display:inline-block;background:rgba(255,255,255,.12);border:1px solid rgba(230,198,90,.4);border-radius:10px;padding:14px 26px;font-size:.9rem}
+  .video small{display:block;margin-top:10px;color:#9fc7b2;font-size:.75rem}
+
+  table.cmp{width:100%;border-collapse:collapse;margin:18px 0;font-size:.86rem;background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 4px 14px rgba(11,61,46,.07)}
+  table.cmp th{background:var(--green-800);color:#fff;text-align:left;padding:11px 14px;font-weight:600}
+  table.cmp td{padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+  table.cmp tr:nth-child(even) td{background:var(--green-050)}
+  table.cmp tr:last-child td{border-bottom:none}
+  .table-wrap{overflow-x:auto}
+
+  .nav-foot{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:34px 0}
+  .nav-foot a{text-decoration:none;font-weight:600;font-size:.88rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:10px 20px;color:var(--green-800)}
+  .nav-foot a:hover{background:var(--green-100)}
+
+  /* FORM UJI */
+  .uji{background:var(--green-900);padding:56px 0}
+  .uji-head{text-align:center;color:#fff;margin-bottom:30px}
+  .uji-head h2{color:#fff;font-size:1.7rem;margin-bottom:8px}
+  .uji-head p{color:#cfe6d8;font-size:.9rem}
+  .uji-card{background:#fff;border-radius:16px;padding:30px;box-shadow:0 20px 50px rgba(0,0,0,.3)}
+  .tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+  .tab{flex:1;min-width:180px;border:1px solid var(--line);border-radius:10px;padding:12px;text-align:center;font-size:.82rem;font-weight:600;color:var(--green-800);background:var(--green-050)}
+  fieldset{border:1px solid var(--line);border-radius:12px;padding:20px;margin-bottom:22px}
+  legend{font-weight:700;color:var(--green-800);padding:0 10px;font-size:.95rem}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  label.f{display:block;font-size:.82rem;font-weight:600;color:var(--green-900);margin-bottom:14px}
+  label.f span{color:#d64545}
+  input[type=text],input[type=email],input[type=date],select,textarea{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:8px;font-family:'Poppins',sans-serif;font-size:.88rem;margin-top:5px;background:#fbfdfc}
+  textarea{min-height:88px;resize:vertical}
+  input:focus,select:focus,textarea:focus{outline:2px solid var(--gold-light);border-color:var(--gold)}
+  .q{margin-bottom:16px;padding-bottom:14px;border-bottom:1px dashed var(--line)}
+  .q:last-child{border-bottom:none}
+  .q p{font-weight:600;font-size:.9rem;color:var(--green-900);margin-bottom:8px}
+  .opt{display:block;font-weight:400;font-size:.87rem;color:#374151;padding:6px 10px;border-radius:8px;cursor:pointer}
+  .opt:hover{background:var(--green-050)}
+  .opt input{margin-right:8px;accent-color:var(--green-700)}
+  .warn{display:none;background:#fff5f5;border:1px solid #f3d1d1;color:#b02a2a;border-radius:8px;padding:10px 14px;font-size:.82rem;font-weight:600;margin-bottom:14px}
+  .warn.show{display:block}
+  .btns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:8px}
+  .btns button{border:none;cursor:pointer;font-family:'Poppins',sans-serif;font-weight:600;font-size:.85rem;border-radius:999px;padding:12px 22px;transition:.2s}
+  .b-send{background:var(--gold);color:#2c2300}
+  .b-send:hover{background:var(--gold-light)}
+  .b-alt{background:var(--green-700);color:#fff}
+  .b-alt:hover{background:var(--green-600)}
+  .b-reset{background:#e5e7eb;color:#374151}
+  .b-reset:hover{background:#d1d5db}
+  .result{display:none;margin-top:22px;background:var(--green-050);border:2px solid var(--gold);border-radius:14px;padding:24px;text-align:center}
+  .result.show{display:block}
+  .result .big{font-size:3rem;font-weight:800;color:var(--green-800);font-family:'Playfair Display',serif}
+  .result .line{font-size:.95rem;color:var(--green-900);font-weight:600}
+  .result .note{font-size:.82rem;color:var(--muted);margin-top:8px}
+  .status{margin-top:12px;font-weight:600;font-size:.88rem}
+  .status.ok{color:#2f9e44}.status.err{color:#d64545}
+  .foot-note{text-align:center;color:#9fc7b2;font-size:.8rem;margin-top:22px}
+
+  @media(max-width:760px){
+    .grid2{grid-template-columns:1fr}
+    .hero h1{font-size:1.6rem}
+    .hadith-card .ar{font-size:1.15rem}
+  }
+</style>
+</head>
+<body id="top">
+
+<!-- ================= NAV ================= -->
+<nav>
+  <div class="nav-in">
+    <a class="brand" href="index.html">📗 Hadis <span>Arba'in</span> — Ayu Annisa</a>
+    <div class="nav-links">
+      <a href="index.html">Beranda</a>
+      <a href="index.html#about">Tentang</a>
+      <a href="index.html#toc">Daftar Pertemuan</a>
+      <a href="index.html#author">Penulis</a>
+      <a href="respon-pembaca.html" target="_blank" rel="noopener">Respon Pembaca</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ================= HERO ================= -->
+<header class="hero">
+  <div class="container">
+    <span class="badge">Pertemuan 1 • Hadis ke-1</span>
+    <h1>Niat dan Keikhlasan</h1>
+    <p class="ar-hadith ar">إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى</p>
+    <p>Memahami hadis pertama Arba'in — poros seluruh amal. Mengapa niat menjadi penentu nilai sebuah perbuatan, bagaimana ikhlas menjaga amal dari riya', serta cara menerapkannya dalam belajar dan hidup sehari-hari.</p>
+    <a class="btn btn-ghost" href="index.html#toc">← Kembali ke Daftar Pertemuan</a>
+    <a class="btn btn-gold" href="#pendahuluan">Mulai Membaca</a>
+    <a class="btn btn-ghost" href="2.html">Pertemuan Berikutnya →</a>
+  </div>
+</header>
+
+<!-- ================= PENDAHULUAN ================= -->
+<section class="block" id="pendahuluan">
+  <div class="container">
+    <h2>Pendahuluan</h2>
+    <p>Hadis <b>"Innamal a'malu binniyyat"</b> (Sesungguhnya setiap amal bergantung pada niatnya) adalah hadis pertama yang dibuka oleh Imam An-Nawawi dalam kitabnya <i>Al-Arba'in An-Nawawiyyah</i>, sekaligus hadis pembuka Imam Al-Bukhari dalam <i>Shahih</i>-nya. Bukan tanpa alasan: para ulama menilai hadis ini sebagai <b>seperempat ilmu</b> — bahkan sebagian menyebutnya sepertiga ilmu — karena amal manusia terdiri dari niat, ucapan, dan perbuatan, sedangkan niat adalah ruh dan penentu nilai ketiganya.</p>
+    <p>Amirul Mukminin <b>Umar bin Al-Khattab radhiyallahu 'anhu</b> menyampaikan bahwa ia <i>mendengar langsung</i> Rasulullah ﷺ bersabda di atas mimbar: <i>"Sesungguhnya setiap amal tergantung niatnya, dan setiap orang akan mendapatkan sesuai apa yang ia niatkan. Barangsiapa hijrahnya kepada dunia yang ia peroleh atau kepada wanita yang ia nikahi, maka hijrahnya kepada apa yang ia tuju."</i> (HR. Al-Bukhari no. 1 dan Muslim no. 1907).</p>
+    <p>Imam Ahmad bin Hanbal berkata: <i>"Pokok-pokok Islam berdiri di atas tiga hadis: hadis Bismillah (setiap perkara), hadis 'man abdatsa' (menolak amalan baru), dan hadis 'innamal a'malu binniyyat'."</i> Artinya, sekecil apa pun amal — belajar, mengajar, makan, bahkan bernapas — nilainya di sisi Allah ditentukan oleh niat yang menyertainya.</p>
+    <p>Dalam konteks kehidupan pelajar dan guru, hadis ini menjawab persoalan mendasar: mengapa dua orang yang mengerjakan hal yang sama persis bisa bernilai sangat berbeda di sisi Allah. Mengapa ada siswa yang rajin namun hampa, dan ada yang sederhana namun bercahaya. Bab ini menguraikan jawaban tersebut secara lengkap: sanad, makna, hukum, teori para ulama, hingga latihan penerapannya.</p>
+
+    <div class="video">
+      <h4>🎥 Video: Kedudukan Hadis Niat dalam Arba'in Nawawiyyah</h4>
+      <p>Simak penjelasan mengapa Imam An-Nawawi membuka kitabnya dengan hadis niat, dan kisah di balik turunnya hadis ini.</p>
+      <div class="play">▶️ [Sisipkan tautan/embed video YouTube di sini]</div>
+      <small>Sumber: Youtube / Kanal Kajian Hadis — SMP IT ABI Center</small>
+    </div>
+
+    <div class="box kunci">
+      <h4>🔑 Konsep Kunci</h4>
+      <ul>
+        <li><b>Niat (لنية):</b> secara bahasa berarti <i>al-qashd</i> (kehendak) dan <i>al-'azm</i> (tekad). Secara istilah: <b>kehendak hati untuk melakukan suatu amal, disertai tekad melaksanakannya, karena mencari ridha Allah.</b></li>
+        <li><b>Ikhlas (لإخلاص):</b> membersihkan amal dari segala noda yang merusaknya — menjadikan amal semata-mata untuk Allah, bukan untuk makhluk.</li>
+        <li><b>Perbedaan niat dengan angan-angan:</b> niat disertai tekad (<i>'azm</i>) untuk melaksanakan; angan-angan hanya keinginan tanpa tekad. Orang yang berniat baik namun belum mampu mengerjakan tetap dicatat pahalanya; orang yang berangan-angan tanpa tekad tidak.</li>
+        <li><b>Kaidah:</b> <i>"Niat adalah penentu sah/tidaknya amal, dan ikhlas adalah penentu diterima/tidaknya amal."</i></li>
+      </ul>
+    </div>
+
+    <div class="box kasus">
+      <h4>📖 Studi Kasus 1: Dua Siswa, Satu Kotak Infaq</h4>
+      <p>Dua siswa memasukkan uang dengan jumlah sama ke kotak infaq sekolah. Siswa A melakukannya sambil memastikan teman-temannya melihat dan menyebut nominalnya keras-keras. Siswa B melakukannya diam-diam di luar jam pelajaran, tanpa seorang pun tahu.</p>
+      <p><b>Pembelajaran:</b> Secara lahiriah keduanya sama — infaq Rp10.000. Secara timbangan akhirat, keduanya berbeda langit. Amal adalah jasad, niat adalah ruhnya. Jasad tanpa ruh hanyalah raga kosong; amal tanpa ikhlas hanyalah gerakan tanpa nilai.</p>
+    </div>
+
+    <div class="box refleksi">
+      <h4>💭 Refleksi untuk Pendidik & Pelajar Indonesia</h4>
+      <p>Di sekolah, siswa sering belajar demi nilai, peringkat, atau pujian — bukan demi ilmu dan ridha Allah. Guru pun rentan: mengajar demi jabatan, bukan demi dakwah. Hadis niat mengajak kita <b>meluruskan kompas</b> sebelum menambah kecepatan. Kebiasaan sederhana yang bisa dimulai: membuka setiap pelajaran dengan <i>ta'awudz, basmalah</i>, dan niat dalam hati — <i>"Ya Allah, aku belajar ini sebagai ibadah, agar bermanfaat bagi diriku dan umat-Mu."</i> Niat yang dilatih setiap hari akan menjadi karakter, bukan sekadar ritual.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 1.1 SANAD & TAKHRIJ ================= -->
+<section class="block" id="sub11">
+  <div class="container">
+    <h2>1.1 Sanad, Takhrij, dan Kedudukan Hadis</h2>
+    <h3>1.1.1 Teks Hadis dan Terjemah</h3>
+    <div class="hadith-card">
+      <p class="ar">عَنْ أَمِيرِ الْمُؤْمِنِينَ أَبِي حَفْصٍ عُمَرَ بْنِ الْخَطَّابِ رَضِيَ اللهُ عَنْهُ قَالَ: سَمِعْتُ رَسُولَ اللهِ ﷺ يَقُولُ: «إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا أَوْ إِلَى امْرَأَةٍ يَنْكِحُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ»</p>
+      <p class="tr">Dari Amirul Mukminin, Abu Hafs Umar bin Al-Khattab radhiyallahu 'anhu, ia berkata: Aku mendengar Rasulullah ﷺ bersabda: <i>"Sesungguhnya setiap amal tergantung pada niatnya, dan sesungguhnya setiap orang akan mendapatkan sesuai dengan apa yang ia niatkan. Barangsiapa yang hijrahnya kepada dunia yang ingin diraihnya atau kepada wanita yang ingin dinikahinya, maka hijrahnya kepada apa yang ia niatkan itu."</i></p>
+      <p class="src">HR. Al-Bukhari (no. 1) dan Muslim (no. 1907) — muttafaqun 'alaih</p>
+    </div>
+
+    <h3>1.1.2 Rantai Periwayatan (Sanad)</h3>
+    <p>Hadis ini memiliki sanad yang sangat masyhur namun sekaligus unik — termasuk hadis <i>gharib</i> dalam Shahihain, karena di setiap tingkatan sanadnya hanya diriwayatkan oleh <b>satu perawi</b>:</p>
+    <ol>
+      <li>Rasulullah ﷺ bersabda di atas mimbar.</li>
+      <li>Umar bin Al-Khattab radhiyallahu 'anhu mendengarnya langsung.</li>
+      <li>'Alqamah bin Waqqash Al-Laitsi mendengar dari Umar saat Umar berkhutbah di atas mimbar (saat menjadi khalifah).</li>
+      <li>Muhammad bin Ibrahim At-Taimi mendengar dari 'Alqamah.</li>
+      <li>Yahya bin Sa'id Al-Anshari mendengar dari Muhammad bin Ibrahim, dan menyampaikannya di Madinah — di majelis itulah Sufyan bin 'Uyainah meriwayatkannya, dan hadis ini menjadi pembuka Shahih Al-Bukhari.</li>
+    </ol>
+    <p>Keunikan ini menunjukkan kehati-hatian para ulama: hadis yang hanya lewat satu jalur di setiap tingkatan tetap diterima karena perawinya tsiqah (terpercaya) dan sanadnya bersambung — sekaligus menjadi pelajaran bahwa <b>ilmu dijaga oleh Allah melalui orang-orang yang amanah</b>.</p>
+
+    <h3>1.1.3 Tabel Takhrij Hadis</h3>
+    <div class="table-wrap">
+    <table class="cmp">
+      <tr><th>Kitab</th><th>Nomor</th><th>Bab / Keterangan</th></tr>
+      <tr><td>Shahih Al-Bukhari</td><td>1</td><td>Kitab Bad'ul Wahyi — hadis pertama setelah muqaddimah</td></tr>
+      <tr><td>Shahih Muslim</td><td>1907</td><td>Kitab Al-Imarah, bab "Makruh berperang tanpa izin imam"</td></tr>
+      <tr><td>Sunan Abi Dawud</td><td>2201</td><td>Kitab Al-Imarah</td></tr>
+      <tr><td>Sunan At-Tirmidzi</td><td>1647</td><td>Kitab Sifat Al-Qiyamah — dinilai hasan shahih</td></tr>
+      <tr><td>Sunan An-Nasa'i</td><td>75</td><td>Kitab Al-Ghusl (sebagai pengantar bersuci)</td></tr>
+      <tr><td>Sunan Ibnu Majah</td><td>4224</td><td>Kitab Az-Zuhd</td></tr>
+    </table>
+    </div>
+
+    <h3>1.1.4 Mengapa Hadis Ini Ditempatkan di Awal?</h3>
+    <p>Imam Ibnu Hajar Al-'Asqalani dalam <i>Fathul Bari</i> menjelaskan bahwa Al-Bukhari meletakkan hadis niat di awal kitabnya sebagai isyarat bahwa <b>setiap ilmu dan amal yang ingin bermanfaat harus dimulai dengan meluruskan niat</b> — ilmu tanpa ikhlas bagai benih tanpa tanah, tak akan tumbuh. Imam An-Nawawi meneladani langkah yang sama dalam Arba'in-nya, dan para ulama menyebutnya sebagai <i>"kaidah seluruh perkara."</i></p>
+
+    <div class="box teori">
+      <h4>📚 Referensi Teoretis</h4>
+      <ul>
+        <li>Ibnu Hajar Al-'Asqalani, <i>Fathul Bari</i>, syarh hadis no. 1.</li>
+        <li>Ibnu Rajab Al-Hanbali, <i>Jami'ul 'Ulum wal Hikam</i>, Hadis ke-1: "Niat adalah penimbang amal; barangsiapa niatnya baik, baiklah amalnya."</li>
+        <li>Al-Bukhari, <i>Shahih Al-Bukhari</i>, Kitab Bad'ul Wahyi.</li>
+        <li>Al-Mubarakfuri, <i>Tuhfatul Ahwadzi</i>, syarh Sunan At-Tirmidzi.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 1.2 MAKNA ================= -->
+<section class="block" id="sub12">
+  <div class="container">
+    <h2>1.2 Kosa Kata dan Makna Kandungan Hadis</h2>
+    <h3>1.2.1 "Innama" — Pembatasan (Hasr)</h3>
+    <p>Partikel <i>innama</i> dalam bahasa Arab berfungsi membatasi (<i>hashr</i>). Sebagian ulama memahaminya secara hakiki: amal yang <b>sempurna nilainya</b> hanyalah yang disertai niat; sebagian memahaminya secara majazi: amal tidak <b>bernilai syar'i</b> tanpa niat. Inilah mengapa ibadah tanpa niat — seperti wudhu tanpa maksud mengangkat hadas — tidak sah menurut jumhur ulama.</p>
+
+    <h3>1.2.2 Huruf "Ba" pada "Binniyyat": Perdebatan Ulama</h3>
+    <div class="table-wrap">
+    <table class="cmp">
+      <tr><th>Pendapat</th><th>Makna Huruf "Ba"</th><th>Implikasi Hukum</th><th>Penganut</th></tr>
+      <tr><td>1</td><td><i>Muqabalah</i> (ganti/timbal balik)</td><td>Amal ditukar dengan niatnya — nilai amal sesuai niatnya</td><td>Sebagian besar ulama ushul</td></tr>
+      <tr><td>2</td><td><i>Mulabat</i> (menyertai)</td><td>Niat harus menyertai awal amal (tidak boleh terpisah)</td><td>Ulama yang mensyaratkan niat bersamaan dengan takbiratul ihram</td></tr>
+      <tr><td>3</td><td><i>Ma'iyyah</i> (beserta)</td><td>Amal hanya sah bila disertai niat, di mana pun tempatnya</td><td>Sebagian Malikiyah</td></tr>
+    </table>
+    </div>
+
+    <h3>1.2.3 Tiga Bagian Hadis, Tiga Pelajaran</h3>
+    <ul>
+      <li><b>"Innamal a'malu binniyyat"</b> → sahnya amal bergantung niat. Niat adalah syarat (menurut jumhur) bagi ibadah seperti wudhu, shalat, puasa, dan haji.</li>
+      <li><b>"Wa innama likulli imri'in ma nawa"</b> → nilai pahala bergantung isi niat. Inilah pintu ikhlas: yang diterima hanyalah yang ditujukan kepada Allah.</li>
+      <li><b>"Faman kanat hijratuhu..."</b> → niat yang salah bisa menggugurkan amal besar sekalipun. Hijrah — amal mulia — menjadi "hijrah kepada wanita" bila motivasinya bukan Allah.</li>
+    </ul>
+
+    <div class="box kuncii box kunci">
+      <h4>📖 Studi Kasus 2: Hijrah yang Berubah Nilai (Asbabul Wurud)</h4>
+      <p>Diriwayatkan bahwa seorang lelaki hendak berhijrah dari Makkah ke Madinah demi menikahi wanita bernama <b>Ummu Qais</b>. Orang-orang pun menyebutnya <i>"Muhajir Ummu Qais"</i>. Maka turunlah bagian akhir hadis ini sebagai peringatan: tujuan yang salah dapat mengubah amal tertinggi menjadi sekadar urusan duniawi.</p>
+      <p><b>Pembelajaran:</b> Bukan hanya bentuk amal yang dinilai, tetapi <b>arah hati</b> di baliknya. Shalat, sedekah, bahkan menuntut ilmu — semuanya bisa "berubah alamat" mengikuti niatnya.</p>
+    </div>
+
+    <h3>1.2.4 Dalil Pendukung dari Al-Qur'an</h3>
+    <div class="ayat">
+      <p class="ar">وَمَا أُمِرُوا إِلَّا لِيَعْبُدُوا اللَّهَ مُخْلِصِينَ لَهُ الدِّينَ حُنَفَاءَ وَيُقِيمُوا الصَّلَاةَ وَيُؤْتُوا الزَّكَاةَ وَذَلِكَ دِينُ الْقَيِّمَةِ</p>
+      <p class="tr">"Padahal mereka tidak disuruh kecuali supaya menyembah Allah dengan memurnikan ketaatan kepada-Nya (ikhlas) dalam (menjalankan) agama yang lurus, dan supaya mereka mendirikan shalat dan menunaikan zakat; dan yang demikian itulah agama yang lurus."</p>
+      <p class="ref">QS. Al-Bayyinah [98]: 5</p>
+    </div>
+    <div class="ayat">
+      <p class="ar">قُلْ إِنَّ صَلَاتِي وَنُسُكِي وَمَحْيَايَ وَمَمَاتِي لِلَّهِ رَبِّ الْعَالَمِينَ ۝ لَا شَرِيكَ لَهُ وَبِذَلِكَ أُمِرْتُ وَأَنَا أَوَّلُ الْمُسْلِمِينَ</p>
+      <p class="tr">"Katakanlah: sesungguhnya shalatku, ibadatku, hidupku dan matiku hanyalah untuk Allah, Tuhan semesta alam. Tiada sekutu bagi-Nya; dan demikian itulah yang diperintahkan kepadaku dan aku adalah orang yang pertama-tama menyerahkan diri (kepada Allah)."</p>
+      <p class="ref">QS. Al-An'am [6]: 162–163</p>
+    </div>
+    <div class="ayat">
+      <p class="ar">قُلْ إِنَّمَا أَنَا بَشَرٌ مِثْلُكُمْ يُوحَىٰ إِلَيَّ أَنَّمَا إِلَٰهُكُمْ إِلَٰهٌ وَاحِدٌ ۖ فَمَنْ يَرْجُو لِقَاءَ رَبِّهِ فَلْيَعْمَلْ عَمَلًا صَالِحًا وَلَا يُشْرِكْ بِعِبَادَةِ رَبِّهِ أَحَدًا</p>
+      <p class="tr">"Barangsiapa mengharap perjumpaan dengan Tuhannya, maka hendaklah ia mengerjakan amal yang saleh dan janganlah ia mempersekutukan seorang pun dalam beribadah kepada Tuhannya."</p>
+      <p class="ref">QS. Al-Kahfi [18]: 110 — dua syarat amal diterima: <b>shalih</b> (sesuai sunnah) dan <b>ikhlas</b> (karena Allah)</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 1.3 RUKUN & SYARAT ================= -->
+<section class="block" id="sub13">
+  <div class="container">
+    <h2>1.3 Rukun, Tempat, dan Hukum Melafazkan Niat</h2>
+    <h3>1.3.1 Rukun Niat</h3>
+    <ol>
+      <li><b>Al-'ilm (mengetahui)</b> — mengetahui amal apa yang akan dikerjakan (misal: niat shalat Dzuhur, bukan Ashar).</li>
+      <li><b>Al-qashd (menghendaki)</b> — menghendaki amal tersebut secara khusus, bukan sekadar terlintas.</li>
+      <li><b>Al-'azm (tekad)</b> — menetapkan hati untuk melaksanakannya tanpa ragu.</li>
+    </ol>
+    <p><b>Contoh konkret:</b> Saat berwudhu, cukup terlintas dalam hati dengan tekad: <i>"Aku niat berwudhu untuk shalat, mengangkat hadas, karena Allah Ta'ala."</i> Tidak disyaratkan diucapkan, tidak pula harus teringat seluruh rinciannya.</p>
+
+    <h3>1.3.2 Tempat Niat: Hati, Bukan Lisan</h3>
+    <p>Jumhur ulama sepakat bahwa <b>tempat niat adalah hati</b>. Rasulullah ﷺ dan para sahabat tidak pernah mengajarkan lafaz niat tertentu seperti <i>"Nawaitu..."</i> untuk shalat atau wudhu. Namun, para ulama berbeda pendapat tentang hukum <b>melafazkan niat dengan lisan</b> (talaffuzh) sebagai bantuan hati:</p>
+    <div class="table-wrap">
+    <table class="cmp">
+      <tr><th>Mazhab</th><th>Hukum Talaffuzh</th><th>Argumen</th></tr>
+      <tr><td>Hanafiyah</td><td>Disunnahkan (membantu)</td><td>Yang diucapkan lebih mendekatkan hadirnya niat di hati.</td></tr>
+      <tr><td>Malikiyah</td><td>Tidak disunnahkan</td><td>Tidak ada dalil dari Nabi ﷺ; cukup niat hati.</td></tr>
+      <tr><td>Syafi'iyah</td><td>Disunnahkan (membantu)</td><td>Yang diucapkan lebih mendekatkan hadirnya niat di hati.</td></tr>
+      <tr><td>Hanabilah</td><td>Tidak disunnahkan (bid'ah menurut Ibnu Rajab)</td><td>Termasuk ibadah yang tidak ada tuntunannya.</td></tr>
+    </table>
+    </div>
+    <p><b>Sikap kita:</b> menghormati perbedaan ini tanpa saling menyalahkan, sambil menegaskan bahwa <b>yang sah dan menentukan tetaplah niat hati</b> — talaffuzh hanyalah alat bantu bagi yang membutuhkannya.</p>
+
+    <div class="box waspada">
+      <h4>⚠️ Kesalahan yang Sering Terjadi</h4>
+      <ul>
+        <li>Mengira niat <b>harus dilafazkan</b> dengan bahasa Arab tertentu, padahal tempatnya di hati.</li>
+        <li>Mengira <b>niat baik saja sudah cukup</b> — padahal amal diterima bila ikhlas <i>dan</i> sesuai tuntunan (mutaba'ah). Keduanya seperti dua sisi mata uang.</li>
+        <li>Mengira ikhlas berarti <b>menyembunyikan semua amal</b> — padahal mempublikasikan amal yang bisa menginspirasi orang lain (seperti sedekah yang disebut Al-Qur'an dengan "menampakkan") justru terpuji bila aman dari riya'.</li>
+        <li>Menunda niat "nanti saja saat sudah mulai", padahal niat bisa diperbarui di setiap fase amal.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 1.4 FUNGSI NIAT ================= -->
+<section class="block" id="sub14">
+  <div class="container">
+    <h2>1.4 Fungsi dan Dampak Niat dalam Kehidupan</h2>
+    <h3>1.4.1 Niat Membedakan Ibadah dari Kebiasaan</h3>
+    <p>Imam Ibnu Rajab menjelaskan bahwa banyak perbuatan lahiriah yang sama, namun berbeda hukumnya karena niat. Inilah fungsi pertama niat: <b>pembeda (tamyiz)</b> antara ibadah dan adat (kebiasaan).</p>
+    <div class="table-wrap">
+    <table class="cmp">
+      <tr><th>Perbuatan Fisik Sama</th><th>Niat A → Bernilai Ibadah</th><th>Niat B → Hanya Kebiasaan</th></tr>
+      <tr><td>Merendam badan di air</td><td>Niat wudhu/mandi wajib → sah & berpahala</td><td>Niat mandi pagi/segar → tidak berpahala ibadah</td></tr>
+      <tr><td>Menahan makan-minum</td><td>Niat puasa Ramadhan → ibadah wajib</td><td>Niat diet sehat → hanya program tubuh</td></tr>
+      <tr><td>Duduk di masjid</td><td>Niat i'tikaf/berdzikir → berpahala</td><td>Niat menunggu jemputan → mubah</td></tr>
+      <tr><td>Memberi uang</td><td>Niat sedekah/zakat → ibadah</td><td>Niat membayar utang → kewajiban muamalah</td></tr>
+      <tr><td>Tidur</td><td>Niat menguatkan badan untuk ibadah → berpahala</td><td>Niat sekadar melepas lelah → mubah</td></tr>
+    </table>
+    </div>
+    <p>Perhatikan baris terakhir: bahkan <b>tidur dan makan</b> bisa berubah menjadi ibadah bila niatnya benar. Inilah keindahan hadis ini — ia mengubah seluruh hidup menjadi ladang pahala.</p>
+
+    <h3>1.4.2 Niat Membedakan Tingkatan Ibadah</h3>
+    <p>Fungsi kedua: membedakan <b>wajib dan sunnah</b>, serta tingkatan ibadah. Dua orang sama-sama shalat empat rakaat; yang satu berniat Dzuhur (wajib), yang lain shalat sunnah. Bentuknya identik, nilainya berbeda di sisi Allah. Demikian pula puasa: niat puasa wajib vs. puasa sunnah Senin-Kamis.</p>
+
+    <h3>1.4.3 Niat Menentukan Besar-Pahala</h3>
+    <p>Fungsi ketiga: <b>amal yang sama bisa berlipat ganda karena niatnya</b>. Rasulullah ﷺ bersabda bahwa seseorang yang biasa melakukan shalat di rumahnya lalu tidak terhalang kecuali oleh uzur, maka ia dicatat seperti shalat di masjid (HR. Bukhari). Dalam konteks belajar: siswa yang niatnya "paham dan mengamalkan" lebih utama daripada "lulus ujian", dan keduanya lebih utama daripada "pamer nilai".</p>
+
+    <div class="box kasus">
+      <h4>📖 Studi Kasus 3: Dua Guru, Satu Kelas</h4>
+      <p>Dua guru mengajar materi yang sama dengan metode yang sama. Guru A diniatkan: <i>"Ini amanah, aku ingin siswa memahami dan mengamalkan."</i> Guru B: <i>"Yang penting jam mengajar habis."</i> Esoknya, seorang siswa yang diajar Guru A mengamalkan ilmunya seumur hidup. Guru B menerima gaji; Guru A menerima gaji <b>dan</b> pahala jariyah dari setiap amal muridnya.</p>
+      <p><b>Pembelajaran:</b> Niat mengubah pekerjaan menjadi amal saleh, dan gaji menjadi jariyah. Ia tidak menambah beban kerja — hanya meluruskan arah hati.</p>
+    </div>
+
+    <div class="video">
+      <h4>🎥 Video: Niat Mengubah Kebiasaan Menjadi Ibadah</h4>
+      <p>Contoh penerapan niat dalam aktivitas pelajar sehari-hari: bangun tidur, belajar, hingga bermain.</p>
+      <div class="play">▶️ [Sisipkan tautan/embed video YouTube di sini]</div>
+      <small>Sumber: Youtube / Kanal Kajian Hadis — SMP IT ABI Center</small>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 1.5 IKHLAS ================= -->
+<section class="block" id="sub15">
+  <div class="container">
+    <h2>1.5 Ikhlas: Tingkatan, Musuh, dan Cara Menjaganya</h2>
+    <h3>1.5.1 Dalil-Dalil Ikhlas</h3>
+    <div class="hadith-card">
+      <p class="ar">إِنَّ اللهَ لَا يَنْظُرُ إِلَى صُوَرِكُمْ وَأَمْوَالِكُمْ وَلَكِنْ يَنْظُرُ إِلَى قُلُوبِكُمْ وَأَعْمَالِكُمْ</p>
+      <p class="tr">"Sesungguhnya Allah tidak melihat kepada rupa dan harta kalian, tetapi Dia melihat kepada hati dan amal kalian."</p>
+      <p class="src">HR. Muslim no. 2564 (dari Abu Hurairah)</p>
+    </div>
+    <div class="hadith-card">
+      <p class="ar">إِنَّ أَخْوَفَ مَا أَخَافُ عَلَيْكُمُ الشِّرْكُ الْأَصْغَرُ، قَالُوا: وَمَا الشِّرْكُ الْأَصْغَرُ يَا رَسُولَ اللهِ؟ قَالَ: اَلرِّيَاءُ</p>
+      <p class="tr">"Sesungguhnya yang paling aku takutkan atas kalian adalah syirik kecil." Para sahabat bertanya: "Apa itu syirik kecil, wahai Rasulullah?" Beliau menjawab: <b>"Riya'."</b></p>
+      <p class="src">HR. Ahmad no. 23631, dihasankan ulama — lihat juga HR. Ath-Thabrani</p>
+    </div>
+
+    <h3>1.5.2 Tingkatan Orang yang Beramal</h3>
+    <div class="table-wrap">
+    <table class="cmp">
+      <tr><th>Tingkatan</th><th>Motivasi Utama</th><th>Keterangan Ulama</th></tr>
+      <tr><td>° Umum (perniagaan)</td><td>Ingin surga & nikmat akhirat</td><td>Amalnya sah dan diterima, namun "nilai dagang" — masih ada unsur kepentingan diri.</td></tr>
+      <tr><td>° Khusus (hamba)</td><td>Takut neraka & malu kepada Allah</td><td>Lebih tinggi; ibadah didorong rasa takut dan pengagungan.</td></tr>
+      <tr><td>° Khususul khusus (orang merdeka)</td><td>Cinta kepada Allah & ingin ridha-Nya semata</td><td>Kedudukan para muqarrabin; beramal karena "Dia berhak disembah", sebagaimana ungkapan Rabiah dan Al-Junaid.</td></tr>
+    </table>
+    </div>
+    <p>Semua tingkatan tetap wajib beramal; yang perlu diwaspadai adalah <b>turun</b> dari tingkatan ikhlas ke riya', bukan sekadar mengejar tingkatan tertinggi tanpa dasar.</p>
+
+    <h3>1.5.3 Tiga Musuh Ikhlas: Perbandingan</h3>
+    <div class="table-wrap">
+    <table class="cmp">
+      <tr><th>Penyakit</th><th>Definisi</th><th>Wujud Nyata</th><th>Obat</th></tr>
+      <tr><td><b>Riya'</b></td><td>Beramal agar <i>dilihat</i> manusia</td><td>Memperindah shalat saat ada orang; rajin infaq saat difoto</td><td>Mengingat bahwa yang dilihat hanyalah Allah; memperbanyak amal tersembunyi</td></tr>
+      <tr><td><b>Sum'ah</b></td><td>Menceritakan amal agar <i>dengar</i> manusia</td><td>Mengungkit sedekah di media sosial; menyebut-nyebut jasa</td><td>Menyimpan amal; takut ancaman: "Barangsiapa memperdengarkan, Allah akan memperdengarkan (aibnya)" (HR. Bukhari-Muslim)</td></tr>
+      <tr><td><b>Ujub</b></td><td><i>Takjub</i> pada diri sendiri atas amalnya</td><td>Merasa lebih saleh dari teman; amal menjadi sombong</td><td>Menyadari bahwa taufik datang dari Allah; merendahkan diri di hadapan nikmat-Nya</td></tr>
+    </table>
+    </div>
+    <p>Perhatikan: riya' dan sum'ah melibatkan <b>orang lain</b> sebagai tujuan, sedangkan ujub melibatkan <b>diri sendiri</b>. Ketiganya bisa menghapus amal sebagaimana air mencairkan es, sebagaimana diperingatkan Ibnu Rajab dan Al-Ghazali dalam <i>Ihya' Ulumiddin</i>.</p>
+
+    <h3>1.5.4 Cara Menjaga Ikhlas: Tiga Fase</h3>
+    <ul>
+      <li><b>Sebelum amal:</b> luruskan niat, perbarui tekad, iringi dengan doa. Baca doa perlindungan dari syirik kecil: <i>"Allahumma inni a'udzu bika an usyrika bika wa ana a'lam, wa astaghfiruka lima laa a'lam"</i> (Ya Allah, aku berlindung dari menyekutukan-Mu dalam keadaan aku tahu, dan aku memohon ampun atas apa yang tidak aku tahu) — HR. Ahmad.</li>
+      <li><b>Saat amal:</b> jaga kehadiran hati; bila muncul rasa ingin dilihat, segera perbarui niat — ini justru tanda iman, bukan tanda gagal.</li>
+      <li><b>Setelah amal:</b> jangan menuntut pujian, jangan mengungkit, dan rasakan bahwa amal yang diterima hanyalah karena rahmat Allah — bukan karena kehebatan diri.</li>
+    </ul>
+
+    <div class="box tips">
+      <h4>💡 Tips Praktis untuk Pelajar</h4>
+      <ul>
+        <li>Buat "niat harian" 30 detik setelah bangun: <i>"Hari ini aku belajar, makan, dan berbicara karena Allah."</i></li>
+        <li>Pilih minimal satu amal harian yang <b>tidak diketahui siapa pun</b> (sedekah diam, dzikir, membantu tanpa dilihat).</li>
+        <li>Sebelum posting kegiatan baik di media sosial, tanya: <i>"Apakah aku masih tetap melakukannya jika tak ada yang melihat?"</i></li>
+        <li>Ucapkan <i>alhamdulillah</i> saat dipuji — kembalikan pujian kepada Allah, bukan simpan untuk ujub.</li>
+      </ul>
+    </div>
+
+    <div class="video">
+      <h4>🎥 Video: Riya' di Era Media Sosial</h4>
+      <p>Diskusi: bagaimana menjaga ikhlas saat kebaikan mudah dipublikasikan — tantangan terbesar generasi digital.</p>
+      <div class="play">▶️ [Sisipkan tautan/embed video YouTube di sini]</div>
+      <small>Sumber: Youtube / Kanal Kajian Hadis — SMP IT ABI Center</small>
+    </div>
+  </div>
+</section>
+
+<!-- ================= KESIMPULAN ================= -->
+<section class="block" id="kesimpulan">
+  <div class="container">
+    <h2>Kesimpulan</h2>
+    <p>Hadis pertama Arba'in mengajarkan dua prinsip sekaligus: <b>niat adalah syarat sahnya amal</b> (aspek hukum), dan <b>ikhlas adalah syarat diterimanya amal</b> (aspek ruh). Niat membedakan ibadah dari kebiasaan dan wajib dari sunnah; ikhlas membedakan amal untuk Allah dari amal untuk makhluk.</p>
+    <p>Sanad hadis ini yang masyhur sekaligus gharib, penempatannya di awal Shahih Bukhari dan Arba'in Nawawiyyah, serta kisah hijrah Ummu Qais sebagai sebab wurud-nya — semuanya menegaskan betapa sentralnya kedudukan hadis ini sebagai <i>"kaidah seluruh perkara."</i></p>
+    <p>Bagi pelajar dan pendidik, hadis ini adalah undangan untuk mengubah hidup menjadi ibadah tanpa mengubah aktivitas: cukup luruskan kompas hati. Ikhlas bukan berarti menyembunyikan semua amal, tetapi memastikan bahwa <b>penonton utama</b> dalam setiap perbuatan adalah Allah — dan pujian manusia hanyalah bonus yang tidak boleh menjadi tujuan.</p>
+    <p>Sebagai penutup, mari kita renungkan sabda Nabi ﷺ: <i>"Barangsiapa yang hijrahnya kepada Allah dan Rasul-Nya, maka hijrahnya kepada Allah dan Rasul-Nya."</i> Semoga setiap pertemuan dalam buku ini menjadi hijrah kecil kita menuju ridha-Nya.</p>
+  </div>
+</section>
+
+<!-- ================= DAFTAR PUSTAKA ================= -->
+<section class="block" style="border-bottom:none">
+  <div class="container">
+    <h2>📚 Daftar Pustaka</h2>
+    <ol>
+      <li>Al-Bukhari, M. I. <i>Shahih al-Bukhari</i>. Beirut: Dar Ibn Katsir.</li>
+      <li>Muslim bin Al-Hajjaj. <i>Shahih Muslim</i>. Beirut: Dar Ihya' at-Turats al-'Arabi.</li>
+      <li>Ibnu Rajab Al-Hanbali. <i>Jami'ul 'Ulum wal Hikam</i>. Kairo: Dar as-Salam.</li>
+      <li>Ibnu Hajar Al-'Asqalani. <i>Fathul Bari Syarh Shahih al-Bukhari</i>. Beirut: Dar al-Ma'rifah.</li>
+      <li>Ibnu Daqiq al-'Id. <i>Syarh al-Arba'in an-Nawawiyyah</i>. Riyadh: Dar as-Salam.</li>
+      <li>Al-Nawawi. <i>Riyadh ash-Shalihin</i> & <i>Al-Adzkar</i>. Beirut: Dar Ibn Katsir.</li>
+      <li>Al-Ghazali. <i>Ihya' 'Ulumiddin</i> (Kitab al-Ikhlas). Beirut: Dar al-Ma'rifah.</li>
+      <li>Ibnu al-Qayyim. <i>Madarij as-Salikin</i>. Kairo: Dar al-Hadits.</li>
+      <li>An-Nawawi. <i>42 Hadis Pilihan (Terj.)</i>. Jakarta: Darul Haq.</li>
+      <li>Kementerian Agama RI. <i>Al-Qur'an dan Terjemahnya</i> (QS. Al-Bayyinah: 5; Al-An'am: 162; Al-Kahfi: 110).</li>
+    </ol>
+    <div class="nav-foot">
+      <a href="index.html#toc">← Kembali ke Daftar Pertemuan</a>
+      <a href="#top">↑ Ke Atas</a>
+      <a href="2.html">Pertemuan 2: Islam, Iman, dan Ihsan →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= UJI FORMATIF ================= -->
+<section class="uji" id="uji">
+  <div class="container">
+    <div class="uji-head">
+      <h2>📋 Uji Formatif 1 — Niat dan Keikhlasan</h2>
+      <p>Bagian A: 10 PG (skor 10/soal) • Bagian B: 5 Essay (skor 20/soal) • Materi: sanad, makna, rukun niat, ikhlas & riya'</p>
+      <p style="font-size:.8rem">Jawaban terkirim otomatis ke email penulis via formSubmit.co</p>
+    </div>
+
+    <div class="uji-card">
+      <form id="formUji" novalidate>
+        <!-- formSubmit -->
+        <input type="hidden" name="_subject" id="fSubject" value="📚 Hasil Uji Formatif 1 – Hadis Arba'in">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="Pertemuan" value="1 – Niat dan Keikhlasan (Hadis ke-1)">
+
+        <div class="tabs">
+          <div class="tab">📝 Bagian A<br>Pilihan Ganda • 100 poin</div>
+          <div class="tab">✍️ Bagian B<br>Essay • 100 poin</div>
+          <div class="tab">📚 Materi<br>Konsep, sanad, ikhlas, riya'</div>
+        </div>
+
+        <div class="warn" id="wGlobal">⚠️ Mohon lengkapi semua data dan jawaban terlebih dahulu!</div>
+
+        <!-- DATA -->
+        <fieldset>
+          <legend>👤 Data Peserta Uji</legend>
+          <div class="grid2">
+            <label class="f">Nama Lengkap <span>*</span><input type="text" name="Nama Lengkap" id="dNama" required></label>
+            <label class="f">Email (untuk balasan) <span>*</span><input type="email" name="Email" id="dEmail" required></label>
+            <label class="f">Asal Sekolah / Instansi <span>*</span><input type="text" name="Asal Sekolah/Instansi" id="dAsal" required></label>
+            <label class="f">Peran <span>*</span>
+              <select name="Peran" id="dPeran" required>
+                <option value="">— Pilih Peran —</option>
+                <option>Siswa SMP IT</option>
+                <option>Santri</option>
+                <option>Guru / Pendidik</option>
+                <option>Pegiat Kajian</option>
+                <option>Umum</option>
+              </select>
+            </label>
+            <label class="f">Kelas / Rombongan Belajar<input type="text" name="Kelas/Rombel" id="dKelas"></label>
+            <label class="f">Tanggal Uji <span>*</span><input type="date" name="Tanggal Uji" id="dTgl" required></label>
+          </div>
+        </fieldset>
+
+        <!-- PG -->
+        <fieldset>
+          <legend>📋 Bagian A — Pilihan Ganda</legend>
+          <div class="warn" id="wPG">⚠️ Mohon jawab semua 10 soal pilihan ganda terlebih dahulu!</div>
+          <div id="pgWrap"></div>
+        </fieldset>
+
+        <!-- ESSAY -->
+        <fieldset>
+          <legend>✍️ Bagian B — Essay</legend>
+          <div class="warn" id="wES">⚠️ Mohon isi semua 5 soal essay!</div>
+          <div id="esWrap"></div>
+        </fieldset>
+
+        <div class="btns">
+          <button type="submit" class="b-send">✉️ KIRIM JAWABAN & LIHAT HASIL</button>
+          <button type="button" class="b-alt" id="btnPdf">📥 UNDUH PDF LENGKAP</button>
+          <button type="button" class="b-alt" id="btnSkor">📊 UNDUH SKOR SAJA</button>
+          <button type="button" class="b-alt" id="btnEmail">✉️ KIRIM RINGKASAN KE PENULIS</button>
+          <button type="button" class="b-reset" id="btnReset">🔄 MULAI ULANG</button>
+        </div>
+
+        <div class="result" id="result">
+          <div class="big" id="rBig">0</div>
+          <div class="line" id="rLine">Bagian A (PG): 0/100 | Bagian B (Essay): dinilai manual oleh penulis</div>
+          <div class="note">Bagian essay akan dikoreksi oleh penulis dan hasilnya dikirim ke email Anda.</div>
+          <div class="status" id="rStatus"></div>
+        </div>
+        <p class="foot-note">Terkirim ke: <span id="emailShow"></span> via formSubmit.co • Pertama kali kirim, silakan klik tautan aktivasi yang dikirim ke email penulis.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer style="background:#072a1f;color:#9fc7b2;text-align:center;padding:26px 22px;font-size:.82rem">
+  © 2026 Ayu Annisa, S.Pd, Gr — SMP IT ABI Center • <a href="index.html" style="color:#e6c65a">Kembali ke Beranda Buku</a>
+</footer>
+
+<script>
+/* ============================================================
+   ⚙️ KONFIGURASI — EDIT DI SINI SAJA
+   ============================================================ */
+const EMAIL_TUJUAN = "ayuannisa2700@gmail.com";   // ganti email bila perlu
+const ENDPOINT = "https://formsubmit.co/ajax/" + EMAIL_TUJUAN;
+
+/* ---- SOAL PILIHAN GANDA (kunci di property 'k') ---- */
+const PG = [
+ {q:"Siapa sahabat yang meriwayatkan hadis niat (hadis pertama Arba'in)?", o:["Abu Hurairah radhiyallahu 'anhu","Umar bin Al-Khattab radhiyallahu 'anhu","Ali bin Abi Thalib radhiyallahu 'anhu","Anas bin Malik radhiyallahu 'anhu"], k:1},
+ {q:"Status hadis niat dalam Shahihain adalah...", o:["Dhaif (lemah)","Maudhu (palsu)","Muttafaqun 'alaih (disepakati Bukhari-Muslim)","Hasan li ghairihi"], k:2},
+ {q:"Niat secara bahasa berarti...", o:["Ketakutan kepada Allah","Qashd (kehendak) dan 'azm (tekad) hati","Harapan tanpa tekad melaksanakan","Ucapan dengan lisan semata"], k:1},
+ {q:"Imam Al-Bukhari menempatkan hadis ini sebagai hadis pertama dalam Shahih-nya karena...", o:["Hadis ini paling panjang","Sebagai muqaddimah bahwa ilmu & amal menuntut keikhlasan","Hadis ini hanya ada di Shahih Bukhari","Karena sanadnya paling banyak"], k:1},
+ {q:"Menurut jumhur ulama ushul, huruf 'ba' pada kata 'binniyyat' bermakna muqabalah, artinya...", o:["Amal ditukar/diukur dengan niatnya","Amal terjadi di waktu tertentu","Amal dilakukan di satu tempat","Amal tidak memerlukan niat"], k:0},
+ {q:"Berikut yang BUKAN merupakan fungsi niat adalah...", o:["Membedakan ibadah dari kebiasaan","Membedakan amal wajib dari sunnah","Menentukan besar nilai pahala","Meringankan kewajiban fiqhiyah seseorang"], k:3},
+ {q:"Riya' disebut oleh Rasulullah ﷺ sebagai...", o:["Syirik akbar","Syirik ashghar (syirik kecil)","Kufr bawahi","Nifaq akbar"], k:1},
+ {q:"Sebab wurud bagian akhir hadis ('faman kanat hijratuhu...') adalah kisah...", o:["Lelaki yang hijrah demi menikahi Ummu Qais","Lelaki yang berbuka puasa dengan sengaja","Kisah Ka'ab bin Malik","Kisah tiga orang yang tertinggal perang Tabuk"], k:0},
+ {q:"Tempat niat menurut jumhur ulama adalah...", o:["Lisan","Hati","Akal","Anggota badan"], k:1},
+ {q:"Makna 'wa innama likulli imri'in ma nawa' adalah...", o:["Amal sah hanya jika dilafazkan","Setiap orang mendapatkan sesuai niatnya","Pahala ditentukan banyaknya amal","Niat boleh dilakukan setelah amal selesai"], k:1}
+];
+
+/* ---- SOAL ESSAY ---- */
+const ES = [
+ "Jelaskan makna hadis 'Innamal a'malu binniyyat' secara bahasa dan istilah, serta mengapa para ulama menempatkannya sebagai hadis pertama dalam kitab Arba'in!",
+ "Bandingkan fungsi niat dalam ibadah dengan fungsinya dalam kebiasaan (adat)! Berikan tiga contoh konkret dari kehidupan pelajar!",
+ "Jelaskan perbedaan riya', sum'ah, dan ujub beserta bahayanya terhadap amal! Sertakan dalil hadis yang relevan!",
+ "Analisis kisah 'Muhajir Ummu Qais' sebagai sebab wurud hadis, dan ambil minimal tiga pelajaran untuk generasi muda saat ini!",
+ "Rancang cara menjaga ikhlas dalam tiga fase (sebelum, saat, dan setelah beramal) disertai doa-doa yang diajarkan Nabi ﷺ!"
+];
+
+/* ============================================================ */
+const $ = s => document.querySelector(s);
+const pgWrap = $("#pgWrap"), esWrap = $("#esWrap");
+
+PG.forEach((item,i)=>{
+  let opts = item.o.map((op,j)=>`<label class="opt"><input type="radio" name="q${i+1}" value="${j}"> ${String.fromCharCode(97+j)}. ${op}</label>`).join("");
+  pgWrap.insertAdjacentHTML("beforeend", `<div class="q"><p>${i+1}. ${item.q}</p>${opts}</div>`);
+});
+ES.forEach((q,i)=>{
+  esWrap.insertAdjacentHTML("beforeend", `<div class="q"><p>${i+1}. ${q}</p><textarea name="Essay ${i+1}" placeholder="Tulis jawaban Anda di sini..."></textarea></div>`);
+});
+
+$("#emailShow").textContent = EMAIL_TUJUAN;
+$("#dTgl").valueAsDate = new Date();
+
+function hitungSkor(){
+  let s=0; PG.forEach((it,i)=>{ const v=document.querySelector(`input[name="q${i+1}"]:checked`); if(v && +v.value===it.k) s+=10; }); return s;
+}
+function dataLengkap(){
+  return $("#dNama").value.trim() && $("#dEmail").value.trim() && $("#dAsal").value.trim() && $("#dPeran").value && $("#dTgl").value;
+}
+function pgLengkap(){ return PG.every((_,i)=>document.querySelector(`input[name="q${i+1}"]:checked`)); }
+function esLengkap(){ return [...esWrap.querySelectorAll("textarea")].every(t=>t.value.trim().length>0); }
+
+function kumpulkan(){
+  const f = new FormData();
+  const add=(k,v)=>f.append(k,v);
+  add("_subject", `📚 Uji Formatif 1 – Hadis Arba'in | ${$("#dNama").value.trim()}`);
+  add("_template","table"); add("_captcha","false");
+  add("Pertemuan","1 – Niat dan Keikhlasan (Hadis ke-1)");
+  add("Nama Lengkap", $("#dNama").value.trim());
+  add("Email", $("#dEmail").value.trim());
+  add("Asal Sekolah/Instansi", $("#dAsal").value.trim());
+  add("Peran", $("#dPeran").value);
+  add("Kelas/Rombel", $("#dKelas").value.trim() || "-");
+  add("Tanggal Uji", $("#dTgl").value);
+  add("Skor PG (Otomatis)", hitungSkor() + "/100");
+  PG.forEach((it,i)=>{
+    const v=document.querySelector(`input[name="q${i+1}"]:checked`);
+    add(`A${i+1}. ${it.q}`, v ? it.o[+v.value] : "-");
+  });
+  ES.forEach((q,i)=> add(`B${i+1}. ${q}`, esWrap.querySelectorAll("textarea")[i].value.trim()));
+  return f;
+}
+
+async function kirim(f, pesan){
+  const st = $("#rStatus"); st.className="status"; st.textContent="⏳ "+pesan;
+  try{
+    const res = await fetch(ENDPOINT,{method:"POST",headers:{Accept:"application/json"},body:f});
+    if(!res.ok) throw 0;
+    st.className="status ok"; st.textContent="✅ Jawaban berhasil dikirim ke email penulis.";
+    return true;
+  }catch(e){
+    st.className="status err"; st.textContent="❌ Gagal terkirim (kemungkinan belum diaktivasi). Silakan coba lagi atau hubungi penulis: "+EMAIL_TUJUAN;
+    return false;
+  }
+}
+
+$("#formUji").addEventListener("submit", async e=>{
+  e.preventDefault();
+  $("#wGlobal").classList.remove("show"); $("#wPG").classList.remove("show"); $("#wES").classList.remove("show");
+  if(!dataLengkap()){ $("#wGlobal").classList.add("show"); $("#wGlobal").scrollIntoView({behavior:"smooth",block:"center"}); return; }
+  if(!pgLengkap()){ $("#wPG").classList.add("show"); $("#wPG").scrollIntoView({behavior:"smooth",block:"center"}); return; }
+  if(!esLengkap()){ $("#wES").classList.add("show"); $("#wES").scrollIntoView({behavior:"smooth",block:"center"}); return; }
+
+  const skor = hitungSkor();
+  $("#result").classList.add("show");
+  $("#rBig").textContent = skor;
+  $("#rLine").textContent = `Bagian A (PG): ${skor}/100 | Bagian B (Essay): dinilai manual oleh penulis`;
+  await kirim(kumpulkan(), "Mengirim jawaban...");
+  $("#result").scrollIntoView({behavior:"smooth",block:"center"});
+});
+
+$("#btnEmail").addEventListener("click", async ()=>{
+  if(!dataLengkap()){ $("#wGlobal").classList.add("show"); return; }
+  await kirim(kumpulkan(), "Mengirim ringkasan ke penulis...");
+});
+
+$("#btnReset").addEventListener("click", ()=>{
+  $("#formUji").reset(); $("#dTgl").valueAsDate = new Date();
+  $("#result").classList.remove("show");
+  document.querySelectorAll(".warn").forEach(w=>w.classList.remove("show"));
+});
+
+$("#btnSkor").addEventListener("click", ()=>{
+  const skor = hitungSkor();
+  const txt = `HASIL UJI FORMATIF 1 – HADIS ARBA'IN\nNiat dan Keikhlasan\n${"=".repeat(40)}\nNama: ${$("#dNama").value}\nAsal: ${$("#dAsal").value}\nTanggal: ${$("#dTgl").value}\nSkor PG: ${skor}/100\nEssay: dinilai manual oleh penulis\nPenulis: Ayu Annisa, S.Pd, Gr – SMP IT ABI Center`;
+  unduh("skor-uji-formatif-1.txt", txt, "text/plain");
+});
+
+$("#btnPdf").addEventListener("click", ()=>{
+  const skor = hitungSkor();
+  let html = `<h1>Uji Formatif 1 – Niat dan Keikhlasan</h1><p><b>Hadis ke-1 Arba'in • Ayu Annisa, S.Pd, Gr • SMP IT ABI Center</b></p>
+  <p>Nama: <b>${$("#dNama").value||"-"}</b> • Email: ${$("#dEmail").value||"-"} • Asal: ${$("#dAsal").value||"-"} • Peran: ${$("#dPeran").value||"-"} • Kelas: ${$("#dKelas").value||"-"} • Tanggal: ${$("#dTgl").value||"-"}</p>
+  <h2>Bagian A – Pilihan Ganda (Skor: ${skor}/100)</h2><ol>`;
+  PG.forEach((it,i)=>{
+    const v=document.querySelector(`input[name="q${i+1}"]:checked`);
+    const benar = v && +v.value===it.k;
+    html += `<li>${it.q}<br><i>Jawaban: ${v?it.o[+v.value]:"-"}</i> — ${benar?"✅ Benar":"❌ Belum benar"}</li>`;
+  });
+  html += "</ol><h2>Bagian B – Essay (dinilai manual oleh penulis)</h2><ol>";
+  ES.forEach((q,i)=>{ html += `<li><b>${q}</b><br><pre style="white-space:pre-wrap">${esWrap.querySelectorAll("textarea")[i].value||"-"}</pre></li>`; });
+  html += "</ol><p style='margin-top:20px'><b>Daftar Pustaka:</b> Shahih Bukhari (1), Shahih Muslim (1907), Jami'ul 'Ulum wal Hikam, Fathul Bari, Syarh Arba'in Ibnu Daqiq al-'Id, Ihya' Ulumiddin.</p>";
+  const w = window.open("","_blank");
+  w.document.write(`<html><head><title>Uji Formatif 1</title><style>body{font-family:Arial;padding:40px;max-width:800px;margin:auto;line-height:1.6}h1{color:#0b3d2e}h2{color:#14663f;border-bottom:2px solid #c9a227;padding-bottom:4px}pre{font-family:Arial}</style></head><body>${html}<script>window.onload=()=>window.print()<\/script></body></html>`);
+  w.document.close();
+});
+
+function unduh(nama, isi, tipe){
+  const a=document.createElement("a");
+  a.href=URL.createObjectURL(new Blob([isi],{type:tipe}));
+  a.download=nama; a.click();
+}
+</script>
+</body>
+</html>

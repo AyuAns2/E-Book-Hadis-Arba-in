@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 3: Rukun Islam — Hadis Arba'in | Ayu Annisa, S.Pd, Gr</title>
+<meta name="description" content="Materi Pertemuan 3 Hadis Arba'in: Hadis ke-3 tentang Rukun Islam — syahadat, shalat, zakat, puasa, haji — dengan sanad, takhrij, syarh, tabel perbandingan, dalil, studi kasus, dan uji formatif.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --green-900:#0b3d2e; --green-800:#10523c; --green-700:#14663f; --green-600:#1a7a4a;
+    --green-100:#e8f5ee; --green-050:#f2f9f5; --gold:#c9a227; --gold-light:#e6c65a;
+    --ink:#1f2937; --muted:#5b6b60; --card:#ffffff; --line:#dce8e0;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Poppins',sans-serif;color:var(--ink);background:#f7faf8;line-height:1.75}
+  .ar{font-family:'Amiri',serif;direction:rtl;text-align:right}
+  .container{max-width:960px;margin:0 auto;padding:0 22px}
+  h1,h2,h3,h4{font-family:'Playfair Display',serif;color:var(--green-900)}
+  a{color:var(--green-700)}
+  nav{position:sticky;top:0;z-index:50;background:rgba(11,61,46,.95);backdrop-filter:blur(8px);color:#fff}
+  .nav-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 22px;max-width:960px;margin:0 auto;flex-wrap:wrap}
+  .brand{font-family:'Playfair Display',serif;font-weight:700;font-size:1.05rem;color:#fff;text-decoration:none}
+  .brand span{color:var(--gold-light)}
+  .nav-links{display:flex;gap:18px;flex-wrap:wrap}
+  .nav-links a{color:#d9efe2;text-decoration:none;font-size:.85rem;font-weight:500}
+  .nav-links a:hover{color:var(--gold-light)}
+  .hero{background:linear-gradient(135deg,var(--green-900),var(--green-700));color:#fff;padding:56px 0 46px;text-align:center}
+  .hero .badge{display:inline-block;background:var(--gold);color:#2c2300;font-weight:700;border-radius:999px;padding:6px 18px;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:16px}
+  .hero h1{color:#fff;font-size:2.1rem;line-height:1.2;margin-bottom:12px}
+  .hero p{color:#cfe6d8;max-width:640px;margin:0 auto 26px;font-weight:300}
+  .hero .ar-hadith{font-size:1.15rem;color:var(--gold-light);margin-bottom:18px}
+  .btn{display:inline-block;text-decoration:none;font-weight:600;border-radius:999px;padding:11px 24px;font-size:.88rem;transition:.2s;margin:4px}
+  .btn-gold{background:var(--gold);color:#2c2300}.btn-gold:hover{background:var(--gold-light);transform:translateY(-2px)}
+  .btn-ghost{border:1.5px solid rgba(255,255,255,.5);color:#fff}.btn-ghost:hover{border-color:var(--gold-light);color:var(--gold-light)}
+  section.block{padding:44px 0;border-bottom:1px solid var(--line)}
+  section.block h2{font-size:1.55rem;margin-bottom:18px;padding-bottom:8px;border-bottom:3px solid var(--gold)}
+  section.block h3{font-size:1.2rem;margin:26px 0 12px;color:var(--green-800)}
+  section.block h4{font-size:1.02rem;margin:18px 0 8px;color:var(--green-800)}
+  section.block p{margin-bottom:14px;color:#374151}
+  ul,ol{margin:0 0 14px 22px;color:#374151}li{margin-bottom:6px}
+  .hadith-card{background:var(--green-050);border:1px solid var(--line);border-left:5px solid var(--gold);border-radius:12px;padding:26px;margin:22px 0}
+  .hadith-card .ar{font-size:1.35rem;line-height:2.1;color:var(--green-900);margin-bottom:12px}
+  .hadith-card .tr{font-style:italic;color:#374151;margin-bottom:10px}
+  .hadith-card .src{font-size:.8rem;color:var(--muted);font-weight:600}
+  .ayat{background:#fdf8e7;border:1px solid #ecd9a0;border-left:5px solid var(--gold);border-radius:12px;padding:20px 26px;margin:18px 0}
+  .ayat .ar{font-size:1.3rem;line-height:2.1;margin-bottom:8px}
+  .ayat .tr{font-style:italic;font-size:.92rem}
+  .ayat .ref{font-size:.8rem;color:var(--green-800);font-weight:600;margin-top:6px}
+  .box{border-radius:12px;padding:20px 24px;margin:20px 0;font-size:.92rem}
+  .box h4{margin-top:0}
+  .box.kunci{background:var(--green-100);border:1px solid #c8e6d4}
+  .box.kasus{background:#fff;border:1px solid var(--line);border-left:5px solid var(--green-600)}
+  .box.refleksi{background:#eef7ff;border:1px solid #cfe6f7;border-left:5px solid #2f80c3}
+  .box.tips{background:#f3fff0;border:1px solid #cdecc6;border-left:5px solid #2f9e44}
+  .box.waspada{background:#fff5f5;border:1px solid #f3d1d1;border-left:5px solid #d64545}
+  .box.teori{background:#f8f6ff;border:1px solid #e2dcf5;border-left:5px solid #7048e8}
+  .video{background:linear-gradient(135deg,#0b3d2e,#14663f);color:#fff;border-radius:14px;padding:26px;text-align:center;margin:24px 0}
+  .video h4{color:var(--gold-light);margin-bottom:6px}.video p{color:#cfe6d8;font-size:.88rem;margin-bottom:14px}
+  .video .play{display:inline-block;background:rgba(255,255,255,.12);border:1px solid rgba(230,198,90,.4);border-radius:10px;padding:14px 26px;font-size:.9rem}
+  .video small{display:block;margin-top:10px;color:#9fc7b2;font-size:.75rem}
+  table.cmp{width:100%;border-collapse:collapse;margin:18px 0;font-size:.86rem;background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 4px 14px rgba(11,61,46,.07)}
+  table.cmp th{background:var(--green-800);color:#fff;text-align:left;padding:11px 14px;font-weight:600}
+  table.cmp td{padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+  table.cmp tr:nth-child(even) td{background:var(--green-050)}
+  table.cmp tr:last-child td{border-bottom:none}
+  .table-wrap{overflow-x:auto}
+  .nav-foot{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:34px 0}
+  .nav-foot a{text-decoration:none;font-weight:600;font-size:.88rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:10px 20px;color:var(--green-800)}
+  .nav-foot a:hover{background:var(--green-100)}
+  .uji{background:var(--green-900);padding:56px 0}
+  .uji-head{text-align:center;color:#fff;margin-bottom:30px}
+  .uji-head h2{color:#fff;font-size:1.7rem;margin-bottom:8px}.uji-head p{color:#cfe6d8;font-size:.9rem}
+  .uji-card{background:#fff;border-radius:16px;padding:30px;box-shadow:0 20px 50px rgba(0,0,0,.3)}
+  .tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+  .tab{flex:1;min-width:180px;border:1px solid var(--line);border-radius:10px;padding:12px;text-align:center;font-size:.82rem;font-weight:600;color:var(--green-800);background:var(--green-050)}
+  fieldset{border:1px solid var(--line);border-radius:12px;padding:20px;margin-bottom:22px}
+  legend{font-weight:700;color:var(--green-800);padding:0 10px;font-size:.95rem}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  label.f{display:block;font-size:.82rem;font-weight:600;color:var(--green-900);margin-bottom:14px}
+  label.f span{color:#d64545}
+  input[type=text],input[type=email],input[type=date],select,textarea{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:8px;font-family:'Poppins',sans-serif;font-size:.88rem;margin-top:5px;background:#fbfdfc}
+  textarea{min-height:88px;resize:vertical}
+  input:focus,select:focus,textarea:focus{outline:2px solid var(--gold-light);border-color:var(--gold)}
+  .q{margin-bottom:16px;padding-bottom:14px;border-bottom:1px dashed var(--line)}
+  .q:last-child{border-bottom:none}
+  .q p{font-weight:600;font-size:.9rem;color:var(--green-900);margin-bottom:8px}
+  .opt{display:block;font-weight:400;font-size:.87rem;color:#374151;padding:6px 10px;border-radius:8px;cursor:pointer}
+  .opt:hover{background:var(--green-050)}.opt input{margin-right:8px;accent-color:var(--green-700)}
+  .warn{display:none;background:#fff5f5;border:1px solid #f3d1d1;color:#b02a2a;border-radius:8px;padding:10px 14px;font-size:.82rem;font-weight:600;margin-bottom:14px}
+  .warn.show{display:block}
+  .btns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:8px}
+  .btns button{border:none;cursor:pointer;font-family:'Poppins',sans-serif;font-weight:600;font-size:.85rem;border-radius:999px;padding:12px 22px;transition:.2s}
+  .b-send{background:var(--gold);color:#2c2300}.b-send:hover{background:var(--gold-light)}
+  .b-alt{background:var(--green-700);color:#fff}.b-alt:hover{background:var(--green-600)}
+  .b-reset{background:#e5e7eb;color:#374151}.b-reset:hover{background:#d1d5db}
+  .result{display:none;margin-top:22px;background:var(--green-050);border:2px solid var(--gold);border-radius:14px;padding:24px;text-align:center}
+  .result.show{display:block}
+  .result .big{font-size:3rem;font-weight:800;color:var(--green-800);font-family:'Playfair Display',serif}
+  .result .line{font-size:.95rem;color:var(--green-900);font-weight:600}
+  .result .note{font-size:.82rem;color:var(--muted);margin-top:8px}
+  .status{margin-top:12px;font-weight:600;font-size:.88rem}
+  .status.ok{color:#2f9e44}.status.err{color:#d64545}
+  .foot-note{text-align:center;color:#9fc7b2;font-size:.8rem;margin-top:22px}
+  @media(max-width:760px){.grid2{grid-template-columns:1fr}.hero h1{font-size:1.6rem}.hadith-card .ar{font-size:1.15rem}}
+</style>
+</head>
+<body id="top">
+
+<nav>
+  <div class="nav-in">
+    <a class="brand" href="index.html">📗 Hadis <span>Arba'in</span> — Ayu Annisa</a>
+    <div class="nav-links">
+      <a href="index.html">Beranda</a>
+      <a href="index.html#about">Tentang</a>
+      <a href="index.html#toc">Daftar Pertemuan</a>
+      <a href="index.html#author">Penulis</a>
+      <a href="respon-pembaca.html" target="_blank" rel="noopener">Respon Pembaca</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="container">
+    <span class="badge">Pertemuan 3 • Hadis ke-3</span>
+    <h1>Rukun Islam</h1>
+    <p class="ar-hadith ar">بُنِيَ الْإِسْلَامُ عَلَى خَمْسٍ: شَهَادَةِ أَنْ لَا إِلَهَ إِلَّا اللهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللهِ، وَإِقَامِ الصَّلَاةِ، وَإِيتَاءِ الزَّكَاةِ، وَحَجِّ الْبَيْتِ، وَصَوْمِ رَمَضَانَ</p>
+    <p>Lima pilar yang menopang bangunan Islam: Syahadatain, Shalat, Zakat, Puasa Ramadhan, dan Haji. Memahami makna, syarat, hikmah, dan cara mengamalkan setiap rukun dalam kehidupan sehari-hari.</p>
+    <a class="btn btn-ghost" href="index.html#toc">← Kembali ke Daftar Pertemuan</a>
+    <a class="btn btn-gold" href="#pendahuluan">Mulai Membaca</a>
+    <a class="btn btn-ghost" href="4.html">Pertemuan Berikutnya →</a>
+  </div>
+</header>
+
+<section class="block" id="pendahuluan">
+  <div class="container">
+    <h2>Pendahuluan</h2>
+    <p>Jika hadis niat (Pertemuan 1) adalah <b>ruh</b> amal, dan hadis Jibril (Pertemuan 2) adalah <b>peta</b> agama, maka hadis ketiga ini adalah <b>bangunan</b> agama itu sendiri. Imam Ibnu Umar radhiyallahu 'anhuma meriwayatkan bahwa Rasulullah ﷺ bersabda: <i>"Islam dibangun di atas lima (perkara): syahadat bahwa tidak ada ilah selain Allah dan Muhammad adalah utusan Allah, mendirikan shalat, menunaikan zakat, haji ke Baitullah, dan puasa Ramadhan."</i> (HR. Al-Bukhari no. 8 dan Muslim no. 16).</p>
+    <p>Metafora "bangunan" (<i>bunya</i>) yang digunakan Nabi ﷺ sangat dalam. Sebuah bangunan membutuhkan <b>pondasi</b> yang kuat, <b>pilar</b> yang kokoh, dan <b>atap</b> yang melindungi. Lima rukun Islam adalah pilar-pilar tersebut — jika salah satu roboh, bangunan keislaman seseorang akan goyah. Inilah sebabnya para ulama fiqih menempatkan pembahasan rukun Islam di awal kitab-kitab mereka, sebelum membahas hukum-hukum cabang lainnya.</p>
+    <p>Dalam konteks pendidikan Islam di Indonesia, pemahaman tentang rukun Islam menjadi fondasi bagi pembentukan karakter muslim yang utuh. Siswa tidak hanya perlu tahu <i>"apa"</i> lima rukun itu, tetapi juga <i>"mengapa"</i> dan <i>"bagaimana"</i> mengamalkannya dengan benar. Buku ini menguraikan setiap rukun secara komprehensif: teks hadis, sanad, takhrij, makna, syarat, hikmah, dalil pendukung, studi kasus, dan latihan penerapannya.</p>
+
+    <div class="video">
+      <h4>🎥 Video: Lima Pilar Islam — Fondasi Kehidupan Muslim</h4>
+      <p>Simak penjelasan mengapa lima rukun ini disebut sebagai "bangunan" Islam, dan bagaimana masing-masing rukun membentuk karakter muslim yang utuh.</p>
+      <div class="play">▶️ [Sisipkan tautan/embed video YouTube di sini]</div>
+      <small>Sumber: Youtube / Kanal Kajian Hadis — SMP IT ABI Center</small>
+    </div>
+
+    <div class="box kunci">
+      <h4>🔑 Konsep Kunci</h4>
+      <ul>
+        <li><b>Rukun (رُكْن):</b> secara bahasa berarti <i>pilar</i> atau <i>tiang</i>. Secara istilah: <b>bagian esensial dari sesuatu yang tanpanya sesuatu itu tidak sah atau tidak sempurna.</b></li>
+        <li><b>Islam (إسلام):</b> secara bahasa berarti <i>berserah diri</i>. Secara istilah: <b>menyerahkan diri kepada Allah dengan menjalankan lima rukun ini.</b></li>
+        <li><b>Kaidah:</b> <i>"Rukun Islam adalah pilar-pilar yang menopang bangunan keislaman seseorang. Tanpanya, keislaman tidak sah atau tidak sempurna."</i></li>
+      </ul>
+    </div>
+
+    <div class="box kasus">
+      <h4>📖 Studi Kasus 1: Rumah Tanpa Pilar</h4>
+      <p>Seorang muslim yang hanya melaksanakan shalat namun tidak pernah berzakat, atau yang berpuasa namun tidak pernah shalat, ibarat <b>rumah dengan pilar yang tidak lengkap</b>. Secara lahir ia mengaku muslim, namun bangunan keislamannya rapuh dan mudah roboh saat diuji.</p>
+      <p><b>Pembelajaran:</b> Kelima rukun Islam saling melengkapi. Syahadat adalah fondasi, shalat adalah tiang utama, zakat adalah dinding sosial, puasa adalah atap spiritual, dan haji adalah puncak perjalanan. Semuanya harus ada agar bangunan Islam seseorang kokoh.</p>
+    </div>
+
+    <div class="box refleksi">
+      <h4>💭 Refleksi untuk Pendidik & Pelajar Indonesia</h4>
+      <p>Di Indonesia, banyak muslim yang rajin shalat dan puasa, namun masih enggan berzakat atau menunda-nunda haji padahal mampu. Ini tanda pemahaman tentang rukun Islam yang <b>tidak utuh</b>. Guru perlu menanamkan bahwa kelima rukun ini adalah <b>satu paket</b> yang tidak bisa dipilih-pilih. Siswa perlu diajarkan bukan hanya "shalat itu wajib", tetapi juga "zakat itu wajib bagi yang mampu", "puasa Ramadhan itu wajib", dan "haji itu wajib sekali seumur hidup bagi yang mampu".</p>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="sub31">
+  <div class="container">
+    <h2>3.1 Sanad, Takhrij, dan Kedudukan Hadis</h2>
+    <h3>3.1.1 Teks Hadis dan Terjemah</h3>
+    <div class="hadith-card">
+      <p class="ar">عَنِ ابْنِ عُمَرَ رَضِيَ اللهُ عَنْهُمَا قَالَ: قَالَ رَسُولُ اللهِ ﷺ: «بُنِيَ الْإِسْلَامُ عَلَى خَمْسٍ: شَهَادَةِ أَنْ لَا إِلَهَ إِلَّا اللهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللهِ، وَإِقَامِ الصَّلَاةِ، وَإِيتَاءِ الزَّكَاةِ، وَحَجِّ الْبَيْتِ، وَصَوْمِ رَمَضَانَ»</p>
+      <p class="tr">Dari Ibnu Umar radhiyallahu 'anhuma, ia berkata: Rasulullah ﷺ bersabda: <i>"Islam dibangun di atas lima (perkara): syahadat bahwa tidak ada ilah (sesembahan) yang berhak disembah selain Allah dan bahwa Muhammad adalah utusan Allah, mendirikan shalat, menunaikan zakat, haji ke Baitullah, dan puasa Ramadhan."</i></p>
+      <p class="src">HR. Al-Bukhari no. 8 dan Muslim no. 16 — muttafaqun 'alaih</p>
+    </div>
+
+    <h3>3.1.2 Rantai Periwayatan (Sanad)</h3>
+    <p>Hadis ini diriwayatkan oleh <b>Abdullah bin Umar bin Al-Khattab</b> radhiyallahu 'anhuma, salah satu sahabat yang paling banyak meriwayatkan hadis (1.630 hadis). Sanad lengkapnya:</p>
+    <ol>
+      <li>Rasulullah ﷺ bersabda di majelis bersama sahabat.</li>
+      <li>Abdullah bin Umar radhiyallahu 'anhuma mendengar langsung dari Nabi ﷺ.</li>
+      <li>Nafi' Maula Ibnu Umar (bekas budak Ibnu Umar) meriwayatkan dari Ibnu Umar.</li>
+      <li>Ibnu Juraij, Malik bin Anas, dan ulama lain meriwayatkan dari Nafi'.</li>
+      <li>Dari jalur-jalur ini, Al-Bukhari dan Muslim meriwayatkannya dalam Shahih mereka.</li>
+    </ol>
+    <p>Keunikan hadis ini: meskipun diriwayatkan oleh Ibnu Umar, ia juga diriwayatkan oleh sahabat lain seperti Abu Hurairah, Ibnu Abbas, dan Jabir bin Abdullah — menunjukkan bahwa hadis ini <b>masyhur dan mutawatir maknanya</b>.</p>
+
+    <h3>3.1.3 Tabel Takhrij Hadis</h3>
+    <div class="table-wrap">
+    <table class="cmp">
+      <tr><th>Kitab</th><th>Nomor</th><th>Bab / Keterangan</th></tr>
+      <tr><td>Shahih Al-Bukhari</td><td>8</td><td>Kitab Al-Iman, bab "Islam dibangun di atas lima perkara"</td></tr>
+      <tr><td>Shahih Muslim</td><td>16</td><td>Kitab Al-Iman, bab "Rukun Islam"</td></tr>
+      <tr><td>Sunan At-Tirmidzi</td><td>2609</td><td>Kitab Al-Iman — dinilai hasan shahih</td></tr>
+      <tr><td>Sunan An-Nasa'i</td><td>4992</td><td>Kitab Al-Iman</td></tr>
+      <tr><td>Musnad Ahmad</td><td>4675</td><td>Musnad Abdullah bin Umar</td></tr>
+      <tr><td>Al-Arba'in An-Nawawiyyah</td><td>3</td><td>Hadis ketiga — pilar-pilar Islam</td></tr>
+    </table>
+    </div>
+
+    <h3>3.1.4 Mengapa Disebut "Bangunan"?</h3>
+    <p>Imam Ibnu Hajar Al-'Asqalani dalam <i>Fathul Bari</i> menjelaskan bahwa metafora "bangunan" (<i>bunya</i>) menunjukkan bahwa Islam adalah <b>struktur yang kokoh dan sistematis</b>. Setiap rukun adalah pilar yang menopang pilar lainnya. Jika satu pilar roboh, bangunan akan goyah. Inilah sebabnya para ulama fiqih menempatkan pembahasan rukun Islam di awal kitab-kitab mereka — karena tanpa memahami pilar-pilar ini, pembahasan hukum-hukum cabang lainnya tidak akan kokoh.</p>
+
+    <div class="box teori">
+      <h4>📚 Referensi Teoretis</h4>
+      <ul>
+        <li>Al-Bukhari, M. I. <i>Shahih al-Bukhari</i>. Beirut: Dar Ibn Katsir, hadis no. 8.</li>
+        <li>Muslim bin Al-Hajjaj. <i>Shahih Muslim</i>. Beirut: Dar Ihya' at-Turats al-'Arabi, hadis no. 16.</li>
+        <li>Ibnu Hajar Al-'Asqalani. <i>Fathul Bari Syarh Shahih al-Bukhari</i>. Beirut: Dar al-Ma'rifah.</li>
+        <li>Ibnu Rajab Al-Hanbali. <i>Jami'ul 'Ulum wal Hikam</i>. Kairo: Dar as-Salam, Hadis ke-3.</li>
+        <li>An-Nawawi. <i>Syarh Shahih Muslim</i>. Beirut: Dar Ihya' at-Turats al-'Arabi.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="sub32">
+  <div class="container">
+    <h2>3.2 Kosa Kata dan Makna Kandungan Hadis</h2>
+    <h3>3.2.1 "Buniya" (بُنِيَ) — Dibangun</h3>
+    <p>Kata <i>buniya</i> adalah bentuk pasil dari akar kata <i>bana-ya'bni-bunyanan</i> yang berarti <b>membangun, mendirikan, atau mendirikan bangunan</b>. Penggunaan kata ini menunjukkan bahwa Islam adalah <b>struktur yang dibangun secara sistematis</b>, bukan kumpulan aturan yang acak. Setiap rukun adalah pilar yang menopang pilar lainnya.</p>
+
+    <h3>3.2.2 "Ala Khams" (عَلَى خَمْسٍ) — Di Atas Lima</h3>
+    <p>Kata <i>khams</i> berarti <b>lima</b>. Ini menunjukkan bahwa rukun Islam ada <b>lima perkara</b> — tidak kurang dan tidak lebih. Para ulama sepakat bahwa kelima rukun ini adalah <b>minimum</b> yang harus dipenuhi oleh setiap muslim. Amalan-amalan lain seperti jihad, amar ma'ruf nahi munkar, dan silaturahmi adalah <b>pelengkap</b>, bukan pengganti rukun.</p>
+
+    <h3>3.2.3 Urutan Rukun dalam Hadis</h3>
+    <p>Perhatikan bahwa urutan rukun dalam hadis ini <b>berbeda</b> dengan urutan yang biasa kita kenal (syahadat, shalat, zakat, puasa, haji). Dalam hadis ini, urutannya adalah: <b>syahadat, shalat, zakat, haji, puasa</b>. Para ulama menjelaskan bahwa perbedaan urutan ini bukan karena ada yang lebih penting, tetapi karena <b>konteks pembicaraan</b> atau <b>penekanan tertentu</b>. Namun, urutan yang masyhur dan disepakati jumhur ulama adalah: syahadat, shalat, zakat, puasa, haji.</p>
+
+    <div class="table-wrap">
+    <table class="cmp">
+      <tr><th>Rukun</th><th>Bahasa Arab</th><th>Makna Bahasa</th><th>Makna Istilah</th></tr>
+      <tr><td><b>Syahadat</b></td><td>الشهادة</td><td>Kesaksian</td><td>Mengakui keesaan Allah dan kerasulan Muhammad ﷺ</td></tr>
+      <tr><td><b>Shalat</b></td><td>الصلاة</td><td>Doa</td><td>Ibadah wajib yang terdiri dari ucapan dan perbuatan tertentu</td></tr>
+      <tr><td><b>Zakat</b></td><td>الزكاة</td><td>Penyucian</td><td>Mengeluarkan sebagian harta untuk yang berhak</td></tr>
+      <tr><td><b>Puasa</b></td><td>الصوم</td><td>Menahan</td><td>Menahan diri dari makan, minum, dan hal yang membatalkan</td></tr>
+      <tr><td><b>Haji</b></td><td>الحج</td><td>Berkunjung</td><td>Menunjungi Baitullah untuk melaksanakan ibadah tertentu</td></tr>
+    </table>
+    </div>
+
+    <div class="box kasus">
+      <h4>📖 Studi Kasus 2: Mengapa Urutan Berbeda?</h4>
+      <p>Dalam hadis Jibril (Pertemuan 2), urutan rukun Islam adalah: syahadat, shalat, zakat, puasa, haji. Namun dalam hadis Ibnu Umar ini, urutannya: syahadat, shalat, zakat, haji, puasa. Mengapa berbeda?</p>
+      <p><b>Penjelasan Ulama:</b> Imam An-Nawawi menjelaskan bahwa perbedaan urutan ini karena <b>konteks pembicaraan</b>. Dalam hadis Jibril, Nabi ﷺ menjawab pertanyaan tentang "apa itu Islam" — maka diurutkan sesuai frekuensi pelaksanaan (shalat 5x sehari, zakat setahun sekali, puasa sebulan, haji seumur hidup). Dalam hadis Ibnu Umar, penekanan pada <b>haji sebelum puasa</b> mungkin karena konteks pembicaraan tentang ibadah yang membutuhkan perjalanan jauh.</p>
+      <p><b>Pembelajaran:</b> Perbedaan urutan tidak berarti ada yang lebih penting. Semua rukun sama pentingnya dan harus dilaksanakan sesuai kemampuannya.</p>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="sub33">
+  <div class="container">
+    <h2>3.3 Rukun Pertama: Syahadatain</h2>
+    <h3>3.3.1 Makna Syahadat</h3>
+    <p><b>Syahadat</b> (الشهادة) secara bahasa berarti <b>kesaksian</b>. Secara istilah, syahadat adalah <b>mengakui dengan lisan, meyakini dengan hati, dan mengamalkan dengan anggota badan</b> bahwa tidak ada ilah (sesembahan) yang berhak disembah selain Allah, dan Muhammad adalah utusan Allah.</p>
+    <p>Syahadat terdiri dari <b>dua kalimat</b>:</p>
+    <ol>
+      <li><b>Syahadat Tauhid (شهادة التوحيد):</b> <i>"Asyhadu alla ilaha illallah"</i> — Aku bersaksi bahwa tidak ada ilah yang berhak disembah selain Allah.</li>
+      <li><b>Syahadat Rasul (شهادة الرسالة):</b> <i>"Wa asyhadu anna Muhammadan rasulullah"</i> — Dan aku bersaksi bahwa Muhammad adalah utusan Allah.</li>
+    </ol>
+
+    <h3>3.3.2 Syarat Sah Syahadat</h3>
+    <p>Para ulama menyebutkan <b>tujuh syarat</b> syahadat agar sah dan diterima:</p>
+    <div class="table-wrap">
+    <table class="cmp">
+      <tr><th>No</th><th>Syarat</th><th>Arab</th><th>Makna</th><th>Contoh</th></tr>
+      <tr><td>1</td><td><b>Ilmu</b></td><td>العلم</td><td>Memahami makna syahadat</td><td>Tahu bahwa Allah Esa dan Muhammad ﷺ utusan-Nya</td></tr>
+      <tr><td>2</td><td><b>Yakin</b></td><td>اليقين</td><td>Tidak ragu-ragu</td><td>Yakin tanpa keraguan bahwa Allah itu Esa</td></tr>
+      <tr><td>3</td><td><b>Ikhlas</b></td><td>الإخلاص</td><td>Murni karena Allah</td><td>Mengucapkan syahadat bukan karena paksaan atau kepentingan</td></tr>
+      <tr><td>4</td><td><b>Jujur</b></td><td>الصدق</td><td>Sesuai hati dan lisan</td><td>Hati dan lisan sama-sama mengakui</td></tr>
+      <tr><td>5</td><td><b>Cinta</b></td><td>المحبة</td><td>Mencintai Allah dan Rasul-Nya</td><td>Lebih mencintai Allah dari segalanya</td></tr>
+      <tr><td>6</td><td><b>Tunduk</b></td><td>الانقياد</td><td>Melaksanakan perintah</td><td>Melaksanakan syariat Islam</td></tr>
+      <tr><td>7</td><td><b>Menerima</b></td><td>القبول</td><td>Menerima konsekuensinya</td><td>Menerima semua konsekuensi menjadi muslim</td></tr>
+    </table>
+    </div>
+
+    <h3>3.3.3 Dalil Pendukung</h3>
+    <div class="ayat">
+      <p class="ar">شَهِدَ اللَّهُ أَنَّهُ لَا إِلَٰهَ إِلَّا هُوَ وَالْمَلَائِكَةُ وَأُولُو الْعِلْمِ قَائِمًا بِالْقِسْطِ ۚ لَا إِلَٰهَ إِلَّا هُوَ الْعَزِيزُ الْحَكِيمُ</p>
+      <p class="tr">"Allah menyatakan bahwasanya tidak ada ilah (yang berhak disembah) melainkan Dia, Yang menegakkan keadilan. Para malaikat dan orang-orang yang berilmu (juga menyatakan yang demikian itu). Tidak ada ilah (yang berhak disembah) melainkan Dia, Yang Maha Perkasa lagi Maha Bijaksana."</p>
+      <p class="ref">QS. Ali 'Imran [3]: 18</p>
+    </div>
+    <div class="ayat">
+      <p class="ar">فَاعْلَمْ أَنَّهُ لَا إِلَٰهَ إِلَّا اللَّهُ وَاسْتَغْفِرْ لِذَنْبِكَ وَلِلْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ ۗ وَاللَّهُ يَعْلَمُ مُتَقَلَّبَكُمْ وَمَثْوَاكُمْ</p>
+      <p class="tr">"Maka ketahuilah, bahwa sesungguhnya tidak ada ilah (sesembahan, tuhan) selain Allah dan mohonlah ampunan bagi dosamu dan bagi (dosa) orang-orang mukmin, laki-laki dan perempuan. Dan Allah mengetahui tempat kamu berusaha dan tempat kamu tinggal."</p>
+      <p class="ref">QS. Muhammad [47]: 19</p>
+    </div>
+
+    <div class="box kasus">
+      <h4>📖 Studi Kasus 3: Syahadat Bukan Sekadar Ucapan</h4>
+      <p>Seorang non-muslim mengucapkan syahadat karena ingin menikah dengan muslimah, namun tidak melaksanakan shalat dan tidak mempelajari Islam. Apakah ia sah sebagai muslim?</p>
+      <p><b>Jawaban Ulama:</b> Secara lahiriah, ia sah sebagai muslim karena telah mengucapkan syahadat. Namun, syahadatnya <b>tidak sempurna</b> karena tidak memenuhi syarat-syaratnya (ilmu, yakin, ikhlas, jujur, cinta, tunduk, menerima). Ia perlu belajar Islam dan melaksanakan syariat agar syahadatnya sempurna.</p>
+      <p><b>Pembelajaran:</b> Syahadat bukan sekadar "tiket masuk" Islam, tetapi <b>komitmen seumur hidup</b> untuk belajar, yakin, ikhlas, jujur, cinta, tunduk, dan menerima konsekuensinya.</p>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="sub34">
+  <div class="container">
+    <h2>3.4 Rukun Kedua: Shalat</h2>
+    <h3>3.4.1 Makna Shalat</h3>
+    <p><b>Shalat</b> (الصلاة) secara bahasa berarti <b>doa</b>. Secara istilah, shalat adalah <b>ibadah yang terdiri dari ucapan dan perbuatan tertentu, dimulai dengan takbir dan diakhiri dengan salam, dengan syarat-syarat yang telah ditentukan</b>.</p>
+    <p>Shalat adalah <b>rukun Islam yang paling penting setelah syahadat</b>. Ia disebut sebagai <i>"tiang agama"</i> (<i>'amud ad-din</i>) — jika shalat seseorang baik, baiklah seluruh amalnya; jika shalat seseorang rusak, rusaklah seluruh amalnya.</p>
+
+    <h3>3.4.2 Hukum dan Kewajiban Shalat</h3>
+    <ul>
+      <li><b>Hukum:</b> Fardhu 'ain (wajib bagi setiap muslim yang baligh dan berakal).</li>
+      <li><b>Jumlah:</b> 5 waktu dalam sehari semalam (Subuh, Dzuhur, Ashar, Maghrib, Isya).</li>
+      <li><b>Rakaat:</b> Subuh 2, Dzuhur 4, Ashar 4, Maghrib 3, Isya 4.</li>
+      <li><b>Waktu:</b> Setiap shalat memiliki waktu tertentu yang tidak boleh dilanggar.</li>
+    </ul>
+
+    <h3>3.4.3 Syarat Sah Shalat</h3>
+    <div class="table-wrap">
+    <table class="cmp">
+      <tr><th>Syarat</th><th>Penjelasan</th><th>Contoh</th></tr>
+      <tr><td><b>Suci dari hadas</b></td><td>Berwudhu atau mandi wajib</td><td>Wudhu sebelum shalat</td></tr>
+      <tr><td><b>Suci badan, pakaian, tempat</b></td><td>Bebas dari najis</td><td>Pakaian bersih dari kotoran</td></tr>
+      <tr><td><b>Menutup aurat</b></td><td>Menutup bagian tubuh yang wajib ditutup</td><td>Laki-laki: pusar-lutut; Perempuan: seluruh tubuh kecuali wajah dan telapak tangan</td></tr>
+      <tr><td><b>Menghadap kiblat</b></td><td>Menghadap Ka'bah di Makkah</td><td>Menggunakan kompas kiblat</td></tr>
+      <tr><td><b>Masuk waktu</b></td><td>Shalat dilaksanakan pada waktunya</td><td>Tidak shalat Dzuhur sebelum waktu Dzuhur masuk</td></tr>
+    </table>
+    </div>
+
+    <h3>3.4.4 Hikmah Shalat</h3>
+    <ul>
+      <li><b>Mencegah perbuatan keji dan mungkar:</b> <i>"Sesungguhnya shalat itu mencegah dari (perbuatan-perbuatan) keji dan mungkar."</i> (QS. Al-'Ankabut [29]: 45)</li>
+      <li><b>Mengingat Allah:</b> Shalat adalah dzikir terbesar — mengingatkan hati akan kehadiran Allah.</li>
+      <li><b>Melatih disiplin:</b> Shalat pada waktunya melatih kedisiplinan dan manajemen waktu.</li>
+      <li><b>Menjaga kebersihan:</b> Wudhu sebelum shalat melatih kebersihan fisik dan spiritual.</li>
+      <li><b>Mempererat ukhuwah:</b> Shalat berjamaah memperkuat persaudaraan antar muslim.</li>
+    </ul>
+
+    <div class="ayat">
+      <p class="ar">وَأَقِمِ الصَّلَاةَ ۖ إِنَّ الصَّلَاةَ تَنْهَىٰ عَنِ الْفَحْشَاءِ وَالْمُنْكَرِ ۗ وَلَذِكْرُ اللَّهِ أَكْبَرُ ۗ وَاللَّهُ يَعْلَمُ مَا تَصْنَعُونَ</p>
+      <p class="tr">"Dan dirikanlah shalat. Sesungguhnya shalat itu mencegah dari (perbuatan-perbuatan) keji dan mungkar. Dan sesungguhnya mengingat Allah (shalat) adalah lebih besar (keutamaannya dari ibadat-ibadat yang lain). Dan Allah mengetahui apa yang kamu kerjakan."</p>
+      <p class="ref">QS. Al-'Ankabut [29]: 45</p>
+    </div>
+
+    <div class="box waspada">
+      <h4>⚠️ Kesalahan yang Sering Terjadi dalam Shalat</h4>
+      <ul>
+        <li><b>Shalat tidak khusyuk:</b> Pikiran melayang ke mana-mana, tidak hadir hati.</li>
+        <li><b>Shalat terburu-buru:</b> Tidak tuma'ninah (tenang) dalam setiap gerakan.</li>
+        <li><b>Shalat di luar waktu:</b> Menunda-nunda shalat hingga keluar waktu.</li>
+        <li><b>Shalat tanpa wudhu:</b> Tidak suci dari hadas sebelum shalat.</li>
+        <li><b>Shalat tidak menghadap kiblat:</b> Tidak memastikan arah kiblat yang benar.</li>
+      </ul>
+    </div>
+
+    <div class="box kasus">
+      <h4>📖 Studi Kasus 4: Shalat yang Tidak Khusyuk</h4>
+      <p>Seorang siswa shalat Dzuhur di masjid sekolah. Namun, selama shalat, ia memikirkan tugas matematika yang belum selesai, pertandingan sepak bola sore hari, dan rencana nongkrong dengan teman. Setelah salam, ia tidak ingat apa yang ia baca dalam shalat.</p>
+      <p><b>Analisis:</b> Shalatnya <b>sah secara fiqih</b> (karena memenuhi syarat dan rukun), namun <b>tidak sempurna</b> karena tidak khusyuk. Nabi ﷺ bersabda: <i>"Sesungguhnya seseorang shalat, namun tidak dicatat baginya kecuali sepersepuluh, sepersembilan, seperdelapan, sepertujuh, seperenam, seperlima, seperempat, sepertiga, atau setengahnya."</i> (HR. Ahmad) — tergantung kadar kekhusyukannya.</p>
+      <p><b>Solusi:</b> Latih kekhusyukan dengan: (1) memahami makna bacaan shalat, (2) shalat dengan tenang (tuma'ninah), (3) menghilangkan gangguan sebelum shalat, (4) mengingat bahwa kita sedang berhadapan dengan Allah.</p>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="sub35">
+  <div class="container">
+    <h2>3.5 Rukun Ketiga: Zakat</h2>
+    <h3>3.5.1 Makna Zakat</h3>
+    <p><b>Zakat</b> (الزكاة) secara bahasa berarti <b>penyucian, pertumbuhan, dan keberkahan</b>. Secara istilah, zakat adalah <b>mengeluarkan sebagian harta yang telah mencapai nisab dan haul untuk diberikan kepada yang berhak menerimanya (asnaf)</b>.</p>
+    <p>Zakat disebut <i>"penyucian"</i> karena ia <b>mensucikan harta</b> dari hak orang lain, dan <b>mensucikan jiwa</b> dari sifat kikir dan cinta dunia. Ia juga disebut <i>"pertumbuhan"</i> karena harta yang dizakati akan <b>berkah dan berkembang</b> di sisi Allah.</p>
+
+    <h3>3.5.2 Hukum dan Kewajiban Zakat</h3>
+    <ul>
+      <li><b>Hukum:</b> Fardhu 'ain bagi setiap muslim yang hartanya telah mencapai <b>nisab</b> (batas minimum) dan <b>haul</b> (satu tahun hijriyah).</li>
+      <li><b>Nisab emas:</b> 85 gram emas.</li>
+      <li><b>Nisab perak:</b> 595 gram perak.</li>
+      <li><b>Nisab uang:</b> setara dengan 85 gram emas.</li>
+      <li><b>Kadar zakat:</b> 2,5% dari harta yang telah mencapai nisab dan haul.</li>
+    </ul>
+
+    <h3>3.5.3 Delapan Asnaf Penerima Zakat</h3>
+    <div class="table-wrap">
+    <table class="cmp">
+      <tr><th>No</th><th>Asnaf</th><th>Arab</th><th>Keterangan</th></tr>
+      <tr><td>1</td><td><b>Fakir</b></td><td>الفقراء</td><td>Orang yang tidak memiliki harta dan tidak mampu bekerja</td></tr>
+      <tr><td>2</td><td><b>Miskin</b></td><td>المساكين</td><td>Orang yang memiliki harta namun tidak mencukupi kebutuhan</td></tr>
+      <tr><td>3</td><td><b>Amil</b></td><td>العاملين</td><td>Pengurus zakat (panitia, pengelola)</td></tr>
+      <tr><td>4</td><td><b>Mualaf</b></td><td>المؤلفة</td><td>Orang yang baru masuk Islam atau diharapkan masuk Islam</td></tr>
+      <tr><td>5</td><td><b>Riqab</b></td><td>الرقاب</td><td>Budak yang ingin memerdekakan diri (zaman sekarang: pembebasan tahanan)</td></tr>
+      <tr><td>6</td><td><b>Gharim</b></td><td>الغارمين</td><td>Orang yang berutang untuk kepentingan yang dibenarkan syariat</td></tr>
+      <tr><td>7</td><td><b>Fisabilillah</b></td><td>في سبيل الله</td><td>Orang yang berjuang di jalan Allah (dakwah, pendidikan, dll)</td></tr>
+      <tr><td>8</td><td><b>Ibnu Sabil</b></td><td>ابن السبيل</td><td>Musafir yang kehabisan bekal dalam perjalanan yang dibenarkan</td></tr>
+    </table>
+    </div>
+
+    <h3>3.5.4 Hikmah Zakat</h3>
+    <ul>
+      <li><b>Menyucikan harta:</b> Harta yang dizakati akan berkah dan berkembang.</li>
+      <li><b>Menyucikan jiwa:</b> Membersihkan hati dari sifat kikir dan cinta dunia.</li>
+      <li><b>Mengurangi kesenjangan sosial:</b> Zakat mendistribusikan kekayaan dari kaya ke miskin.</li>
+      <li><b>Mempererat ukhuwah:</b> Zakat menciptakan rasa saling peduli antar muslim.</li>
+      <li><b>Mendorong ekonomi:</b> Zakat yang disalurkan dengan baik dapat menggerakkan ekonomi umat.</li>
+    </ul>
+
+    <div class="ayat">
+      <p class="ar">خُذْ مِنْ أَمْوَالِهِمْ صَدَقَةً تُطَهِّرُهُمْ وَتُزَكِّيهِمْ بِهَا وَصَلِّ عَلَيْهِمْ ۖ إِنَّ صَلَاتَكَ سَكَنٌ لَهُمْ ۗ وَاللَّهُ سَمِيعٌ عَلِيمٌ</p>
+      <p class="tr">"Ambillah zakat dari sebagian harta mereka, dengan zakat itu kamu membersihkan dan mensucikan mereka dan mendoalah untuk mereka. Sesungguhnya doa kamu itu (menjadi) ketenteraman jiwa bagi mereka. Dan Allah Maha Mendengar lagi Maha Mengetahui."</p>
+      <p class="ref">QS. At-Taubah [9]: 103</p>
+    </div>
+
+    <div class="box kasus">
+      <h4>📖 Studi Kasus 5: Zakat di Era Modern</h4>
+      <p>Seorang pengusaha muslim memiliki harta Rp1 miliar yang telah disimpan selama satu tahun. Berapa zakat yang harus ia keluarkan?</p>
+      <p><b>Perhitungan:</b></p>
+      <ul>
+        <li>Nisab emas (85 gram) × harga emas saat ini (misal Rp1.000.000/gram) = Rp85.000.000.</li>
+        <li>Harta Rp1 miliar > nisab Rp85 juta → <b>wajib zakat</b>.</li>
+        <li>Zakat = 2,5% × Rp1.000.000.000 = <b>Rp25.000.000</b>.</li>
+      </ul>
+      <p><b>Pembelajaran:</b> Zakat bukan hanya untuk "orang kaya raya", tetapi untuk setiap muslim yang hartanya telah mencapai nisab. Di era modern, zakat bisa disalurkan melalui <b>Lembaga Amil Zakat (LAZ)</b> yang terpercaya seperti BAZNAS, Dompet Dhuafa, atau Rumah Zakat.</p>
+    </div>
+
+    <div class="box tips">
+      <h4>💡 Tips Praktis untuk Pelajar</h4>
+      <ul>
+        <li><b>Mulai dari sedekah:</b> Meskipun belum wajib zakat, biasakan bersedekah sejak dini.</li>
+        <li><b>Hitung harta tahunan:</b> Setiap tahun, hitung harta simpanan dan keluarkan zakat jika mencapai nisab.</li>
+        <li><b>Salurkan melalui LAZ terpercaya:</b> Pastikan zakat disalurkan kepada yang berhak.</li>
+        <li><b>Edukasi keluarga:</b> Ajak keluarga untuk memahami dan mengamalkan zakat.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="sub36">
+  <div class="container">
+    <h2>3.6 Rukun Keempat: Puasa Ramadhan</h2>
+    <h3>3.6.1 Makna Puasa</h3>
+    <p><b>Puasa</b> (الصوم) secara bahasa berarti <b>menahan</b>. Secara istilah, puasa adalah <b>menahan diri dari makan, minum, dan hal-hal yang membatalkan puasa, dari terbit fajar (subuh) hingga terbenam matahari (maghrib), dengan niat karena Allah</b>.</p>
+    <p>Puasa Ramadhan adalah <b>puasa wajib</b> yang dilaksanakan selama satu bulan penuh di bulan Ramadhan. Ia disebut sebagai <i>"perisai"</i> (<i>junnah</i>) — melindungi muslim dari api neraka dan dari perbuatan dosa.</p>
+
+    <h3>3.6.2 Hukum dan Kewajiban Puasa</h3>
+    <ul>
+      <li><b>Hukum:</b> Fardhu 'ain bagi setiap muslim yang baligh, berakal, sehat, dan mukim (tidak bepergian).</li>
+      <li><b>Waktu:</b> Satu bulan penuh di bulan Ramadhan (29 atau 30 hari).</li>
+      <li><b>Mulai:</b> Dari terbit fajar (subuh) hingga terbenam matahari (maghrib).</li>
+      <li><b>Niat:</b> Harus niat di malam hari (sebelum subuh) untuk puasa wajib.</li>
+    </ul>
+
+    <h3>3.6.3 Syarat Sah Puasa</h3>
+    <div class="table-wrap">
+    <table class="cmp">
+      <tr><th>Syarat</th><th>Penjelasan</th><th>Contoh</th></tr>
+      <tr><td><b>Islam</b></td><td>Pelaku harus muslim</td><td>Non-muslim tidak wajib puasa</td></tr>
+      <tr><td><b>Baligh</b></td><td>Telah mencapai usia dewasa</td><td>Anak kecil tidak wajib, namun dianjurkan latihan</td></tr>
+      <tr><td><b>Berakal</b></td><td>Tidak gila atau pingsan</td><td>Orang gila tidak wajib puasa</td></tr>
+      <tr><td><b>Niat</b></td><td>Niat di malam hari</td><td>Niat puasa Ramadhan sebelum subuh</td></tr>
+      <tr><td><b>Bersih dari haid dan nifas</b></td><td>Wanita harus suci</td><td>Wanita haid tidak puasa, namun wajib qadha</td></tr>
+    </table>
+    </div>
+
+    <h3>3.6.4 Hal yang Membatalkan Puasa</h4>
+    <ul>
+      <li><b>Makan dan minum dengan sengaja:</b> Jika tidak sengaja (lupa), puasa tidak batal.</li>
+      <li><b>Bersetubuh:</b> Hubungan suami-istri di siang hari Ramadhan.</li>
+      <li><b>Muntah dengan sengaja:</b> Jika tidak sengaja, puasa tidak batal.</li>
+      <li><b>Haid dan nifas:</b> Wanita yang haid atau nifas harus berbuka dan qadha.</li>
+      <li><b>Murtad:</b> Keluar dari Islam (na'udzu billah).</li>
+    </ul>
+
+    <h3>3.6.5 Hikmah Puasa</h3>
+    <ul>
+      <li><b>Melatih kesabaran:</b> Puasa melatih kesabaran dalam menahan hawa nafsu.</li>
+      <li><b>Merasakan penderitaan orang miskin:</b> Lapar dan haus mengingatkan kita pada mereka yang kelaparan.</li>
+      <li><b>Menyehatkan tubuh:</b> Puasa memberikan istirahat bagi sistem pencernaan.</li>
+      <li><b>Meningkatkan taqwa:</b> <i>"Hai orang-orang yang beriman, diwajibkan atas kamu berpuasa sebagaimana diwajibkan atas orang-orang sebelum kamu agar kamu bertakwa."</i> (QS. Al-Baqarah [2]: 183)</li>
+      <li><b>Mendekatkan diri kepada Allah:</b> Puasa adalah ibadah rahasia — hanya Allah yang tahu apakah kita benar-benar puasa atau tidak.</li>
+    </ul>
+
+    <div class="ayat">
+      <p class="ar">يَا أَيُّهَا الَّذِينَ آمَنُوا كُتِبَ عَلَيْكُمُ الصِّيَامُ كَمَا كُتِبَ عَلَى الَّذِينَ مِنْ قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ</p>
+      <p class="tr">"Hai orang-orang yang beriman, diwajibkan atas kamu berpuasa sebagaimana diwajibkan atas orang-orang sebelum kamu agar kamu bertakwa."</p>
+      <p class="ref">QS. Al-Baqarah [2]: 183</p>
+    </div>
+
+    <div class="box kasus">
+      <h4>📖 Studi Kasus 6: Puasa di Negara 4 Musim</h4>
+      <p>Muslim yang tinggal di negara dengan 4 musim (seperti Eropa atau Amerika) menghadapi tantangan: di musim panas, siang hari bisa mencapai 20 jam; di musim dingin, hanya 4 jam. Bagaimana hukum puasanya?</p>
+      <p><b>Jawaban Ulama:</b> Para ulama kontemporer (seperti Yusuf Qaradhawi dan Majelis Fatwa Eropa) menyatakan bahwa muslim di negara tersebut boleh:</p>
+      <ul>
+        <li><b>Mengikuti waktu Makkah:</b> Puasa sesuai waktu subuh-maghrib di Makkah.</li>
+        <li><b>Mengikuti negara terdekat yang moderat:</b> Puasa sesuai waktu negara terdekat yang memiliki waktu moderat (misal 14-16 jam).</li>
+        <li><b>Tetap mengikuti waktu lokal:</b> Jika mampu, puasa sesuai waktu lokal (meski panjang).</li>
+      </ul>
+      <p><b>Pembelajaran:</b> Islam adalah agama yang <b>mudah dan fleksibel</b>. Allah tidak membebani hamba-Nya di luar kemampuan. Jika puasa 20 jam terlalu berat, boleh mengikuti waktu yang lebih moderat.</p>
+    </div>
+
+    <div class="box waspada">
+      <h4>⚠️ Kesalahan yang Sering Terjadi dalam Puasa</h4>
+      <ul>
+        <li><b>Puasa hanya menahan lapar:</b> Tidak menahan lisan dari ghibah, dusta, dan perkataan sia-sia.</li>
+        <li><b>Berlebih-lebihan saat berbuka:</b> Makan berlebihan hingga kekenyangan, padahal tujuan puasa adalah kesederhanaan.</li>
+        <li><b>Tidak niat di malam hari:</b> Untuk puasa wajib, niat harus di malam hari (sebelum subuh).</li>
+        <li><b>Menunda qadha:</b> Menunda qadha puasa hingga Ramadhan berikutnya tanpa uzur.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="sub37">
+  <div class="container">
+    <h2>3.7 Rukun Kelima: Haji ke Baitullah</h2>
+    <h3>3.7.1 Makna Haji</h3>
+    <p><b>Haji</b> (الحج) secara bahasa berarti <b>berkunjung atau menuju</b>. Secara istilah, haji adalah <b>berkunjung ke Baitullah (Ka'bah) di Makkah untuk melaksanakan ibadah tertentu pada waktu tertentu, dengan syarat-syarat yang telah ditentukan</b>.</p>
+    <p>Haji adalah <b>rukun Islam yang terakhir</b> dan hanya wajib <b>sekali seumur hidup</b> bagi yang mampu. Ia disebut sebagai <i>"ibadah yang lengkap"</i> karena melibatkan harta, fisik, dan waktu — sekaligus menjadi <b>simbol persatuan umat Islam</b> dari seluruh dunia.</p>
+
+    <h3>3.7.2 Hukum dan Kewajiban Haji</h3>
+    <ul>
+      <li><b>Hukum:</b> Fardhu 'ain <b>sekali seumur hidup</b> bagi setiap muslim yang <b>mampu</b>.</li>
+      <li><b>Kemampuan:</b> Mampu secara fisik, finansial, dan keamanan perjalanan.</li>
+      <li><b>Waktu:</b> Bulan Dzulhijjah (tanggal 8-12).</li>
+      <li><b>Tempat:</b> Makkah, Arafah, Muzdalifah, dan Mina.</li>
+    </ul>
+
+    <h3>3.7.3 Rukun Haji</h3>
+    <div class="table-wrap">
+    <table class="cmp">
+      <tr><th>No</th><th>Rukun Haji</th><th>Arab</th><th>Keterangan</th></tr>
+      <tr><td>1</td><td><b>Ihram</b></td><td>الإحرام</td><td>Niat haji dengan memakai pakaian ihram (2 helai kain putih)</td></tr>
+      <tr><td>2</td><td><b>Wukuf di Arafah</b></td><td>الوقوف بعرفة</td><td>Berdiri di Arafah pada tanggal 9 Dzulhijjah (puncak haji)</td></tr>
+      <tr><td>3</td><td><b>Tawaf Ifadah</b></td><td>طواف الإفاضة</td><td>Mengelilingi Ka'bah 7 kali setelah wukuf</td></tr>
+      <tr><td>4</td><td><b>Sa'i</b></td><td>السعي</td><td>Berlari-lari kecil antara Shafa dan Marwah 7 kali</td></tr>
+      <tr><td>5</td><td><b>Tahallul</b></td><td>التحلل</td><td>Mencukur atau memotong rambut setelah selesai haji</td></tr>
+      <tr><td>6</td><td><b>Tertib</b></td><td>الترتيب</td><td>Melaksanakan rukun secara berurutan</td></tr>
+    </table>
+    </div>
+
+    <h3>3.7.4 Hikmah Haji</h3>
+    <ul>
+      <li><b>Simbol persatuan:</b> Jutaan muslim dari seluruh dunia berkumpul dengan pakaian yang sama, tanpa perbedaan status sosial.</li>
+      <li><b>Latihan kesabaran:</b> Haji membutuhkan kesabaran fisik, mental, dan finansial.</li>
+      <li><b>Penghapusan dosa:</b> <i>"Haji yang mabrur tidak ada balasan yang pantas baginya kecuali surga."</i> (HR. Bukhari-Muslim)</li>
+      <li><b>Mengingat akhirat:</b> Pakaian ihram mengingatkan pada kain kafan — bahwa kita akan mati dan menghadap Allah.</li>
+      <li><b>Memperkuat ukhuwah:</b> Haji mempertemukan muslim dari berbagai negara, budaya, dan bahasa.</li>
+    </ul>
+
+    <div class="ayat">
+      <p class="ar">وَلِلَّهِ عَلَى النَّاسِ حِجُّ الْبَيْتِ مَنِ اسْتَطَاعَ إِلَيْهِ سَبِيلًا ۚ وَمَنْ كَفَرَ فَإِنَّ اللَّهَ غَنِيٌّ عَنِ الْعَالَمِينَ</p>
+      <p class="tr">"Mengerjakan haji adalah kewajiban manusia terhadap Allah, yaitu (bagi) orang yang sanggup mengadakan perjalanan ke Baitullah; Barangsiapa mengingkari (kewajiban haji), maka sesungguhnya Allah Maha Kaya (tidak memerlukan sesuatu) dari semesta alam."</p>
+      <p class="ref">QS. Ali 'Imran [3]: 97</p>
+    </div>
+
+    <div class="box kasus">
+      <h4>📖 Studi Kasus 7: Haji bagi yang Belum Mampu</h4>
+      <p>Seorang muslim ingin haji, namun secara finansial belum mampu (hartanya belum mencapai nisab haji). Apakah ia berdosa jika menunda haji?</p>
+      <p><b>Jawaban:</b> <b>Tidak berdosa</b>, karena haji hanya wajib bagi yang <b>mampu</b>. Namun, ia harus <b>berusaha</b> untuk menabung dan mempersiapkan diri agar bisa haji di masa depan. Nabi ﷺ bersabda: <i>"Bersegeralah melaksanakan haji, karena seseorang tidak tahu apa yang akan terjadi padanya."</i> (HR. Ahmad)</p>
+      <p><b>Pembelajaran:</b> Haji adalah <b>undangan Allah</b>. Jika kita diundang, bersegeralah memenuhi undangan-Nya. Namun, jika belum mampu, bersabarlah dan terus berusaha.</p>
+    </div>
+
+    <div class="box tips">
+      <h4>💡 Tips Persiapan Haji</h4>
+      <ul>
+        <li><b>Menabung sejak dini:</b> Sisihkan penghasilan setiap bulan untuk tabungan haji.</li>
+        <li><b>Belajar manasik:</b> Pelajari tata cara haji sebelum berangkat.</li>
+        <li><b>Memperbaiki hubungan:</b> Minta maaf kepada orang-orang yang pernah disakiti sebelum berangkat.</li>
+        <li><b>Persiapan fisik:</b> Latih kesehatan fisik karena haji membutuhkan stamina yang kuat.</li>
+        <li><b>Persiapan mental:</b> Siapkan mental untuk menghadapi kerumunan dan cuaca ekstrem.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="kesimpulan">
+  <div class="container">
+    <h2>Kesimpulan</h2>
+    <p>Hadis ketiga Arba'in mengajarkan bahwa Islam adalah <b>bangunan yang kokoh</b> yang ditopang oleh lima pilar: Syahadatain, Shalat, Zakat, Puasa Ramadhan, dan Haji. Setiap pilar memiliki peran penting dalam membentuk karakter muslim yang utuh.</p>
+    <p><b>Syahadat</b> adalah fondasi — tanpa syahadat, seseorang tidak dianggap muslim. <b>Shalat</b> adalah tiang utama — tanpanya, bangunan keislaman roboh. <b>Zakat</b> adalah dinding sosial — ia menghubungkan muslim kaya dengan miskin. <b>Puasa</b> adalah atap spiritual — ia melindungi dari api neraka dan melatih kesabaran. <b>Haji</b> adalah puncak perjalanan — ia menyatukan umat Islam dari seluruh dunia.</p>
+    <p>Bagi pelajar dan pendidik, hadis ini adalah pengingat bahwa keislaman yang sempurna membutuhkan <b>pengamalan kelima rukun</b> secara utuh. Tidak boleh memilih-milih — semua harus dilaksanakan sesuai kemampuannya. Guru perlu menanamkan bahwa rukun Islam bukan sekadar "daftar kewajiban", tetapi <b>sistem kehidupan</b> yang membentuk karakter muslim yang taat, peduli, sabar, dan bersatu.</p>
+    <p>Sebagai penutup, mari kita renungkan sabda Nabi ﷺ: <i>"Islam dibangun di atas lima (perkara)..."</i> Semoga kita termasuk orang-orang yang kokoh bangunan keislamannya, dengan kelima pilar yang sempurna.</p>
+  </div>
+</section>
+
+<section class="block" style="border-bottom:none">
+  <div class="container">
+    <h2>📚 Daftar Pustaka</h2>
+    <ol>
+      <li>Al-Bukhari, M. I. <i>Shahih al-Bukhari</i>. Beirut: Dar Ibn Katsir, hadis no. 8.</li>
+      <li>Muslim bin Al-Hajjaj. <i>Shahih Muslim</i>. Beirut: Dar Ihya' at-Turats al-'Arabi, hadis no. 16.</li>
+      <li>Ibnu Hajar Al-'Asqalani. <i>Fathul Bari Syarh Shahih al-Bukhari</i>. Beirut: Dar al-Ma'rifah.</li>
+      <li>Ibnu Rajab Al-Hanbali. <i>Jami'ul 'Ulum wal Hikam</i>. Kairo: Dar as-Salam, Hadis ke-3.</li>
+      <li>An-Nawawi. <i>Syarh Shahih Muslim</i>. Beirut: Dar Ihya' at-Turats al-'Arabi.</li>
+      <li>An-Nawawi. <i>Riyadh ash-Shalihin</i>. Beirut: Dar Ibn Katsir, Kitab Al-Iman.</li>
+      <li>Al-Ghazali. <i>Ihya' 'Ulumiddin</i>. Beirut: Dar al-Ma'rifah, Kitab Asrar az-Zakat & Kitab Asrar as-Shaum.</li>
+      <li>Ibnu Qudamah. <i>Al-Mughni</i>. Riyadh: Dar 'Alam al-Kutub, bab Rukun Islam.</li>
+      <li>Kementerian Agama RI. <i>Al-Qur'an dan Terjemahnya</i> (QS. Ali 'Imran: 18, 97; Muhammad: 19; At-Taubah: 103; Al-Baqarah: 183; Al-'Ankabut: 45).</li>
+      <li>Wahbah Az-Zuhaili. <i>Al-Fiqh al-Islami wa Adillatuh</i>. Damaskus: Dar al-Fikr.</li>
+    </ol>
+    <div class="nav-foot">
+      <a href="index.html#toc">← Kembali ke Daftar Pertemuan</a>
+      <a href="#top">↑ Ke Atas</a>
+      <a href="4.html">Pertemuan 4: Penciptaan Manusia dan Takdir →</a>
+    </div>
+  </div>
+</section>
+
+<section class="uji" id="uji">
+  <div class="container">
+    <div class="uji-head">
+      <h2>📋 Uji Formatif 3 — Rukun Islam</h2>
+      <p>Bagian A: 10 PG (skor 10/soal) • Bagian B: 5 Essay (skor 20/soal) • Materi: syahadat, shalat, zakat, puasa, haji</p>
+      <p style="font-size:.8rem">Jawaban terkirim otomatis ke email penulis via formSubmit.co</p>
+    </div>
+    <div class="uji-card">
+      <form id="formUji" novalidate>
+        <input type="hidden" name="_subject" id="fSubject" value="📚 Hasil Uji Formatif 3 – Hadis Arba'in">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="Pertemuan" value="3 – Rukun Islam (Hadis ke-3)">
+        <div class="tabs">
+          <div class="tab">📝 Bagian A<br>Pilihan Ganda • 100 poin</div>
+          <div class="tab">✍️ Bagian B<br>Essay • 100 poin</div>
+          <div class="tab">📚 Materi<br>Syahadat, shalat, zakat, puasa, haji</div>
+        </div>
+        <div class="warn" id="wGlobal">⚠️ Mohon lengkapi semua data dan jawaban terlebih dahulu!</div>
+        <fieldset>
+          <legend>👤 Data Peserta Uji</legend>
+          <div class="grid2">
+            <label class="f">Nama Lengkap <span>*</span><input type="text" name="Nama Lengkap" id="dNama" required></label>
+            <label class="f">Email (untuk balasan) <span>*</span><input type="email" name="Email" id="dEmail" required></label>
+            <label class="f">Asal Sekolah / Instansi <span>*</span><input type="text" name="Asal Sekolah/Instansi" id="dAsal" required></label>
+            <label class="f">Peran <span>*</span>
+              <select name="Peran" id="dPeran" required>
+                <option value="">— Pilih Peran —</option>
+                <option>Siswa SMP IT</option><option>Santri</option><option>Guru / Pendidik</option><option>Pegiat Kajian</option><option>Umum</option>
+              </select>
+            </label>
+            <label class="f">Kelas / Rombongan Belajar<input type="text" name="Kelas/Rombel" id="dKelas"></label>
+            <label class="f">Tanggal Uji <span>*</span><input type="date" name="Tanggal Uji" id="dTgl" required></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>📋 Bagian A — Pilihan Ganda</legend>
+          <div class="warn" id="wPG">⚠️ Mohon jawab semua 10 soal pilihan ganda terlebih dahulu!</div>
+          <div id="pgWrap"></div>
+        </fieldset>
+        <fieldset>
+          <legend>✍️ Bagian B — Essay</legend>
+          <div class="warn" id="wES">⚠️ Mohon isi semua 5 soal essay!</div>
+          <div id="esWrap"></div>
+        </fieldset>
+        <div class="btns">
+          <button type="submit" class="b-send">✉️ KIRIM JAWABAN & LIHAT HASIL</button>
+          <button type="button" class="b-alt" id="btnPdf">📥 UNDUH PDF LENGKAP</button>
+          <button type="button" class="b-alt" id="btnSkor">📊 UNDUH SKOR SAJA</button>
+          <button type="button" class="b-alt" id="btnEmail">✉️ KIRIM RINGKASAN KE PENULIS</button>
+          <button type="button" class="b-reset" id="btnReset">🔄 MULAI ULANG</button>
+        </div>
+        <div class="result" id="result">
+          <div class="big" id="rBig">0</div>
+          <div class="line" id="rLine">Bagian A (PG): 0/100 | Bagian B (Essay): dinilai manual oleh penulis</div>
+          <div class="note">Bagian essay akan dikoreksi oleh penulis dan hasilnya dikirim ke email Anda.</div>
+          <div class="status" id="rStatus"></div>
+        </div>
+        <p class="foot-note">Terkirim ke: <span id="emailShow"></span> via formSubmit.co • Pertama kali kirim, silakan klik tautan aktivasi yang dikirim ke email penulis.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer style="background:#072a1f;color:#9fc7b2;text-align:center;padding:26px 22px;font-size:.82rem">
+  © 2026 Ayu Annisa, S.Pd, Gr — SMP IT ABI Center • <a href="index.html" style="color:#e6c65a">Kembali ke Beranda Buku</a>
+</footer>
+
+<script>
+const EMAIL_TUJUAN = "ayuannisa2700@gmail.com";
+const ENDPOINT = "https://formsubmit.co/ajax/" + EMAIL_TUJUAN;
+const PG = [
+ {q:"Siapa sahabat yang meriwayatkan hadis tentang rukun Islam (hadis ketiga Arba'in)?", o:["Abu Hurairah radhiyallahu 'anhu","Umar bin Al-Khattab radhiyallahu 'anhu","Abdullah bin Umar radhiyallahu 'anhuma","Anas bin Malik radhiyallahu 'anhu"], k:2},
+ {q:"Berapa jumlah rukun Islam yang disebutkan dalam hadis ini?", o:["3","4","5","6"], k:2},
+ {q:"Rukun Islam yang pertama adalah...", o:["Shalat","Zakat","Syahadat","Puasa"], k:2},
+ {q:"Shalat disebut sebagai 'tiang agama' karena...", o:["Shalat adalah ibadah paling mudah","Shalat adalah ibadah pertama yang dihisab di akhirat","Shalat hanya dilakukan sekali sehari","Shalat tidak memerlukan wudhu"], k:1},
+ {q:"Nisab zakat emas adalah...", o:["50 gram","85 gram","100 gram","150 gram"], k:1},
+ {q:"Berapa kadar zakat yang harus dikeluarkan dari harta yang telah mencapai nisab?", o:["1%","2%","2,5%","5%"], k:2},
+ {q:"Puasa Ramadhan diwajibkan berdasarkan firman Allah dalam QS...", o:["Al-Baqarah: 183","Ali 'Imran: 97","At-Taubah: 103","Al-'Ankabut: 45"], k:0},
+ {q:"Haji wajib dilaksanakan bagi muslim yang...", o:["Kaya raya","Mampu secara fisik, finansial, dan keamanan","Sudah berkeluarga","Sudah berusia 60 tahun"], k:1},
+ {q:"Rukun haji yang paling penting (puncak haji) adalah...", o:["Tawaf","Sa'i","Wukuf di Arafah","Tahallul"], k:2},
+ {q:"Berapa kali haji wajib dilaksanakan seumur hidup?", o:["Setiap tahun","Sekali seumur hidup","Tiga kali","Tidak ada batasan"], k:1}
+];
+const ES = [
+ "Jelaskan makna metafora 'bangunan' dalam hadis rukun Islam! Mengapa kelima rukun ini disebut sebagai pilar-pilar Islam?",
+ "Analisis syarat-syarat syahadat (ilmu, yakin, ikhlas, jujur, cinta, tunduk, menerima)! Mengapa semua syarat ini harus dipenuhi agar syahadat sah?",
+ "Bandingkan hikmah shalat, zakat, puasa, dan haji! Bagaimana masing-masing rukun membentuk karakter muslim yang utuh?",
+ "Jelaskan perhitungan zakat untuk harta simpanan Rp1 miliar! Siapa saja delapan asnaf penerima zakat?",
+ "Analisis tantangan puasa di negara 4 musim! Bagaimana solusi yang ditawarkan para ulama kontemporer?"
+];
+const $ = s => document.querySelector(s);
+const pgWrap = $("#pgWrap"), esWrap = $("#esWrap");
+PG.forEach((item,i)=>{
+  let opts = item.o.map((op,j)=>`<label class="opt"><input type="radio" name="q${i+1}" value="${j}"> ${String.fromCharCode(97+j)}. ${op}</label>`).join("");
+  pgWrap.insertAdjacentHTML("beforeend", `<div class="q"><p>${i+1}. ${item.q}</p>${opts}</div>`);
+});
+ES.forEach((q,i)=>{
+  esWrap.insertAdjacentHTML("beforeend", `<div class="q"><p>${i+1}. ${q}</p><textarea name="Essay ${i+1}" placeholder="Tulis jawaban Anda di sini..."></textarea></div>`);
+});
+$("#emailShow").textContent = EMAIL_TUJUAN;
+$("#dTgl").valueAsDate = new Date();
+function hitungSkor(){let s=0; PG.forEach((it,i)=>{ const v=document.querySelector(`input[name="q${i+1}"]:checked`); if(v && +v.value===it.k) s+=10; }); return s;}
+function dataLengkap(){return $("#dNama").value.trim() && $("#dEmail").value.trim() && $("#dAsal").value.trim() && $("#dPeran").value && $("#dTgl").value;}
+function pgLengkap(){ return PG.every((_,i)=>document.querySelector(`input[name="q${i+1}"]:checked`)); }
+function esLengkap(){ return [...esWrap.querySelectorAll("textarea")].every(t=>t.value.trim().length>0); }
+function kumpulkan(){
+  const f = new FormData();
+  const add=(k,v)=>f.append(k,v);
+  add("_subject", `📚 Uji Formatif 3 – Hadis Arba'in | ${$("#dNama").value.trim()}`);
+  add("_template","table"); add("_captcha","false");
+  add("Pertemuan","3 – Rukun Islam (Hadis ke-3)");
+  add("Nama Lengkap", $("#dNama").value.trim());
+  add("Email", $("#dEmail").value.trim());
+  add("Asal Sekolah/Instansi", $("#dAsal").value.trim());
+  add("Peran", $("#dPeran").value);
+  add("Kelas/Rombel", $("#dKelas").value.trim() || "-");
+  add("Tanggal Uji", $("#dTgl").value);
+  add("Skor PG (Otomatis)", hitungSkor() + "/100");
+  PG.forEach((it,i)=>{const v=document.querySelector(`input[name="q${i+1}"]:checked`); add(`A${i+1}. ${it.q}`, v ? it.o[+v.value] : "-");});
+  ES.forEach((q,i)=> add(`B${i+1}. ${q}`, esWrap.querySelectorAll("textarea")[i].value.trim()));
+  return f;
+}
+async function kirim(f, pesan){
+  const st = $("#rStatus"); st.className="status"; st.textContent="⏳ "+pesan;
+  try{const res = await fetch(ENDPOINT,{method:"POST",headers:{Accept:"application/json"},body:f}); if(!res.ok) throw 0; st.className="status ok"; st.textContent="✅ Jawaban berhasil dikirim ke email penulis."; return true;}
+  catch(e){st.className="status err"; st.textContent="❌ Gagal terkirim (kemungkinan belum diaktivasi). Silakan coba lagi atau hubungi penulis: "+EMAIL_TUJUAN; return false;}
+}
+$("#formUji").addEventListener("submit", async e=>{
+  e.preventDefault();
+  $("#wGlobal").classList.remove("show"); $("#wPG").classList.remove("show"); $("#wES").classList.remove("show");
+  if(!dataLengkap()){ $("#wGlobal").classList.add("show"); $("#wGlobal").scrollIntoView({behavior:"smooth",block:"center"}); return; }
+  if(!pgLengkap()){ $("#wPG").classList.add("show"); $("#wPG").scrollIntoView({behavior:"smooth",block:"center"}); return; }
+  if(!esLengkap()){ $("#wES").classList.add("show"); $("#wES").scrollIntoView({behavior:"smooth",block:"center"}); return; }
+  const skor = hitungSkor();
+  $("#result").classList.add("show");
+  $("#rBig").textContent = skor;
+  $("#rLine").textContent = `Bagian A (PG): ${skor}/100 | Bagian B (Essay): dinilai manual oleh penulis`;
+  await kirim(kumpulkan(), "Mengirim jawaban...");
+  $("#result").scrollIntoView({behavior:"smooth",block:"center"});
+});
+$("#btnEmail").addEventListener("click", async ()=>{if(!dataLengkap()){ $("#wGlobal").classList.add("show"); return; } await kirim(kumpulkan(), "Mengirim ringkasan ke penulis...");});
+$("#btnReset").addEventListener("click", ()=>{$("#formUji").reset(); $("#dTgl").valueAsDate = new Date(); $("#result").classList.remove("show"); document.querySelectorAll(".warn").forEach(w=>w.classList.remove("show"));});
+$("#btnSkor").addEventListener("click", ()=>{const skor = hitungSkor(); const txt = `HASIL UJI FORMATIF 3 – HADIS ARBA'IN\nRukun Islam\n${"=".repeat(40)}\nNama: ${$("#dNama").value}\nAsal: ${$("#dAsal").value}\nTanggal: ${$("#dTgl").value}\nSkor PG: ${skor}/100\nEssay: dinilai manual oleh penulis\nPenulis: Ayu Annisa, S.Pd, Gr – SMP IT ABI Center`; unduh("skor-uji-formatif-3.txt", txt, "text/plain");});
+$("#btnPdf").addEventListener("click", ()=>{const skor = hitungSkor(); let html = `<h1>Uji Formatif 3 – Rukun Islam</h1><p><b>Hadis ke-3 Arba'in • Ayu Annisa, S.Pd, Gr • SMP IT ABI Center</b></p><p>Nama: <b>${$("#dNama").value||"-"}</b> • Email: ${$("#dEmail").value||"-"} • Asal: ${$("#dAsal").value||"-"} • Peran: ${$("#dPeran").value||"-"} • Kelas: ${$("#dKelas").value||"-"} • Tanggal: ${$("#dTgl").value||"-"}</p><h2>Bagian A – Pilihan Ganda (Skor: ${skor}/100)</h2><ol>`; PG.forEach((it,i)=>{const v=document.querySelector(`input[name="q${i+1}"]:checked`); const benar = v && +v.value===it.k; html += `<li>${it.q}<br><i>Jawaban: ${v?it.o[+v.value]:"-"}</i> — ${benar?"✅ Benar":"❌ Belum benar"}</li>`;}); html += "</ol><h2>Bagian B – Essay (dinilai manual oleh penulis)</h2><ol>"; ES.forEach((q,i)=>{ html += `<li><b>${q}</b><br><pre style="white-space:pre-wrap">${esWrap.querySelectorAll("textarea")[i].value||"-"}</pre></li>`; }); html += "</ol><p style='margin-top:20px'><b>Daftar Pustaka:</b> Shahih Bukhari (8), Shahih Muslim (16), Fathul Bari, Jami'ul 'Ulum wal Hikam, Syarh Shahih Muslim, Ihya' Ulumiddin.</p>"; const w = window.open("","_blank"); w.document.write(`<html><head><title>Uji Formatif 3</title><style>body{font-family:Arial;padding:40px;max-width:800px;margin:auto;line-height:1.6}h1{color:#0b3d2e}h2{color:#14663f;border-bottom:2px solid #c9a227;padding-bottom:4px}pre{font-family:Arial}</style></head><body>${html}<script>window.onload=()=>window.print()<\/script></body></html>`); w.document.close();});
+function unduh(nama, isi, tipe){const a=document.createElement("a"); a.href=URL.createObjectURL(new Blob([isi],{type:tipe})); a.download=nama; a.click();}
+</script>
+</body>
+</html>

@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hadis Arba'in: 15 Hadis Pilihan — Ayu Annisa, S.Pd, Gr</title>
+<meta name="description" content="Buku Hadis Arba'in oleh Ayu Annisa, S.Pd, Gr (SMP IT ABI Center). 3 Bab, 15 Pertemuan: teks hadis, terjemah, makna, dan amalan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --green-900:#0b3d2e; --green-800:#10523c; --green-700:#14663f; --green-600:#1a7a4a;
+    --green-100:#e8f5ee; --green-050:#f2f9f5; --gold:#c9a227; --gold-light:#e6c65a;
+    --ink:#1f2937; --muted:#5b6b60; --card:#ffffff; --line:#dce8e0;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Poppins',sans-serif;color:var(--ink);background:var(--bg,#f7faf8);line-height:1.7}
+  .ar{font-family:'Amiri',serif;direction:rtl}
+  .container{max-width:1100px;margin:0 auto;padding:0 22px}
+  section{padding:72px 0}
+  h1,h2,h3{font-family:'Playfair Display',serif;color:var(--green-900)}
+  .kicker{display:inline-block;background:var(--green-100);color:var(--green-700);font-size:.78rem;font-weight:600;
+    letter-spacing:.12em;text-transform:uppercase;padding:6px 16px;border-radius:999px;margin-bottom:14px}
+  .sec-title{text-align:center;font-size:2rem;margin-bottom:10px}
+  .sec-sub{text-align:center;color:var(--muted);max-width:640px;margin:0 auto 44px}
+
+  /* NAV */
+  nav{position:sticky;top:0;z-index:50;background:rgba(11,61,46,.92);backdrop-filter:blur(8px);color:#fff}
+  .nav-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 22px;max-width:1100px;margin:0 auto}
+  .brand{font-family:'Playfair Display',serif;font-weight:700;font-size:1.15rem;color:#fff;text-decoration:none}
+  .brand span{color:var(--gold-light)}
+  .nav-links{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+  .nav-links a{color:#d9efe2;text-decoration:none;font-size:.88rem;font-weight:500}
+  .nav-links a:hover{color:var(--gold-light)}
+  .nav-cta{background:var(--gold);color:#2c2300!important;padding:8px 18px;border-radius:999px;font-weight:600}
+
+  /* HERO */
+  .hero{background:linear-gradient(135deg,var(--green-900),var(--green-700));color:#fff;padding:80px 0}
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+  .hero .kicker{background:rgba(230,198,90,.15);color:var(--gold-light)}
+  .hero h1{color:#fff;font-size:2.7rem;line-height:1.15;margin-bottom:14px}
+  .hero .sub{color:var(--gold-light);font-size:1.15rem;font-weight:500;margin-bottom:16px}
+  .hero p.desc{color:#cfe6d8;font-weight:300;max-width:520px;margin-bottom:26px}
+  .hero .by{font-size:.95rem;color:#a9d6bd;margin-bottom:28px}
+  .hero .by b{color:#fff}
+  .btn{display:inline-block;text-decoration:none;font-weight:600;border-radius:999px;padding:13px 28px;font-size:.95rem;transition:.2s}
+  .btn-gold{background:var(--gold);color:#2c2300}
+  .btn-gold:hover{background:var(--gold-light);transform:translateY(-2px)}
+  .btn-ghost{border:1.5px solid rgba(255,255,255,.5);color:#fff;margin-left:12px}
+  .btn-ghost:hover{border-color:var(--gold-light);color:var(--gold-light)}
+  .cover-frame{background:rgba(255,255,255,.08);border:1px solid rgba(230,198,90,.35);border-radius:18px;
+    padding:22px;box-shadow:0 30px 60px rgba(0,0,0,.35);text-align:center}
+  .cover-frame img{width:100%;max-width:320px;border-radius:8px;box-shadow:0 14px 30px rgba(0,0,0,.4)}
+  .cover-frame small{display:block;color:#a9d6bd;margin-top:12px;font-size:.75rem}
+
+  /* ABOUT */
+  .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:start}
+  .about-grid p{margin-bottom:16px;color:#374151}
+  .features{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .feature{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--gold);
+    border-radius:12px;padding:20px;box-shadow:0 6px 18px rgba(11,61,46,.06)}
+  .feature .ico{font-size:1.5rem}
+  .feature h3{font-size:1rem;margin:8px 0 4px;font-family:'Poppins',sans-serif;color:var(--green-800)}
+  .feature p{font-size:.85rem;color:var(--muted);margin:0}
+
+  /* DETAIL */
+  .detail-wrap{background:var(--green-050);border:1px solid var(--line);border-radius:16px;overflow:hidden;max-width:760px;margin:0 auto}
+  table.detail{width:100%;border-collapse:collapse;font-size:.92rem}
+  table.detail th{width:38%;text-align:left;padding:13px 20px;background:var(--green-800);color:#fff;font-family:'Poppins',sans-serif}
+  table.detail td{padding:13px 20px;border-bottom:1px solid var(--line)}
+  table.detail tr:last-child th,table.detail tr:last-child td{border-bottom:none}
+
+  /* AUTHOR */
+  .author{background:var(--green-050)}
+  .author-grid{display:grid;grid-template-columns:300px 1fr;gap:44px;align-items:center}
+  .author-photo{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;text-align:center;box-shadow:0 10px 26px rgba(11,61,46,.08)}
+  .author-photo img{width:100%;max-width:230px;border-radius:12px}
+  .author-photo small{color:var(--muted);font-size:.72rem;display:block;margin-top:8px}
+  .author-info h2{font-size:1.7rem;margin-bottom:4px}
+  .author-info .role{color:var(--gold);font-weight:600;font-size:.9rem;margin-bottom:14px}
+  .author-info p{color:#374151;margin-bottom:12px;font-size:.95rem}
+  .author-meta{font-size:.88rem;color:var(--muted)}
+  .author-meta a{color:var(--green-700);text-decoration:none;font-weight:500}
+
+  /* TOC */
+  .toc-note{text-align:center;color:var(--muted);font-size:.9rem;margin:-26px 0 40px}
+  .bab{margin-bottom:34px}
+  .bab-head{display:flex;align-items:center;gap:14px;background:linear-gradient(90deg,var(--green-800),var(--green-600));
+    color:#fff;padding:14px 22px;border-radius:12px 12px 0 0}
+  .bab-head .num{background:var(--gold);color:#2c2300;font-weight:700;border-radius:8px;padding:4px 12px;font-size:.85rem;white-space:nowrap}
+  .bab-head h3{color:#fff;font-size:1.05rem;font-family:'Poppins',sans-serif;font-weight:600}
+  .bab-head small{margin-left:auto;opacity:.8;font-size:.78rem;white-space:nowrap}
+  .meet{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid var(--line);border-top:none;
+    padding:15px 22px;text-decoration:none;color:var(--ink);transition:.15s}
+  .meet:last-child{border-radius:0 0 12px 12px}
+  .meet:hover{background:var(--green-050);transform:translateX(4px)}
+  .meet .no{min-width:44px;height:44px;border-radius:50%;background:var(--green-100);color:var(--green-800);
+    display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.9rem}
+  .meet .t b{display:block;font-size:.95rem;color:var(--green-900)}
+  .meet .t span{font-size:.82rem;color:var(--muted)}
+  .meet .ar{margin-left:auto;color:var(--gold);font-size:1.05rem}
+  .meet .go{color:var(--green-600);font-weight:700}
+  .meet.ujian{background:#fdf8e7}
+  .meet.ujian .no{background:var(--gold);color:#2c2300}
+  .badge-ujian{background:var(--gold);color:#2c2300;font-size:.68rem;font-weight:700;border-radius:999px;padding:3px 10px;letter-spacing:.05em}
+
+  /* SOROTAN */
+  .sorot-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .sorot{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px;text-align:center;box-shadow:0 6px 18px rgba(11,61,46,.06)}
+  .sorot .ico{font-size:2rem}
+  .sorot h3{font-size:1.05rem;margin:10px 0 6px;font-family:'Poppins',sans-serif;color:var(--green-800)}
+  .sorot p{font-size:.85rem;color:var(--muted)}
+
+  /* TESTI */
+  .testi{background:var(--green-050)}
+  .testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .quote{background:#fff;border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:14px;padding:26px;font-size:.9rem;color:#374151}
+  .quote .who{margin-top:16px;font-weight:600;color:var(--green-900)}
+  .quote .who small{display:block;font-weight:400;color:var(--muted);font-size:.78rem}
+
+  /* CTA & RESPON */
+  .cta{background:linear-gradient(135deg,var(--green-900),var(--green-700));color:#fff;text-align:center}
+  .cta h2{color:#fff;font-size:2rem;margin-bottom:12px}
+  .cta p{color:#cfe6d8;max-width:620px;margin:0 auto 30px}
+  .respon-box{max-width:760px;margin:0 auto;background:rgba(255,255,255,.07);border:1px dashed rgba(230,198,90,.5);
+    border-radius:16px;padding:28px;margin-top:34px}
+  .respon-box h3{color:var(--gold-light);font-family:'Poppins',sans-serif;font-size:1.05rem;margin-bottom:8px}
+  .respon-box p{font-size:.88rem;margin-bottom:18px}
+  .btn-white{background:#fff;color:var(--green-800)}
+  .btn-white:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.25)}
+
+  footer{background:#072a1f;color:#9fc7b2;padding:36px 0;text-align:center;font-size:.85rem}
+  footer a{color:var(--gold-light);text-decoration:none}
+  footer .q{font-style:italic;color:#cfe6d8;margin-top:10px}
+
+  @media(max-width:900px){
+    .hero-grid,.about-grid,.author-grid{grid-template-columns:1fr}
+    .sorot-grid,.testi-grid,.features{grid-template-columns:1fr}
+    .hero h1{font-size:2.1rem}
+    .meet .ar{display:none}
+    .nav-links{display:none}
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= NAV ================= -->
+<nav>
+  <div class="nav-in">
+    <a class="brand" href="#top">📗 Hadis <span>Arba'in</span></a>
+    <div class="nav-links">
+      <a href="#about">Tentang Buku</a>
+      <a href="#author">Penulis</a>
+      <a href="#toc">Daftar Isi</a>
+      <a href="#testi">Testimoni</a>
+      <a href="respon-pembaca.html" target="_blank" rel="noopener">Respon Pembaca</a>
+      <a class="nav-cta" href="#cta">Pesan Sekarang</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ================= HERO ================= -->
+<header class="hero" id="top">
+  <div class="container hero-grid">
+    <div>
+      <span class="kicker">3 Bab • 15 Pertemuan • 15 Hadis Pilihan</span>
+      <h1>Hadis Arba'in</h1>
+      <p class="sub">Teks, Terjemah, Makna, dan Amalannya</p>
+      <p class="desc">Dari Teks Hadis ke Akhlak Harian — Memadukan Keaslian Sanad, Warisan Ulama, dan Semangat Mengamalkan dalam Satu Buku Komprehensif untuk Generasi Rabbani.</p>
+      <p class="by">Oleh: <b>Ayu Annisa, S.Pd, Gr</b></p>
+      <a class="btn btn-gold" href="#cta">📖 Pesan Buku Sekarang</a>
+      <a class="btn btn-ghost" href="#toc">Baca Daftar Isi</a>
+    </div>
+    <div class="cover-frame">
+      <img id="img-cover" src="cover-buku.png" alt="Cover Buku Hadis Arba'in">
+      <small>Cover buku (file: cover-buku.png)</small>
+    </div>
+  </div>
+</header>
+
+<!-- ================= TENTANG ================= -->
+<section id="about">
+  <div class="container">
+    <div style="text-align:center"><span class="kicker">Tentang Buku</span></div>
+    <h2 class="sec-title">Mengapa Buku Ini Penting?</h2>
+    <p class="sec-sub">Buku ini hadir sebagai jawaban atas kebutuhan akan panduan kajian hadis yang sistematis, ramah pelajar, dan tetap berpegang pada pemahaman ulama salaf.</p>
+    <div class="about-grid">
+      <div>
+        <p>Kitab <b>Arba'in</b> adalah kurikulum dasar hadis yang telah diajarkan di pesantren, halaqah, dan sekolah Islam selama berabad-abad. Buku ini menyusunnya secara terstruktur ke dalam <b>3 Bab dengan 15 Pertemuan</b> — lengkap dengan teks Arab, terjemahan, syarh ringkas, faedah, serta aktivitas belajar yang terukur untuk kondisi kelas SMP IT maupun majelis taklim.</p>
+        <p>Ditulis oleh <b>Ayu Annisa, S.Pd, Gr</b>, seorang guru dan pegiat tarbiyah dari <b>SMP IT ABI Center</b>, buku ini memadukan metodologi pembelajaran aktif dengan kehati-hatian dalam memahami hadis, sehingga mudah diikuti oleh pemula, pelajar, maupun pengajar.</p>
+        <p>Buku ini menjadi referensi esensial bagi siapa saja yang ingin menghafal, memahami, dan mengamalkan hadis Nabi ﷺ — baik untuk keperluan pembelajaran, dakwah, maupun pembentukan karakter di rumah.</p>
+      </div>
+      <div class="features">
+        <div class="feature"><div class="ico">📜</div><h3>Teks & Terjemah Autentik</h3><p>Teks hadis Arab dengan harakat lengkap disertai terjemahan bahasa Indonesia yang mudah dipahami.</p></div>
+        <div class="feature"><div class="ico">💡</div><h3>Penjelasan & Faedah</h3><p>Syarh ringkas, ibrah, dan poin-poin pelajaran dari setiap hadis yang memperkaya wawasan.</p></div>
+        <div class="feature"><div class="ico">🧭</div><h3>Panduan 15 Pertemuan</h3><p>Alur belajar terstruktur: tujuan, materi, aktivitas, hingga evaluasi — lengkap dengan UTS & UAS.</p></div>
+        <div class="feature"><div class="ico">✍️</div><h3>Latihan & Pengayaan</h3><p>Soal evaluasi, rubrik penilaian, dan ide pengayaan hafalan serta praktik adab harian.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DETAIL ================= -->
+<section style="padding-top:0">
+  <div class="container">
+    <h2 class="sec-title">Detail Buku</h2>
+    <div class="detail-wrap">
+      <table class="detail">
+        <tr><th>Judul</th><td>Hadis Arba'in: Teks, Terjemah, Makna, dan Amalannya</td></tr>
+        <tr><th>Penulis</th><td>Ayu Annisa, S.Pd, Gr</td></tr>
+        <tr><th>Homebase</th><td>SMP IT ABI Center</td></tr>
+        <tr><th>Email</th><td><a href="mailto:ayuannisa2700@gmail.com" style="color:var(--green-700)">ayuannisa2700@gmail.com</a></td></tr>
+        <tr><th>Penerbit</th><td>SMP IT ABI Center</td></tr>
+        <tr><th>Tahun Terbit</th><td>2026</td></tr>
+        <tr><th>Tebal</th><td>xii + 168 halaman</td></tr>
+        <tr><th>Format</th><td>Cetak & Digital (E-Book)</td></tr>
+        <tr><th>Jumlah Bab</th><td>3 Bab — 15 Pertemuan</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PENULIS ================= -->
+<section class="author" id="author">
+  <div class="container">
+    <div style="text-align:center"><span class="kicker">Tentang Penulis</span></div>
+    <div class="author-grid">
+      <div class="author-photo">
+        <img id="img-penulis" src="photo-penulis.jpg" alt="Foto Ayu Annisa, S.Pd, Gr">
+        <small>Photo penulis (file: photo-penulis.jpg)</small>
+      </div>
+      <div class="author-info">
+        <h2>Ayu Annisa, S.Pd, Gr</h2>
+        <p class="role">Guru & Pegiat Kajian Hadis — SMP IT ABI Center</p>
+        <p>Berbasis di <b>SMP IT ABI Center</b>, Ayu Annisa mendedikasikan diri untuk mengajarkan, meneliti, dan menyebarkan keutamaan hadis Nabi ﷺ di kalangan pelajar. Dengan latar belakang pendidikan Islam yang kuat, ia merumuskan kajian Arba'in menjadi modul pembelajaran yang terstruktur, aplikatif, dan mudah diikuti generasi modern.</p>
+        <p>Selain mengajar, beliau aktif dalam pengembangan kurikulum hadis, pembinaan tahfizh hadis, serta kegiatan tarbiyah di lingkungan sekolah dan majelis taklim. Buku ini adalah kristalisasi pengalaman beliau dalam ruang kelas dan halaqah.</p>
+        <p class="author-meta">📧 <a href="mailto:ayuannisa2700@gmail.com">ayuannisa2700@gmail.com</a> &nbsp;|&nbsp; 🏫 Institusi: SMP IT ABI Center</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DAFTAR ISI ================= -->
+<section id="toc">
+  <div class="container">
+    <div style="text-align:center"><span class="kicker">Daftar Isi</span></div>
+    <h2 class="sec-title">15 Pertemuan Kajian Hadis</h2>
+    <p class="toc-note">Terdiri dari 3 Bab komprehensif — klik untuk membaca tiap pertemuan (membuka di tab baru)</p>
+
+    <!-- BAB I -->
+    <div class="bab">
+      <div class="bab-head"><span class="num">BAB I</span><h3>Fondasi Niat & Keimanan</h3><small>Pertemuan 1–5</small></div>
+      <a class="meet" href="1.html" target="_blank" rel="noopener"><span class="no">1</span><span class="t"><b>Niat dan Keikhlasan</b><span>Hadis ke-1 — poros amal dan接受的 niat</span></span><span class="ar">الحديث الأول</span><span class="go">→</span></a>
+      <a class="meet" href="2.html" target="_blank" rel="noopener"><span class="no">2</span><span class="t"><b>Islam, Iman, dan Ihsan</b><span>Hadis ke-2 — hadis Jibril: tingkatan agama</span></span><span class="ar">الحديث الثاني</span><span class="go">→</span></a>
+      <a class="meet" href="3.html" target="_blank" rel="noopener"><span class="no">3</span><span class="t"><b>Rukun Islam</b><span>Hadis ke-3 — lima pilar bangunannya</span></span><span class="ar">الحديث الثالث</span><span class="go">→</span></a>
+      <a class="meet" href="4.html" target="_blank" rel="noopener"><span class="no">4</span><span class="t"><b>Penciptaan Manusia dan Takdir</b><span>Hadis ke-4 — fase penciptaan & penulisan takdir</span></span><span class="ar">الحديث الرابع</span><span class="go">→</span></a>
+      <a class="meet" href="5.html" target="_blank" rel="noopener"><span class="no">5</span><span class="t"><b>Larangan Mengada-adakan dalam Agama</b><span>Hadis ke-5 — menjaga kemurnian sunnah</span></span><span class="ar">الحديث الخامس</span><span class="go">→</span></a>
+    </div>
+
+    <!-- BAB II -->
+    <div class="bab">
+      <div class="bab-head"><span class="num">BAB II</span><h3>Syariat: Halal, Haram, dan Nasihat</h3><small>Pertemuan 6–8</small></div>
+      <a class="meet" href="6.html" target="_blank" rel="noopener"><span class="no">6</span><span class="t"><b>Halal, Haram, dan Syubhat</b><span>Hadis ke-6 — zona aman bagi hati dan agama</span></span><span class="ar">الحديث السادس</span><span class="go">→</span></a>
+      <a class="meet" href="7.html" target="_blank" rel="noopener"><span class="no">7</span><span class="t"><b>Agama adalah Nasihat</b><span>Hadis ke-7 — nasihat untuk Allah, Rasul, kitab, pemimpin, dan kaum muslimin</span></span><span class="ar">الحديث السابع</span><span class="go">→</span></a>
+      <a class="meet ujian" href="8.html" target="_blank" rel="noopener"><span class="no">8</span><span class="t"><b>Ujian Tengah Semester (UTS) <span class="badge-ujian">UTS</span></b><span>Evaluasi Hadis 1–7 • Telaah pengayaan: Hadis 8 — Menjaga Kehormatan dan Darah Sesama Muslim</span></span><span class="ar">الحديث الثامن</span><span class="go">→</span></a>
+    </div>
+
+    <!-- BAB III -->
+    <div class="bab">
+      <div class="bab-head"><span class="num">BAB III</span><h3>Adab & Akhlak Muslim</h3><small>Pertemuan 9–15</small></div>
+      <a class="meet" href="9.html" target="_blank" rel="noopener"><span class="no">9</span><span class="t"><b>Melaksanakan Perintah dan Menjauhi Larangan</b><span>Hadis ke-9 — "Jika aku perintahkan, kerjakanlah semampunya"</span></span><span class="ar">الحديث التاسع</span><span class="go">→</span></a>
+      <a class="meet" href="10.html" target="_blank" rel="noopener"><span class="no">10</span><span class="t"><b>Allah Maha Baik</b><span>Hadis ke-10 — sifat Allah dan amal yang diterima</span></span><span class="ar">الحديث العاشر</span><span class="go">→</span></a>
+      <a class="meet" href="11.html" target="_blank" rel="noopener"><span class="no">11</span><span class="t"><b>Meninggalkan Perkara yang Meragukan</b><span>Hadis ke-11 — ketenangan dan wara'</span></span><span class="ar">الحديث الحادي عشر</span><span class="go">→</span></a>
+      <a class="meet" href="12.html" target="_blank" rel="noopener"><span class="no">12</span><span class="t"><b>Meninggalkan Hal yang Tidak Bermanfaat</b><span>Hadis ke-12 — seni fokus pada yang berguna</span></span><span class="ar">الحديث الثاني عشر</span><span class="go">→</span></a>
+      <a class="meet" href="13.html" target="_blank" rel="noopener"><span class="no">13</span><span class="t"><b>Mencintai Sesama Muslim</b><span>Hadis ke-13 — ukhuwah sebagai buah iman</span></span><span class="ar">الحديث الثالث عشر</span><span class="go">→</span></a>
+      <a class="meet" href="14.html" target="_blank" rel="noopener"><span class="no">14</span><span class="t"><b>Larangan Membunuh Tanpa Hak</b><span>Hadis ke-14 — kehormatan darah seorang muslim</span></span><span class="ar">الحديث الرابع عشر</span><span class="go">→</span></a>
+      <a class="meet ujian" href="15.html" target="_blank" rel="noopener"><span class="no">15</span><span class="t"><b>Ujian Akhir Semester (UAS) <span class="badge-ujian">UAS</span></b><span>Evaluasi Seluruh Hadis • Telaah pengayaan: Hadis 15 — Berkata Baik atau Diam</span></span><span class="ar">الحديث الخامس عشر</span><span class="go">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SOROTAN ================= -->
+<section style="padding-top:0">
+  <div class="container">
+    <h2 class="sec-title">Sorotan Kajian</h2>
+    <p class="sec-sub">Sekilas kedalaman materi dan pendekatan pembelajaran dari penulis</p>
+    <div class="sorot-grid">
+      <div class="sorot"><div class="ico">🎬</div><h3>Niat: Poros Amal</h3><p>Bedah hadis pertama — mengapa "innamal a'malu binniyyat" menjadi fondasi seluruh pembahasan.</p></div>
+      <div class="sorot"><div class="ico">🎬</div><h3>Zona Syubhat</h3><p>Praktik membedakan halal, haram, dan syubhat dalam kehidupan pelajar masa kini.</p></div>
+      <div class="sorot"><div class="ico">🎬</div><h3>Lisan: Berkata Baik atau Diam</h3><p>Penerapan adab berbicara — dari kelas hingga media sosial.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TESTIMONI ================= -->
+<section class="testi" id="testi">
+  <div class="container">
+    <h2 class="sec-title">Apa Kata Mereka?</h2>
+    <p class="sec-sub">Testimoni pembaca dan pengguna buku</p>
+    <div class="testi-grid">
+      <div class="quote">"Buku yang sangat sistematis! Pembagian per pertemuan lengkap dengan tujuan dan evaluasinya memudahkan saya menyiapkan kelas. Santri saya kini lebih antusias menghafal hadis."<div class="who">Ustadz Fauzan Hakim, Lc.<small>Guru Tahfizh & Kajian Hadis</small></div></div>
+      <div class="quote">"Bagian tentang syubhat dan adab lisan adalah harta karun. Penjelasan faedah hadisnya dalam, tapi bahasanya ramah untuk pelajar SMP. Sangat direkomendasikan untuk sekolah Islam!"<div class="who">Ustadzah Halimah Nur<small>Pengasuh Majelis Taklim</small></div></div>
+      <div class="quote">"Bukan sekadar kumpulan hadis — ada filosofi, konteks, dan panduan pengamalan. Struktur 15 pertemuannya pas untuk satu semester kajian. Buku wajib bagi pengajar tarbiyah."<div class="who">Dr. Ahmad Ridwan, M.Pd.<small>Akademisi Pendidikan Islam</small></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CTA ================= -->
+<section class="cta" id="cta">
+  <div class="container">
+    <h2>📗 Dapatkan Buku Ini Sekarang!</h2>
+    <p>Pesan buku "Hadis Arba'in: Teks, Terjemah, Makna, dan Amalannya" dan mulai perjalanan Anda menguasai 15 hadis pilihan langsung dari ahlinya.</p>
+    <a class="btn btn-gold" href="mailto:ayuannisa2700@gmail.com?subject=Pemesanan%20Buku%20Hadis%20Arba'in">🛒 Pesan via Email / WhatsApp</a>
+    <p style="font-size:.8rem;margin-top:14px;opacity:.8">Tersedia dalam versi cetak dan digital. Gratis ongkir untuk wilayah sekolah dan sekitarnya.</p>
+
+    <div class="respon-box" id="respon">
+      <h3>💬 Respon Pembaca</h3>
+      <p>Sudah membaca bukunya? Sampaikan kesan, kritik, saran, atau pertanyaan Anda. Setiap respon akan terkirim langsung sebagai email baru yang terformat rapi ke penulis.</p>
+      <a class="btn btn-white" href="respon-pembaca.html" target="_blank" rel="noopener">✉️ Kirim Respon Pembaca</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="container">
+    © 2026 Ayu Annisa, S.Pd, Gr — SMP IT ABI Center<br>
+    📧 <a href="mailto:ayuannisa2700@gmail.com">ayuannisa2700@gmail.com</a> |
+    <a href="#">Kebijakan Privasi</a> |
+    <a href="respon-pembaca.html" target="_blank" rel="noopener">Respon Pembaca</a>
+    <p class="q">"Barangsiapa menempuh suatu jalan untuk mencari ilmu, maka Allah akan mudahkan baginya jalan menuju surga." (HR. Muslim)</p>
+  </div>
+</footer>
+
+<!-- ============================================================
+     ⚙️ SCRIPT GANTI GAMBAR — EDIT DI SINI SAJA
+     ------------------------------------------------------------
+     Cara mengganti cover buku & photo penulis:
+     1) Cukup upload file dengan nama "cover-buku.png" dan
+        "photo-penulis.jpg" di folder yang sama dengan index.html, ATAU
+     2) Ganti nilai FILE_COVER / FILE_PENULIS di bawah dengan nama file lain.
+     Jika file belum ada, akan tampil placeholder otomatis.
+     ============================================================ -->
+<script>
+  const FILE_COVER   = "cover-buku.png";
+  const FILE_PENULIS = "photo-penulis.jpg";
+
+  const PH_COVER = "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='420' height='600'><rect width='420' height='600' fill='%230b3d2e'/><rect x='16' y='16' width='388' height='568' fill='none' stroke='%23c9a227' stroke-width='3'/><text x='210' y='270' fill='%23e6c65a' font-family='Georgia' font-size='40' text-anchor='middle'>📕</text><text x='210' y='330' fill='%23ffffff' font-family='Arial' font-size='18' text-anchor='middle'>cover-buku.png</text><text x='210' y='360' fill='%239fd3b5' font-family='Arial' font-size='13' text-anchor='middle'>File cover belum dipasang</text></svg>";
+  const PH_PENULIS = "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><rect width='300' height='300' rx='12' fill='%23e8f5ee'/><circle cx='150' cy='120' r='45' fill='%2314663f'/><rect x='85' y='180' width='130' height='70' rx='35' fill='%2314663f'/><text x='150' y='280' fill='%235b6b60' font-family='Arial' font-size='13' text-anchor='middle'>photo-penulis.jpg</text></svg>";
+
+  function pasangGambar(id, src, fallback){
+    const el = document.getElementById(id);
+    if(!el) return;
+    el.src = src;
+    el.onerror = function(){ this.onerror = null; this.src = fallback; };
+  }
+
+  window.addEventListener("DOMContentLoaded", () => {
+    pasangGambar("img-cover",   FILE_COVER,   PH_COVER);
+    pasangGambar("img-penulis", FILE_PENULIS, PH_PENULIS);
+  });
+</script>
+</body>
+</html>

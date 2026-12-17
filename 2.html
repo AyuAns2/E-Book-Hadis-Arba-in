@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 2: Islam, Iman, dan Ihsan — Hadis Arba'in | Ayu Annisa, S.Pd, Gr</title>
+<meta name="description" content="Materi Pertemuan 2 Hadis Arba'in: Hadis Jibril tentang Islam, Iman, dan Ihsan — sanad, takhrij, syarh, tabel perbandingan, dalil, studi kasus, dan uji formatif.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --green-900:#0b3d2e; --green-800:#10523c; --green-700:#14663f; --green-600:#1a7a4a;
+    --green-100:#e8f5ee; --green-050:#f2f9f5; --gold:#c9a227; --gold-light:#e6c65a;
+    --ink:#1f2937; --muted:#5b6b60; --card:#ffffff; --line:#dce8e0;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Poppins',sans-serif;color:var(--ink);background:#f7faf8;line-height:1.75}
+  .ar{font-family:'Amiri',serif;direction:rtl;text-align:right}
+  .container{max-width:960px;margin:0 auto;padding:0 22px}
+  h1,h2,h3,h4{font-family:'Playfair Display',serif;color:var(--green-900)}
+  a{color:var(--green-700)}
+
+  /* NAV */
+  nav{position:sticky;top:0;z-index:50;background:rgba(11,61,46,.95);backdrop-filter:blur(8px);color:#fff}
+  .nav-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 22px;max-width:960px;margin:0 auto;flex-wrap:wrap}
+  .brand{font-family:'Playfair Display',serif;font-weight:700;font-size:1.05rem;color:#fff;text-decoration:none}
+  .brand span{color:var(--gold-light)}
+  .nav-links{display:flex;gap:18px;flex-wrap:wrap}
+  .nav-links a{color:#d9efe2;text-decoration:none;font-size:.85rem;font-weight:500}
+  .nav-links a:hover{color:var(--gold-light)}
+
+  /* HERO */
+  .hero{background:linear-gradient(135deg,var(--green-900),var(--green-700));color:#fff;padding:56px 0 46px;text-align:center}
+  .hero .badge{display:inline-block;background:var(--gold);color:#2c2300;font-weight:700;border-radius:999px;padding:6px 18px;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:16px}
+  .hero h1{color:#fff;font-size:2.1rem;line-height:1.2;margin-bottom:12px}
+  .hero p{color:#cfe6d8;max-width:640px;margin:0 auto 26px;font-weight:300}
+  .hero .ar-hadith{font-size:1.15rem;color:var(--gold-light);margin-bottom:18px}
+  .btn{display:inline-block;text-decoration:none;font-weight:600;border-radius:999px;padding:11px 24px;font-size:.88rem;transition:.2s;margin:4px}
+  .btn-gold{background:var(--gold);color:#2c2300}
+  .btn-gold:hover{background:var(--gold-light);transform:translateY(-2px)}
+  .btn-ghost{border:1.5px solid rgba(255,255,255,.5);color:#fff}
+  .btn-ghost:hover{border-color:var(--gold-light);color:var(--gold-light)}
+
+  /* SECTIONS */
+  section.block{padding:44px 0;border-bottom:1px solid var(--line)}
+  section.block h2{font-size:1.55rem;margin-bottom:18px;padding-bottom:8px;border-bottom:3px solid var(--gold)}
+  section.block h3{font-size:1.2rem;margin:26px 0 12px;color:var(--green-800)}
+  section.block h4{font-size:1.02rem;margin:18px 0 8px;color:var(--green-800)}
+  section.block p{margin-bottom:14px;color:#374151}
+  ul,ol{margin:0 0 14px 22px;color:#374151}
+  li{margin-bottom:6px}
+
+  .hadith-card{background:var(--green-050);border:1px solid var(--line);border-left:5px solid var(--gold);border-radius:12px;padding:26px;margin:22px 0}
+  .hadith-card .ar{font-size:1.35rem;line-height:2.1;color:var(--green-900);margin-bottom:12px}
+  .hadith-card .tr{font-style:italic;color:#374151;margin-bottom:10px}
+  .hadith-card .src{font-size:.8rem;color:var(--muted);font-weight:600}
+  .ayat{background:#fdf8e7;border:1px solid #ecd9a0;border-left:5px solid var(--gold);border-radius:12px;padding:20px 26px;margin:18px 0}
+  .ayat .ar{font-size:1.3rem;line-height:2.1;margin-bottom:8px}
+  .ayat .tr{font-style:italic;font-size:.92rem}
+  .ayat .ref{font-size:.8rem;color:var(--green-800);font-weight:600;margin-top:6px}
+
+  .box{border-radius:12px;padding:20px 24px;margin:20px 0;font-size:.92rem}
+  .box h4{margin-top:0}
+  .box.kunci{background:var(--green-100);border:1px solid #c8e6d4}
+  .box.kasus{background:#fff;border:1px solid var(--line);border-left:5px solid var(--green-600)}
+  .box.refleksi{background:#eef7ff;border:1px solid #cfe6f7;border-left:5px solid #2f80c3}
+  .box.tips{background:#f3fff0;border:1px solid #cdecc6;border-left:5px solid #2f9e44}
+  .box.waspada{background:#fff5f5;border:1px solid #f3d1d1;border-left:5px solid #d64545}
+  .box.teori{background:#f8f6ff;border:1px solid #e2dcf5;border-left:5px solid #7048e8}
+
+  .video{background:linear-gradient(135deg,#0b3d2e,#14663f);color:#fff;border-radius:14px;padding:26px;text-align:center;margin:24px 0}
+  .video h4{color:var(--gold-light);margin-bottom:6px}
+  .video p{color:#cfe6d8;font-size:.88rem;margin-bottom:14px}
+  .video .play{display:inline-block;background:rgba(255,255,255,.12);border:1px solid rgba(230,198,90,.4);border-radius:10px;padding:14px 26px;font-size:.9rem}
+  .video small{display:block;margin-top:10px;color:#9fc7b2;font-size:.75rem}
+
+  table.cmp{width:100%;border-collapse:collapse;margin:18px 0;font-size:.86rem;background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 4px 14px rgba(11,61,46,.07)}
+  table.cmp th{background:var(--green-800);color:#fff;text-align:left;padding:11px 14px;font-weight:600}
+  table.cmp td{padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+  table.cmp tr:nth-child(even) td{background:var(--green-050)}
+  table.cmp tr:last-child td{border-bottom:none}
+  .table-wrap{overflow-x:auto}
+
+  .nav-foot{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:34px 0}
+  .nav-foot a{text-decoration:none;font-weight:600;font-size:.88rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:10px 20px;color:var(--green-800)}
+  .nav-foot a:hover{background:var(--green-100)}
+
+  /* FORM UJI */
+  .uji{background:var(--green-900);padding:56px 0}
+  .uji-head{text-align:center;color:#fff;margin-bottom:30px}
+  .uji-head h2{color:#fff;font-size:1.7rem;margin-bottom:8px}
+  .uji-head p{color:#cfe6d8;font-size:.9rem}
+  .uji-card{background:#fff;border-radius:16px;padding:30px;box-shadow:0 20px 50px rgba(0,0,0,.3)}
+  .tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+  .tab{flex:1;min-width:180px;border:1px solid var(--line);border-radius:10px;padding:12px;text-align:center;font-size:.82rem;font-weight:600;color:var(--green-800);background:var(--green-050)}
+  fieldset{border:1px solid var(--line);border-radius:12px;padding:20px;margin-bottom:22px}
+  legend{font-weight:700;color:var(--green-800);padding:0 10px;font-size:.95rem}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  label.f{display:block;font-size:.82rem;font-weight:600;color:var(--green-900);margin-bottom:14px}
+  label.f span{color:#d64545}
+  input[type=text],input[type=email],input[type=date],select,textarea{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:8px;font-family:'Poppins',sans-serif;font-size:.88rem;margin-top:5px;background:#fbfdfc}
+  textarea{min-height:88px;resize:vertical}
+  input:focus,select:focus,textarea:focus{outline:2px solid var(--gold-light);border-color:var(--gold)}
+  .q{margin-bottom:16px;padding-bottom:14px;border-bottom:1px dashed var(--line)}
+  .q:last-child{border-bottom:none}
+  .q p{font-weight:600;font-size:.9rem;color:var(--green-900);margin-bottom:8px}
+  .opt{display:block;font-weight:400;font-size:.87rem;color:#374151;padding:6px 10px;border-radius:8px;cursor:pointer}
+  .opt:hover{background:var(--green-050)}
+  .opt input{margin-right:8px;accent-color:var(--green-700)}
+  .warn{display:none;background:#fff5f5;border:1px solid #f3d1d1;color:#b02a2a;border-radius:8px;padding:10px 14px;font-size:.82rem;font-weight:600;margin-bottom:14px}
+  .warn.show{display:block}
+  .btns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:8px}
+  .btns button{border:none;cursor:pointer;font-family:'Poppins',sans-serif;font-weight:600;font-size:.85rem;border-radius:999px;padding:12px 22px;transition:.2s}
+  .b-send{background:var(--gold);color:#2c2300}
+  .b-send:hover{background:var(--gold-light)}
+  .b-alt{background:var(--green-700);color:#fff}
+  .b-alt:hover{background:var(--green-600)}
+  .b-reset{background:#e5e7eb;color:#374151}
+  .b-reset:hover{background:#d1d5db}
+  .result{display:none;margin-top:22px;background:var(--green-050);border:2px solid var(--gold);border-radius:14px;padding:24px;text-align:center}
+  .result.show{display:block}
+  .result .big{font-size:3rem;font-weight:800;color:var(--green-800);font-family:'Playfair Display',serif}
+  .result .line{font-size:.95rem;color:var(--green-900);font-weight:600}
+  .result .note{font-size:.82rem;color:var(--muted);margin-top:8px}
+  .status{margin-top:12px;font-weight:600;font-size:.88rem}
+  .status.ok{color:#2f9e44}.status.err{color:#d64545}
+  .foot-note{text-align:center;color:#9fc7b2;font-size:.8rem;margin-top:22px}
+
+  @media(max-width:760px){
+    .grid2{grid-template-columns:1fr}
+    .hero h1{font-size:1.6rem}
+    .hadith-card .ar{font-size:1.15rem}
+  }
+</style>
+</head>
+<body id="top">
+
+<!-- ================= NAV ================= -->
+<nav>
+  <div class="nav-in">
+    <a class="brand" href="index.html">📗 Hadis <span>Arba'in</span> — Ayu Annisa</a>
+    <div class="nav-links">
+      <a href="index.html">Beranda</a>
+      <a href="index.html#about">Tentang</a>
+      <a href="index.html#toc">Daftar Pertemuan</a>
+      <a href="index.html#author">Penulis</a>
+      <a href="respon-pembaca.html" target="_blank" rel="noopener">Respon Pembaca</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ================= HERO ================= -->
+<header class="hero">
+  <div class="container">
+    <span class="badge">Pertemuan 2 • Hadis ke-2</span>
+    <h1>Islam, Iman, dan Ihsan</h1>
+    <p class="ar-hadith ar">أَنْ تَعْبُدَ اللَّهَ كَأَنَّكَ تَرَاهُ، فَإِنْ لَمْ تَكُنْ تَرَاهُ فَإِنَّهُ يَرَاكَ</p>
+    <p>Hadis Jibril — induk ajaran Islam. Menjabarkan tiga dimensi agama: <b>Islam</b> (lahiriah), <b>Iman</b> (batiniah), dan <b>Ihsan</b> (kesempurnaan), serta tanda-tanda hari kiamat. Satu-satunya hadis yang merangkum seluruh ajaran Nabi ﷺ dalam satu majelis.</p>
+    <a class="btn btn-ghost" href="index.html#toc">← Kembali ke Daftar Pertemuan</a>
+    <a class="btn btn-gold" href="#pendahuluan">Mulai Membaca</a>
+    <a class="btn btn-ghost" href="3.html">Pertemuan Berikutnya →</a>
+  </div>
+</header>
+
+<!-- ================= PENDAHULUAN ================= -->
+<section class="block" id="pendahuluan">
+  <div class="container">
+    <h2>Pendahuluan</h2>
+    <p>Hadis Jibril adalah satu-satunya hadis dalam <i>Al-Arba'in An-Nawawiyyah</i> yang diriwayatkan secara <b>marfu'</b> (disandarkan langsung kepada Nabi ﷺ) namun tidak melalui sahabat yang mendengar Nabi bersabda — melainkan melalui sahabat yang <b>menyaksikan percakapan</b> antara Nabi ﷺ dengan seorang laki-laki asing. Laki-laki itu ternyata adalah <b>Malaikat Jibril</b> yang menyamar sebagai manusia untuk mengajarkan agama kepada umat Nabi ﷺ.</p>
+    <p>Imam An-Nawawi menempatkan hadis ini di urutan kedua, tepat setelah hadis niat, karena setelah meluruskan niat (hadis 1), seorang muslim perlu memahami <b>apa yang harus diamalkan</b> — yaitu Islam, Iman, dan Ihsan. Ibnu Hajar Al-'Asqalani menyebut hadis ini sebagai <i>"induk sunnah"</i> (<i>umm as-sunnah</i>), karena di dalamnya terkandung seluruh pokok ajaran Islam secara ringkas dan sistematis.</p>
+    <p>Imam Ahmad bin Hanbal berkata: <i>"Agama Islam berdiri di atas empat hadis: hadis niat, hadis Jibril, hadis 'al-amalu binniyyat', dan hadis 'man ahdatsa fi amrina hadza...'."</i> Bahkan sebagian ulama menyatakan: <i>"Barangsiapa memahami hadis Jibril, ia telah memahami seluruh agama."</i></p>
+    <p>Dalam konteks pendidikan Islam di Indonesia, hadis ini menjadi <b>peta jalan spiritual</b> yang lengkap: dari amal lahiriah (Islam), keyakinan batin (Iman), hingga puncak kesadaran spiritual (Ihsan). Buku ini menguraikan ketiga dimensi tersebut secara komprehensif, dilengkapi sanad, takhrij, perbandingan ulama, dalil Al-Qur'an, studi kasus, dan latihan penerapannya.</p>
+
+    <div class="video">
+      <h4>🎥 Video: Hadis Jibril — Induk Ajaran Islam</h4>
+      <p>Simak kisah lengkap kedatangan Jibril kepada Nabi ﷺ di sebuah majelis, pertanyaan-pertanyaannya, dan sabda Nabi ﷺ di akhir majelis: "Itu adalah Jibril, datang untuk mengajarkan agama kalian."</p>
+      <div class="play">▶️ [Sisipkan tautan/embed video YouTube di sini]</div>
+      <small>Sumber: Youtube / Kanal Kajian Hadis — SMP IT ABI Center</small>
+    </div>
+
+    <div class="box kunci">
+      <h4>🔑 Konsep Kunci</h4>
+      <ul>
+        <li><b>Islam (إسلام):</b> secara bahasa berarti <i>al-istislam</i> (berserah diri) dan <i>as-salm</i> (keselamatan). Secara istilah: <b>menyerahkan diri kepada Allah dengan menjalankan lima rukun Islam.</b></li>
+        <li><b>Iman (إيمان):</b> secara bahasa berarti <i>at-tashdiq</i> (membenarkan). Secara istilah: <b>membenarkan dengan hati, mengucapkan dengan lisan, dan mengamalkan dengan anggota badan.</b></li>
+        <li><b>Ihsan (إحسان):</b> secara bahasa berarti <i>al-itqan</i> (kesempurnaan). Secara istilah: <b>beribadah kepada Allah seakan-akan melihat-Nya; jika tidak mampu, maka yakin bahwa Dia melihatmu.</b></li>
+        <li><b>Kaidah:</b> <i>"Islam adalah amal lahir, Iman adalah keyakinan batin, Ihsan adalah puncak kesadaran spiritual."</i></li>
+      </ul>
+    </div>
+
+    <div class="box kasus">
+      <h4>📖 Studi Kasus 1: Tiga Siswa, Tiga Tingkat Pengamalan</h4>
+      <p>Tiga siswa mengerjakan shalat Dzuhur di masjid sekolah. <b>Siswa A</b> shalat karena diawasi guru (Islam lahiriah). <b>Siswa B</b> shalat karena yakin Allah memerintahkannya dan akan menghisabnya (Iman batiniah). <b>Siswa C</b> shalat dengan khusyuk, seolah-olah ia melihat Allah di hadapannya — atau minimal yakin Allah melihatnya (Ihsan).</p>
+      <p><b>Pembelajaran:</b> Ketiganya sama-sama shalat, namun nilainya berbeda di sisi Allah. Hadis Jibril mengajarkan kita untuk tidak berhenti di Islam lahiriah, tetapi naik ke Iman, dan berusaha mencapai Ihsan.</p>
+    </div>
+
+    <div class="box refleksi">
+      <h4>💭 Refleksi untuk Pendidik & Pelajar Indonesia</h4>
+      <p>Di sekolah, banyak siswa yang rajin shalat, puasa, dan mengaji — namun masih menyontek, bullying, atau durhaka kepada orang tua. Ini tanda pengamalan baru sampai level <b>Islam lahiriah</b>, belum meresap ke <b>Iman</b> dan <b>Ihsan</b>. Hadis Jibril mengajak kita untuk <b>mengevaluasi kedalaman pengamalan</b>: apakah ibadah kita hanya gerakan, atau sudah menjadi kesadaran bahwa Allah selalu melihat? Guru perlu menanamkan bukan hanya "shalat itu wajib", tetapi "Allah melihat shalatmu — lakukanlah dengan sebaik-baiknya."</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 2.1 SANAD & TAKHRIJ ================= -->
+<section class="block" id="sub21">
+  <div class="container">
+    <h2>2.1 Sanad, Takhrij, dan Kedudukan Hadis</h2>
+    <h3>2.1.1 Teks Hadis dan Terjemah</h3>
+    <div class="hadith-card">
+      <p class="ar">عَنْ عُمَرَ رَضِيَ اللهُ عَنْهُ أَيْضًا قَالَ: بَيْنَمَا نَحْنُ جُلُوسٌ عِنْدَ رَسُولِ اللهِ ﷺ ذَاتَ يَوْمٍ، إِذْ طَلَعَ عَلَيْنَا رَجُلٌ شَدِيدُ بَيَاضِ الثِّيَابِ، شَدِيدُ سَوَادِ الشَّعَرِ، لَا يُرَىٰ عَلَيْهِ أَثَرُ السَّفَرِ، وَلَا يَعْرِفُهُ مِنَّا أَحَدٌ، حَتَّىٰ جَلَسَ إِلَى النَّبِيِّ ﷺ فَأَسْنَدَ رُكْبَتَيْهِ إِلَى رُكْبَتَيْهِ، وَوَضَعَ كَفَّيْهِ عَلَى فَخِذَيْهِ، وَقَالَ: «يَا مُحَمَّدُ، أَخْبِرْنِي عَنِ الْإِسْلَامِ». فَقَالَ رَسُولُ اللهِ ﷺ: «الْإِسْلَامُ أَنْ تَشْهَدَ أَنْ لَا إِلَٰهَ إِلَّا اللهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللهِ، وَتُقِيمَ الصَّلَاةَ، وَتُؤْتِيَ الزَّكَاةَ، وَتَصُومَ رَمَضَانَ، وَتَحُجَّ الْبَيْتَ إِنِ اسْتَطَعْتَ إِلَيْهِ سَبِيلًا». قَالَ: «صَدَقْتَ». فَعَجِبْنَا لَهُ، يَسْأَلُهُ وَيُصَدِّقُهُ. قَالَ: «فَأَخْبِرْنِي عَنِ الْإِيمَانِ». قَالَ: «أَنْ تُؤْمِنَ بِاللهِ وَمَلَائِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ وَالْيَوْمِ الْآخِرِ، وَتُؤْمِنَ بِالْقَدَرِ خَيْرِهِ وَشَرِّهِ». قَالَ: «صَدَقْتَ». قَالَ: «فَأَخْبِرْنِي عَنِ الْإِحْسَانِ». قَالَ: «أَنْ تَعْبُدَ اللهَ كَأَنَّكَ تَرَاهُ، فَإِنْ لَمْ تَكُنْ تَرَاهُ فَإِنَّهُ يَرَاكَ». قَالَ: «فَأَخْبِرْنِي عَنِ السَّاعَةِ». قَالَ: «مَا الْمَسْئُولُ عَنْهَا بِأَعْلَمَ مِنَ السَّائِلِ». قَالَ: «فَأَخْبِرْنِي عَنْ أَمَارَاتِهَا». قَالَ: «أَنْ تَلِدَ الْأَمَةُ رَبَّتَهَا، وَأَنْ تَرَى الْحُفَاةَ الْعُرَاةَ الْعَالَةَ رِعَاءَ الشَّاءِ يَتَطَاوَلُونَ فِي الْبُنْيَانِ». ثُمَّ انْطَلَقَ فَلَبِثَ مَلِيًّا، ثُمَّ قَالَ: «يَا عُمَرُ، أَتَدْرِي مَنِ السَّائِلُ؟». قُلْتُ: «اللهُ وَرَسُولُهُ أَعْلَمُ». قَالَ: «فَإِنَّهُ جِبْرِيلُ أَتَاكُمْ يُعَلِّمُكُمْ دِينَكُمْ»</p>
+      <p class="tr">Dari Umar radhiyallahu 'anhu juga, ia berkata: "Ketika kami duduk-duduk di sisi Rasulullah ﷺ pada suatu hari, tiba-tiba muncul seorang laki-laki yang sangat putih pakaiannya, sangat hitam rambutnya, tidak tampak padanya tanda-tanda perjalanan jauh, dan tidak ada seorang pun di antara kami yang mengenalnya. Hingga ia duduk di hadapan Nabi ﷺ, lalu ia sandarkan lututnya pada lutut Nabi ﷺ, letakkan kedua telapak tangannya di atas paha Nabi ﷺ, dan berkata: <i>'Wahai Muhammad, kabarkan kepadaku tentang Islam.'</i> Rasulullah ﷺ menjawab: <i>'Islam adalah engkau bersaksi bahwa tidak ada ilah (sesembahan) yang berhak disembah selain Allah, dan bahwa Muhammad adalah utusan Allah; engkau mendirikan shalat; menunaikan zakat; berpuasa Ramadhan; dan berhaji ke Baitullah jika engkau mampu melakukannya.'</i> Ia berkata: <i>'Engkau benar.'</i> Kami pun heran, ia bertanya lalu membenarkan. Ia berkata lagi: <i>'Kabarkan kepadaku tentang Iman.'</i> Nabi ﷺ menjawab: <i>'Yaitu engkau beriman kepada Allah, malaikat-malaikat-Nya, kitab-kitab-Nya, rasul-rasul-Nya, hari akhir, dan engkau beriman kepada takdir yang baik maupun yang buruk.'</i> Ia berkata: <i>'Engkau benar.'</i> Ia berkata lagi: <i>'Kabarkan kepadaku tentang Ihsan.'</i> Nabi ﷺ menjawab: <i>'Yaitu engkau beribadah kepada Allah seakan-akan engkau melihat-Nya. Jika engkau tidak melihat-Nya, maka sesungguhnya Dia melihatmu.'</i> Ia berkata: <i>'Kabarkan kepadaku tentang hari kiamat.'</i> Nabi ﷺ menjawab: <i>'Orang yang ditanya tentangnya tidak lebih tahu daripada yang bertanya.'</i> Ia berkata: <i>'Kabarkan kepadaku tentang tanda-tandanya.'</i> Nabi ﷺ menjawab: <i>'Yaitu seorang budak perempuan melahirkan tuannya, dan engkau melihat orang-orang telanjang, tidak beralas kaki, miskin, penggembala domba, berlomba-lomba membangun gedung tinggi.'</i> Kemudian ia pergi. Aku diam sejenak, lalu Nabi ﷺ bersabda: <i>'Wahai Umar, tahukah engkau siapa yang bertanya?'</i> Aku menjawab: <i>'Allah dan Rasul-Nya yang lebih tahu.'</i> Nabi ﷺ bersabda: <i>'Sesungguhnya ia adalah Jibril, datang kepada kalian untuk mengajarkan agama kalian.'"</i></p>
+      <p class="src">HR. Muslim no. 8 — dari Umar bin Al-Khattab radhiyallahu 'anhu</p>
+    </div>
+
+    <h3>2.1.2 Rantai Periwayatan (Sanad)</h3>
+    <p>Hadis ini diriwayatkan melalui jalur yang sama dengan hadis niat (Pertemuan 1), yaitu dari <b>Umar bin Al-Khattab</b> radhiyallahu 'anhu. Umar menceritakan peristiwa ini kepada para sahabat di Madinah setelah Nabi ﷺ wafat. Periwayatan lengkapnya:</p>
+    <ol>
+      <li>Rasulullah ﷺ bersabda di majelis bersama sahabat.</li>
+      <li>Umar bin Al-Khattab radhiyallahu 'anhu menyaksikan langsung peristiwa tersebut.</li>
+      <li>'Alqamah bin Waqqash Al-Laitsi mendengar dari Umar.</li>
+      <li>Muhammad bin Ibrahim At-Taimi mendengar dari 'Alqamah.</li>
+      <li>Yahya bin Sa'id Al-Anshari mendengar dari Muhammad bin Ibrahim.</li>
+      <li>Sufyan bin 'Uyainah meriwayatkan dari Yahya, dan dari jalur ini Muslim bin Al-Hajjaj meriwayatkannya dalam Shahih Muslim.</li>
+    </ol>
+    <p>Keunikan hadis ini: meskipun diriwayatkan oleh Umar, ia <b>bukan mendengar Nabi bersabda</b> — melainkan <b>menyaksikan percakapan</b> antara Nabi ﷺ dengan Jibril. Inilah yang membuatnya berbeda dari hadis-hadis marfu' biasa.</p>
+
+    <h3>2.1.3 Tabel Takhrij Hadis</h3>
+    <div class="table-wrap">
+    <table class="cmp">
+      <tr><th>Kitab</th><th>Nomor</th><th>Bab / Keterangan</th></tr>
+      <tr><td>Shahih Muslim</td><td>8</td><td>Kitab Al-Iman, bab "Penjelasan Islam, Iman, dan Ihsan"</td></tr>
+      <tr><td>Sahih Muslim (riwayat lain)</td><td>9-13</td><td>Variasi lafaz dari jalur berbeda</td></tr>
+      <tr><td>Al-Arba'in An-Nawawiyyah</td><td>2</td><td>Hadis kedua — induk ajaran Islam</td></tr>
+      <tr><td>Syarh Arba'in (Ibnu Daqiq al-'Id)</td><td>2</td><td>Syarh lengkap dengan faedah</td></tr>
+      <tr><td>Jami'ul 'Ulum wal Hikam (Ibnu Rajab)</td><td>2</td><td>Syarh mendalam tentang tiga dimensi agama</td></tr>
+    </table>
+    </div>
+
+    <h3>2.1.4 Mengapa Disebut "Induk Sunnah"?</h3>
+    <p>Imam Ibnu Hajar Al-'Asqalani dalam <i>Fathul Bari</i> menjelaskan bahwa hadis Jibril merangkum <b>seluruh ajaran Islam</b> dalam tiga pertanyaan: Islam (syariat lahiriah), Iman (akidah batiniah), dan Ihsan (tasawuf/kesempurnaan spiritual). Tidak ada hadis lain yang merangkum ajaran Islam secara sistematis seperti ini. Oleh karena itu, para ulama menyebutnya <i>"umm as-sunnah"</i> (induk sunnah) dan <i>"asl ad-din"</i> (pondasi agama).</p>
+
+    <div class="box teori">
+      <h4>📚 Referensi Teoretis</h4>
+      <ul>
+        <li>Muslim bin Al-Hajjaj, <i>Shahih Muslim</i>, Kitab Al-Iman, hadis no. 8.</li>
+        <li>Ibnu Rajab Al-Hanbali, <i>Jami'ul 'Ulum wal Hikam</i>, Hadis ke-2.</li>
+        <li>Ibnu Hajar Al-'Asqalani, <i>Fathul Bari</i>, syarh hadis no. 1 & 50.</li>
+        <li>Ibnu Daqiq al-'Id, <i>Syarh al-Arba'in an-Nawawiyyah</i>, Hadis ke-2.</li>
+        <li>An-Nawawi, <i>Riyadh ash-Shalihin</i>, Kitab Al-Iman.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 2.2 MAKNA ================= -->
+<section class="block" id="sub22">
+  <div class="container">
+    <h2>2.2 Kosa Kata dan Makna Kandungan Hadis</h2>
+    <h3>2.2.1 "Islam" — Berserah Diri</h3>
+    <p>Kata <i>Islam</i> berasal dari akar kata <i>aslama-yuslimu-islaman</i> yang berarti <b>berserah diri, tunduk, dan patuh</b>. Secara istilah syar'i, Islam adalah <b>menyerahkan diri kepada Allah dengan menjalankan lima rukun Islam</b>. Nabi ﷺ menyebutkan lima rukun ini secara berurutan: syahadat, shalat, zakat, puasa, dan haji.</p>
+    <p>Perhatikan bahwa Nabi ﷺ menjawab pertanyaan tentang Islam dengan <b>amalan lahiriah</b> — ini menunjukkan bahwa Islam adalah dimensi <b>lahiriah</b> dari agama. Seseorang dianggap muslim jika ia melaksanakan lima rukun ini, meskipun hatinya belum sepenuhnya yakin.</p>
+
+    <h3>2.2.2 "Iman" — Membenarkan dengan Hati</h3>
+    <p>Kata <i>Iman</i> berasal dari akar kata <i>amana-ya'manu-imanan</i> yang berarti <b>membenarkan, percaya, dan merasa aman</b>. Secara istilah, Iman adalah <b>membenarkan dengan hati, mengucapkan dengan lisan, dan mengamalkan dengan anggota badan</b> (menurut jumhur ulama, termasuk Imam Syafi'i dan Ahmad). Sedangkan menurut Imam Abu Hanifah, Iman cukup <b>membenarkan dengan hati</b> — amal adalah buah Iman, bukan bagian dari Iman itu sendiri.</p>
+    <p>Nabi ﷺ menjawab pertanyaan tentang Iman dengan <b>keyakinan batiniah</b> — enam rukun Iman: Allah, malaikat, kitab, rasul, hari akhir, dan takdir. Ini menunjukkan bahwa Iman adalah dimensi <b>batiniah</b> dari agama.</p>
+
+    <h3>2.2.3 "Ihsan" — Kesempurnaan</h3>
+    <p>Kata <i>Ihsan</i> berasal dari akar kata <i>ahsana-yuhsinu-ihsanan</i> yang berarti <b>berbuat baik, menyempurnakan, dan beribadah dengan sebaik-baiknya</b>. Definisi Nabi ﷺ tentang Ihsan adalah: <i>"Engkau beribadah kepada Allah seakan-akan engkau melihat-Nya. Jika engkau tidak melihat-Nya, maka sesungguhnya Dia melihatmu."</i></p>
+    <p>Ini adalah <b>puncak kesadaran spiritual</b> — seorang hamba beribadah bukan karena takut neraka atau ingin surga, tetapi karena <b>cinta dan rasa diawasi oleh Allah</b>. Inilah maqam <i>muraqabah</i> (merasa diawasi Allah) yang menjadi fondasi tasawuf yang benar.</p>
+
+    <h3>2.2.4 Tabel Perbandingan: Islam, Iman, dan Ihsan</h3>
+    <div class="table-wrap">
+    <table class="cmp">
+      <tr><th>Aspek</th><th>Islam</th><th>Iman</th><th>Ihsan</th></tr>
+      <tr><td><b>Dimensi</b></td><td>Lahiriah (amal)</td><td>Batiniah (keyakinan)</td><td>Spiritual (kesadaran)</td></tr>
+      <tr><td><b>Jumlah Rukun</b></td><td>5 (syahadat, shalat, zakat, puasa, haji)</td><td>6 (Allah, malaikat, kitab, rasul, hari akhir, takdir)</td><td>1 (muraqabah)</td></tr>
+      <tr><td><b>Fokus</b></td><td>Apa yang dilakukan</td><td>Apa yang diyakini</td><td>Bagaimana melakukannya</td></tr>
+      <tr><td><b>Contoh</b></td><td>Shalat 5 waktu</td><td>Yakin Allah melihat shalatku</td><td>Shalat dengan khusyuk seolah melihat Allah</td></tr>
+      <tr><td><b>Tingkatan</b></td><td>Dasar (wajib)</td><td>Menengah (sunnah)</td><td>Tertinggi (nafl)</td></tr>
+      <tr><td><b>Hubungan</b></td><td>Jasad agama</td><td>Ruh agama</td><td>Jiwa agama</td></tr>
+    </table>
+    </div>
+
+    <div class="box kasus">
+      <h4>📖 Studi Kasus 2: Tiga Tingkatan Shalat</h4>
+      <p><b>Siswa A (Islam):</b> Shalat karena diwajibkan, takut dihukum jika tidak shalat. Ia shalat dengan terburu-buru, tidak khusyuk, namun tetap sah secara fiqih.</p>
+      <p><b>Siswa B (Iman):</b> Shalat karena yakin Allah memerintahkannya dan akan menghisabnya. Ia shalat dengan lebih tenang, memahami bacaan, dan berusaha memperbaiki kualitas.</p>
+      <p><b>Siswa C (Ihsan):</b> Shalat dengan khusyuk, seolah-olah ia melihat Allah di hadapannya. Ia menangis dalam sujud, merasakan kehadiran Allah, dan shalatnya menjadi kebutuhan, bukan beban.</p>
+      <p><b>Pembelajaran:</b> Ketiganya sama-sama shalat, namun nilainya berbeda. Guru perlu menanamkan bukan hanya "shalat itu wajib" (Islam), tetapi "Allah melihat shalatmu" (Iman), dan "shalatlah seolah engkau melihat Allah" (Ihsan).</p>
+    </div>
+
+    <h3>2.2.5 Dalil Pendukung dari Al-Qur'an</h3>
+    <div class="ayat">
+      <p class="ar">قَالَتِ الْأَعْرَابُ آمَنَّا ۖ قُل لَّمْ تُؤْمِنُوا وَلَٰكِن قُولُوا أَسْلَمْنَا وَلَمَّا يَدْخُلِ الْإِيمَانُ فِي قُلُوبِكُمْ</p>
+      <p class="tr">"Orang-orang Arab Badui itu berkata: 'Kami telah beriman.' Katakanlah: 'Kalian belum beriman, tetapi katakanlah kami telah tunduk (Islam), karena iman belum masuk ke dalam hati kalian.'"</p>
+      <p class="ref">QS. Al-Hujurat [49]: 14 — membedakan Islam (lahiriah) dan Iman (batiniah)</p>
+    </div>
+    <div class="ayat">
+      <p class="ar">إِنَّ اللَّهَ مَعَ الَّذِينَ اتَّقَوا وَّالَّذِينَ هُم مُّحْسِنُونَ</p>
+      <p class="tr">"Sesungguhnya Allah beserta orang-orang yang bertakwa dan orang-orang yang berbuat ihsan."</p>
+      <p class="ref">QS. An-Nahl [16]: 128 — Allah bersama orang-orang yang berbuat ihsan</p>
+    </div>
+    <div class="ayat">
+      <p class="ar">وَأَحْسِنُوا ۛ إِنَّ اللَّهَ يُحِبُّ الْمُحْسِنِينَ</p>
+      <p class="tr">"Dan berbuat baiklah, karena sesungguhnya Allah menyukai orang-orang yang berbuat baik."</p>
+      <p class="ref">QS. Al-Baqarah [2]: 195 — perintah berbuat ihsan dalam segala hal</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 2.3 RUKUN ISLAM & IMAN ================= -->
+<section class="block" id="sub23">
+  <div class="container">
+    <h2>2.3 Rukun Islam dan Rukun Iman</h2>
+    <h3>2.3.1 Lima Rukun Islam</h3>
+    <p>Nabi ﷺ menyebutkan lima rukun Islam secara berurutan:</p>
+    <ol>
+      <li><b>Syahadat (الشهادة):</b> Bersaksi bahwa tidak ada ilah yang berhak disembah selain Allah, dan Muhammad adalah utusan Allah. Ini adalah <b>pintu masuk Islam</b> — tanpanya, amal lain tidak diterima.</li>
+      <li><b>Shalat (الصلاة):</b> Mendirikan shalat lima waktu. Ini adalah <b>pilar agama</b> — tiang pertama yang dihisab di akhirat.</li>
+      <li><b>Zakat (الزكاة):</b> Menunaikan zakat bagi yang mampu. Ini adalah <b>penyuci harta</b> dan wujud kepedulian sosial.</li>
+      <li><b>Puasa Ramadhan (صوم رمضان):</b> Berpuasa di bulan Ramadhan. Ini adalah <b>latihan taqwa</b> dan pengendalian diri.</li>
+      <li><b>Haji ke Baitullah (حج البيت):</b> Berhaji bagi yang mampu. Ini adalah <b>ibadah sekali seumur hidup</b> yang menghapus dosa-dosa sebelumnya.</li>
+    </ol>
+    <p>Perhatikan bahwa Nabi ﷺ menyebutkan <b>"jika engkau mampu"</b> untuk haji — ini menunjukkan bahwa haji wajib hanya bagi yang mampu secara fisik, finansial, dan keamanan perjalanan.</p>
+
+    <h3>2.3.2 Enam Rukun Iman</h3>
+    <p>Nabi ﷺ menyebutkan enam rukun Iman:</p>
+    <ol>
+      <li><b>Iman kepada Allah (الإيمان بالله):</b> Yakin bahwa Allah ada, Esa, tidak beranak dan tidak diperanakkan, tidak ada sekutu bagi-Nya.</li>
+      <li><b>Iman kepada Malaikat (الملائكة):</b> Yakin bahwa Allah menciptakan malaikat dari cahaya, mereka tidak durhaka kepada Allah, dan melaksanakan tugas-tugas tertentu (Jibril menyampaikan wahyu, Mikail mengatur rezeki, Izrail mencabut nyawa, Israfil meniup sangkakala).</li>
+      <li><b>Iman kepada Kitab-kitab (الكتب):</b> Yakin bahwa Allah menurunkan kitab-kitab kepada para rasul (Taurat kepada Musa, Zabur kepada Daud, Injil kepada Isa, Al-Qur'an kepada Muhammad ﷺ).</li>
+      <li><b>Iman kepada Rasul-rasul (الرسل):</b> Yakin bahwa Allah mengutus rasul-rasul untuk menyampaikan wahyu. Jumlahnya 25 yang disebut dalam Al-Qur'an, namun yang wajib diimani adalah semua rasul tanpa kecuali.</li>
+      <li><b>Iman kepada Hari Akhir (اليوم الآخر):</b> Yakin bahwa akan datang hari kiamat, hari kebangkitan, hari hisab, surga, dan neraka.</li>
+      <li><b>Iman kepada Takdir (القدر):</b> Yakin bahwa segala sesuatu terjadi dengan takdir Allah — baik maupun buruk. Ini mencakup empat tingkatan: ilmu Allah, penulisan takdir, kehendak Allah, dan penciptaan Allah.</li>
+    </ol>
+
+    <div class="box kasus">
+      <h4>📖 Studi Kasus 3: Iman kepada Takdir dalam Kehidupan Pelajar</h4>
+      <p>Seorang siswa gagal ujian despite belajar keras. Ia bisa bereaksi dua cara:</p>
+      <p><b>Reaksi A (tidak beriman kepada takdir):</b> "Mengapa aku gagal? Allah tidak adil! Aku sudah belajar keras!" — Ini adalah tanda lemahnya iman kepada takdir.</p>
+      <p><b>Reaksi B (beriman kepada takdir):</b> "Ini adalah takdir Allah. Mungkin ada hikmah yang belum aku ketahui. Aku akan evaluasi cara belajarku, berusaha lebih baik, dan bertawakal kepada Allah." — Ini adalah tanda kuatnya iman kepada takdir.</p>
+      <p><b>Pembelajaran:</b> Iman kepada takdir bukan berarti pasrah tanpa usaha, tetapi <b>berusaha maksimal lalu berserah diri kepada Allah</b>. Inilah yang disebut <i>"tawakal"</i>.</p>
+    </div>
+
+    <div class="box waspada">
+      <h4>⚠️ Kesalahpahaman tentang Takdir</h4>
+      <ul>
+        <li><b>Salah:</b> "Sudah takdir, jadi tidak perlu berusaha." — Ini adalah <i>tasya'um</i> (pesimisme) yang dilarang.</li>
+        <li><b>Benar:</b> "Berusaha maksimal, lalu berserah kepada Allah." — Ini adalah <i>tawakal</i> yang diperintahkan.</li>
+        <li><b>Salah:</b> "Takdir buruk berarti Allah jahat." — Ini adalah <i>sua'uzhan billah</i> (berburuk sangka kepada Allah).</li>
+        <li><b>Benar:</b> "Takdir Allah selalu baik, meskipun kita belum memahami hikmahnya." — Ini adalah <i>husnuzhan billah</i> (berbaik sangka kepada Allah).</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 2.4 HAKIKAT IHSAN ================= -->
+<section class="block" id="sub24">
+  <div class="container">
+    <h2>2.4 Hakikat Ihsan dan Maqam Muraqabah</h2>
+    <h3>2.4.1 Definisi Ihsan</h3>
+    <p>Nabi ﷺ mendefinisikan Ihsan dengan kalimat yang sangat mendalam: <i>"Engkau beribadah kepada Allah seakan-akan engkau melihat-Nya. Jika engkau tidak melihat-Nya, maka sesungguhnya Dia melihatmu."</i></p>
+    <p>Definisi ini mengandung <b>dua tingkatan</b>:</p>
+    <ol>
+      <li><b>Tingkatan tertinggi (musyahadah):</b> Beribadah seakan-akan melihat Allah. Ini adalah maqam para nabi, shiddiqin, dan orang-orang yang dekat dengan Allah. Mereka beribadah dengan penuh cinta dan kerinduan, seolah-olah mereka melihat Allah di hadapan mereka.</li>
+      <li><b>Tingkatan menengah (muraqabah):</b> Jika tidak mampu mencapai tingkatan pertama, maka yakin bahwa Allah melihatmu. Ini adalah maqam yang bisa dicapai oleh setiap muslim — merasa diawasi oleh Allah dalam setiap amal.</li>
+    </ol>
+
+    <h3>2.4.2 Muraqabah: Merasa Diawasi Allah</h3>
+    <p><i>Muraqabah</i> berasal dari kata <i>raqaba</i> yang berarti <b>mengawasi, memperhatikan, dan menjaga</b>. Dalam konteks spiritual, muraqabah adalah <b>merasa diawasi oleh Allah dalam setiap saat</b> — baik dalam amal lahiriah maupun batiniah.</p>
+    <p>Imam Ibnu Rajab menjelaskan bahwa muraqabah adalah <b>pondasi tasawuf yang benar</b>. Tanpa muraqabah, amal bisa terjatuh ke dalam riya' (beramal untuk dilihat manusia) atau ujub (bangga dengan amal sendiri). Dengan muraqabah, amal menjadi ikhlas karena yang dilihat hanyalah Allah.</p>
+
+    <div class="table-wrap">
+    <table class="cmp">
+      <tr><th>Aspek</th><th>Musyahadah (Tingkatan Tertinggi)</th><th>Muraqabah (Tingkatan Menengah)</th></tr>
+      <tr><td><b>Definisi</b></td><td>Seakan-akan melihat Allah</td><td>Yakin Allah melihatmu</td></tr>
+      <tr><td><b>Fokus</b></td><td>Melihat keagungan Allah</td><td>Merasa diawasi Allah</td></tr>
+      <tr><td><b>Contoh</b></td><td>Nabi ﷺ dalam shalat: "Aku melihat Tuhanku"</td><td>Siswa yang tidak menyontek karena yakin Allah melihat</td></tr>
+      <tr><td><b>Pencapaian</b></td><td>Maqam para nabi dan shiddiqin</td><td>Bisa dicapai setiap muslim</td></tr>
+      <tr><td><b>Dalil</b></td><td>QS. Al-Isra': 1 — "Sesungguhnya engkau melihat-Nya"</td><td>QS. Al-'Alaq: 14 — "Tidakkah dia mengetahui bahwa sesungguhnya Allah melihat segala perbuatannya?"</td></tr>
+    </table>
+    </div>
+
+    <h3>2.4.3 Penerapan Ihsan dalam Kehidupan Pelajar</h3>
+    <ul>
+      <li><b>Dalam belajar:</b> Belajar dengan sungguh-sungguh, bukan untuk nilai, tetapi karena Allah memerintahkan menuntut ilmu. Tidak menyontek karena yakin Allah melihat.</li>
+      <li><b>Dalam ibadah:</b> Shalat dengan khusyuk, bukan terburu-buru. Puasa dengan sungguh-sungguh, bukan hanya menahan lapar.</li>
+      <li><b>Dalam pergaulan:</b> Berbuat baik kepada teman, bukan untuk dipuji, tetapi karena Allah menyukai orang yang berbuat ihsan.</li>
+      <li><b>Dalam ujian:</b> Mengerjakan dengan jujur, tidak menyontek, karena yakin Allah melihat setiap jawaban.</li>
+    </ul>
+
+    <div class="box tips">
+      <h4>💡 Tips Mencapai Ihsan</h4>
+      <ul>
+        <li><b>Mulailah dengan muraqabah:</b> Ingat bahwa Allah selalu melihatmu — dalam shalat, belajar, bergaul, bahkan saat sendirian.</li>
+        <li><b>Perbanyak dzikir:</b> Dzikir mengingatkan hati akan kehadiran Allah. Bacalah <i>"Allah ma'i"</i> (Allah bersamaku) setiap saat.</li>
+        <li><b>Evaluasi amal:</b> Setiap malam, evaluasi amal hari ini: apakah aku berbuat ihsan atau hanya sekadar menggugurkan kewajiban?</li>
+        <li><b>Berdoa:</b> Mintalah kepada Allah agar diberikan taufik untuk berbuat ihsan: <i>"Allahumma inni as'aluka ihsanan fi kulli amali"</i> (Ya Allah, aku memohon kepada-Mu ihsan dalam setiap amalku).</li>
+      </ul>
+    </div>
+
+    <div class="video">
+      <h4>🎥 Video: Muraqabah dalam Kehidupan Sehari-hari</h4>
+      <p>Bagaimana menerapkan muraqabah (merasa diawasi Allah) dalam belajar, bergaul, dan beribadah di era digital.</p>
+      <div class="play">▶️ [Sisipkan tautan/embed video YouTube di sini]</div>
+      <small>Sumber: Youtube / Kanal Kajian Hadis — SMP IT ABI Center</small>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 2.5 TANDA KIAMAT ================= -->
+<section class="block" id="sub25">
+  <div class="container">
+    <h2>2.5 Tanda-Tanda Hari Kiamat</h2>
+    <h3>2.5.1 Pertanyaan tentang Hari Kiamat</h3>
+    <p>Setelah bertanya tentang Islam, Iman, dan Ihsan, Jibril bertanya tentang <b>hari kiamat</b>. Nabi ﷺ menjawab: <i>"Orang yang ditanya tentangnya tidak lebih tahu daripada yang bertanya."</i> Ini menunjukkan bahwa <b>ilmu tentang kapan terjadinya kiamat hanya ada pada Allah</b> — tidak ada makhluk yang mengetahuinya, termasuk para nabi dan malaikat.</p>
+    <p>Dalil Al-Qur'an:</p>
+    <div class="ayat">
+      <p class="ar">يَسْأَلُونَكَ عَنِ السَّاعَةِ أَيَّانَ مُرْسَاهَا ۖ قُلْ إِنَّمَا عِلْمُهَا عِندَ رَبِّي ۖ لَا يُجَلِّيهَا لِوَقْتِهَا إِلَّا هُوَ</p>
+      <p class="tr">"Mereka menanyakan kepadamu tentang kiamat: 'Bilakah terjadinya?' Katakanlah: 'Sesungguhnya pengetahuan tentang kiamat itu adalah pada sisi Tuhanku; tidak seorang pun yang dapat menjelaskan waktu kedatangannya selain Dia.'"</p>
+      <p class="ref">QS. Al-A'raf [7]: 187</p>
+    </div>
+
+    <h3>2.5.2 Tanda-Tanda Kecil Kiamat</h3>
+    <p>Meskipun Nabi ﷺ tidak mengetahui <b>kapan</b> kiamat terjadi, beliau mengetahui <b>tanda-tandanya</b>. Dalam hadis Jibril, beliau menyebutkan dua tanda kecil:</p>
+    <ol>
+      <li><b>"Seorang budak perempuan melahirkan tuannya"</b> (<i>an talidal amatu rabbatha</i>): Para ulama menafsirkan ini dengan dua makna:
+        <ul>
+          <li><b>Makna hakiki:</b> Anak durhaka kepada orang tua, sehingga orang tua seperti menjadi budak bagi anaknya.</li>
+          <li><b>Makna majazi:</b> Banyaknya budak yang melahirkan anak dari tuannya (anak haram), atau banyaknya orang yang memperbudak sesama manusia.</li>
+        </ul>
+      </li>
+      <li><b>"Engkau melihat orang-orang telanjang, tidak beralas kaki, miskin, penggembala domba, berlomba-lomba membangun gedung tinggi"</b> (<i>an tara al-hufata al-'urata al-'alata ru'a'a asy-sya'i yatatawaluna fi al-bunyan</i>): Ini adalah tanda <b>perubahan sosial dan ekonomi</b>:
+        <ul>
+          <li>Dulu miskin, kini kaya — namun tetap sombong.</li>
+          <li>Berlomba-lomba membangun gedung tinggi — simbol kesombongan dan persaingan duniawi.</li>
+          <li>Ini sudah terlihat jelas di era modern: gedung-gedung pencakar langit di kota-kota besar.</li>
+        </ul>
+      </li>
+    </ol>
+
+    <h3>2.5.3 Tanda-Tanda Besar Kiamat</h3>
+    <p>Selain tanda kecil, ada <b>tanda-tanda besar</b> yang akan terjadi menjelang kiamat. Nabi ﷺ menyebutkan dalam hadis lain:</p>
+    <ol>
+      <li>Keluarnya <b>Dajjal</b> (Al-Masih Ad-Dajjal) — fitnah terbesar sepanjang sejarah.</li>
+      <li>Turunnya <b>Isa bin Maryam</b> — membunuh Dajjal dan menegakkan keadilan.</li>
+      <li>Keluarnya <b>Ya'juj dan Ma'juj</b> — bangsa perusak yang akan merusak bumi.</li>
+      <li>Terbitnya <b>matahari dari barat</b> — saat itu pintu taubat ditutup.</li>
+      <li>Keluarnya <b>Dabbah</b> (binatang bumi) — berbicara kepada manusia.</li>
+      <li>Tiga <b>gerhana besar</b>: di timur, barat, dan Jazirah Arab.</li>
+      <li>Asap yang menutupi bumi selama 40 hari.</li>
+      <li>Api yang keluar dari Yaman, menggiring manusia ke tempat berkumpul.</li>
+    </ol>
+
+    <div class="box kasus">
+      <h4>📖 Studi Kasus 4: Tanda Kiamat di Era Modern</h4>
+      <p>Nabi ﷺ bersabda: <i>"Engkau melihat orang-orang telanjang, tidak beralas kaki, miskin, penggembala domba, berlomba-lomba membangun gedung tinggi."</i></p>
+      <p><b>Fakta modern:</b> Negara-negara Teluk yang dulu miskin (penggembala domba), kini berlomba-lomba membangun gedung pencakar langit tertinggi di dunia (Burj Khalifa di Dubai, Kingdom Tower di Arab Saudi). Ini adalah <b>penggenapan tanda kiamat</b> yang disebutkan Nabi ﷺ 1400 tahun yang lalu.</p>
+      <p><b>Pembelajaran:</b> Hadis ini bukan untuk menakut-nakuti, tetapi untuk <b>mengingatkan agar tidak sombong</b>. Kemajuan teknologi dan ekonomi harus disertai dengan kerendahan hati dan ketaatan kepada Allah.</p>
+    </div>
+
+    <div class="box refleksi">
+      <h4>💭 Refleksi: Apa yang Harus Kita Lakukan?</h4>
+      <p>Mengetahui tanda-tanda kiamat bukan untuk spekulasi "kapan kiamat terjadi", tetapi untuk <b>mempersiapkan diri</b>:</p>
+      <ul>
+        <li><b>Perbanyak amal saleh:</b> Karena kita tidak tahu kapan kiamat terjadi, perbanyaklah amal saleh setiap hari.</li>
+        <li><b>Bertaubat:</b> Karena pintu taubat akan ditutup saat matahari terbit dari barat, bertaubatlah selagi masih ada waktu.</li>
+        <li><b>Tidak sombong:</b> Meskipun kaya dan berkuasa, tetap rendah hati — karena semua akan hancur.</li>
+        <li><b>Berdoa:</b> Mintalah kepada Allah agar diberikan kematian yang husnul khatimah: <i>"Allahumma inni as'aluka husnal khatimah"</i>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= KESIMPULAN ================= -->
+<section class="block" id="kesimpulan">
+  <div class="container">
+    <h2>Kesimpulan</h2>
+    <p>Hadis Jibril adalah <b>induk ajaran Islam</b> yang merangkum seluruh agama dalam tiga pertanyaan: Islam (lima rukun), Iman (enam rukun), dan Ihsan (muraqabah). Hadis ini juga menyebutkan tanda-tanda hari kiamat sebagai pengingat agar manusia mempersiapkan diri.</p>
+    <p>Islam adalah <b>dimensi lahiriah</b> — apa yang dilakukan. Iman adalah <b>dimensi batiniah</b> — apa yang diyakini. Ihsan adalah <b>dimensi spiritual</b> — bagaimana melakukannya dengan kesadaran penuh akan kehadiran Allah. Ketiganya saling melengkapi: Islam tanpa Iman adalah kosong, Iman tanpa Ihsan adalah dangkal.</p>
+    <p>Bagi pelajar dan pendidik, hadis ini adalah <b>peta jalan spiritual</b> yang lengkap: mulai dari mengamalkan lima rukun Islam, memperkuat enam rukun Iman, hingga berusaha mencapai Ihsan dalam setiap amal. Tanda-tanda kiamat yang disebutkan Nabi ﷺ sudah terlihat di era modern — ini adalah pengingat agar kita tidak sombong dan terus mempersiapkan diri untuk akhirat.</p>
+    <p>Sebagai penutup, mari kita renungkan sabda Nabi ﷺ di akhir hadis: <i>"Itu adalah Jibril, datang kepada kalian untuk mengajarkan agama kalian."</i> Semoga setiap pertemuan dalam buku ini menjadi bagian dari pengajaran Jibril yang terus mengalir kepada kita.</p>
+  </div>
+</section>
+
+<!-- ================= DAFTAR PUSTAKA ================= -->
+<section class="block" style="border-bottom:none">
+  <div class="container">
+    <h2>📚 Daftar Pustaka</h2>
+    <ol>
+      <li>Muslim bin Al-Hajjaj. <i>Shahih Muslim</i>. Beirut: Dar Ihya' at-Turats al-'Arabi, hadis no. 8.</li>
+      <li>Ibnu Rajab Al-Hanbali. <i>Jami'ul 'Ulum wal Hikam</i>. Kairo: Dar as-Salam, Hadis ke-2.</li>
+      <li>Ibnu Hajar Al-'Asqalani. <i>Fathul Bari Syarh Shahih al-Bukhari</i>. Beirut: Dar al-Ma'rifah.</li>
+      <li>Ibnu Daqiq al-'Id. <i>Syarh al-Arba'in an-Nawawiyyah</i>. Riyadh: Dar as-Salam, Hadis ke-2.</li>
+      <li>An-Nawawi. <i>Riyadh ash-Shalihin</i>. Beirut: Dar Ibn Katsir, Kitab Al-Iman.</li>
+      <li>An-Nawawi. <i>42 Hadis Pilihan (Terj.)</i>. Jakarta: Darul Haq.</li>
+      <li>Ibnu al-Qayyim. <i>Madarij as-Salikin</i>. Kairo: Dar al-Hadits, bab Muraqabah.</li>
+      <li>Al-Ghazali. <i>Ihya' 'Ulumiddin</i>. Beirut: Dar al-Ma'rifah, Kitab Riyaḍah an-Nafs.</li>
+      <li>Kementerian Agama RI. <i>Al-Qur'an dan Terjemahnya</i> (QS. Al-Hujurat: 14; An-Nahl: 128; Al-Baqarah: 195; Al-A'raf: 187).</li>
+      <li>As-Suyuthi. <i>Al-Jami' ash-Shaghir</i>. Beirut: Dar al-Fikr.</li>
+    </ol>
+    <div class="nav-foot">
+      <a href="index.html#toc">← Kembali ke Daftar Pertemuan</a>
+      <a href="#top">↑ Ke Atas</a>
+      <a href="3.html">Pertemuan 3: Rukun Islam →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= UJI FORMATIF ================= -->
+<section class="uji" id="uji">
+  <div class="container">
+    <div class="uji-head">
+      <h2>📋 Uji Formatif 2 — Islam, Iman, dan Ihsan</h2>
+      <p>Bagian A: 10 PG (skor 10/soal) • Bagian B: 5 Essay (skor 20/soal) • Materi: Hadis Jibril, rukun Islam & Iman, Ihsan, tanda kiamat</p>
+      <p style="font-size:.8rem">Jawaban terkirim otomatis ke email penulis via formSubmit.co</p>
+    </div>
+
+    <div class="uji-card">
+      <form id="formUji" novalidate>
+        <!-- formSubmit -->
+        <input type="hidden" name="_subject" id="fSubject" value="📚 Hasil Uji Formatif 2 – Hadis Arba'in">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="Pertemuan" value="2 – Islam, Iman, dan Ihsan (Hadis ke-2)">
+
+        <div class="tabs">
+          <div class="tab">📝 Bagian A<br>Pilihan Ganda • 100 poin</div>
+          <div class="tab">✍️ Bagian B<br>Essay • 100 poin</div>
+          <div class="tab">📚 Materi<br>Hadis Jibril, rukun, Ihsan, kiamat</div>
+        </div>
+
+        <div class="warn" id="wGlobal">⚠️ Mohon lengkapi semua data dan jawaban terlebih dahulu!</div>
+
+        <!-- DATA -->
+        <fieldset>
+          <legend>👤 Data Peserta Uji</legend>
+          <div class="grid2">
+            <label class="f">Nama Lengkap <span>*</span><input type="text" name="Nama Lengkap" id="dNama" required></label>
+            <label class="f">Email (untuk balasan) <span>*</span><input type="email" name="Email" id="dEmail" required></label>
+            <label class="f">Asal Sekolah / Instansi <span>*</span><input type="text" name="Asal Sekolah/Instansi" id="dAsal" required></label>
+            <label class="f">Peran <span>*</span>
+              <select name="Peran" id="dPeran" required>
+                <option value="">— Pilih Peran —</option>
+                <option>Siswa SMP IT</option>
+                <option>Santri</option>
+                <option>Guru / Pendidik</option>
+                <option>Pegiat Kajian</option>
+                <option>Umum</option>
+              </select>
+            </label>
+            <label class="f">Kelas / Rombongan Belajar<input type="text" name="Kelas/Rombel" id="dKelas"></label>
+            <label class="f">Tanggal Uji <span>*</span><input type="date" name="Tanggal Uji" id="dTgl" required></label>
+          </div>
+        </fieldset>
+
+        <!-- PG -->
+        <fieldset>
+          <legend>📋 Bagian A — Pilihan Ganda</legend>
+          <div class="warn" id="wPG">⚠️ Mohon jawab semua 10 soal pilihan ganda terlebih dahulu!</div>
+          <div id="pgWrap"></div>
+        </fieldset>
+
+        <!-- ESSAY -->
+        <fieldset>
+          <legend>✍️ Bagian B — Essay</legend>
+          <div class="warn" id="wES">⚠️ Mohon isi semua 5 soal essay!</div>
+          <div id="esWrap"></div>
+        </fieldset>
+
+        <div class="btns">
+          <button type="submit" class="b-send">✉️ KIRIM JAWABAN & LIHAT HASIL</button>
+          <button type="button" class="b-alt" id="btnPdf">📥 UNDUH PDF LENGKAP</button>
+          <button type="button" class="b-alt" id="btnSkor">📊 UNDUH SKOR SAJA</button>
+          <button type="button" class="b-alt" id="btnEmail">✉️ KIRIM RINGKASAN KE PENULIS</button>
+          <button type="button" class="b-reset" id="btnReset">🔄 MULAI ULANG</button>
+        </div>
+
+        <div class="result" id="result">
+          <div class="big" id="rBig">0</div>
+          <div class="line" id="rLine">Bagian A (PG): 0/100 | Bagian B (Essay): dinilai manual oleh penulis</div>
+          <div class="note">Bagian essay akan dikoreksi oleh penulis dan hasilnya dikirim ke email Anda.</div>
+          <div class="status" id="rStatus"></div>
+        </div>
+        <p class="foot-note">Terkirim ke: <span id="emailShow"></span> via formSubmit.co • Pertama kali kirim, silakan klik tautan aktivasi yang dikirim ke email penulis.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer style="background:#072a1f;color:#9fc7b2;text-align:center;padding:26px 22px;font-size:.82rem">
+  © 2026 Ayu Annisa, S.Pd, Gr — SMP IT ABI Center • <a href="index.html" style="color:#e6c65a">Kembali ke Beranda Buku</a>
+</footer>
+
+<script>
+/* ============================================================
+   ⚙️ KONFIGURASI — EDIT DI SINI SAJA
+   ============================================================ */
+const EMAIL_TUJUAN = "ayuannisa2700@gmail.com";
+const ENDPOINT = "https://formsubmit.co/ajax/" + EMAIL_TUJUAN;
+
+/* ---- SOAL PILIHAN GANDA (kunci di property 'k') ---- */
+const PG = [
+ {q:"Siapa sahabat yang meriwayatkan Hadis Jibril (hadis kedua Arba'in)?", o:["Abu Hurairah radhiyallahu 'anhu","Umar bin Al-Khattab radhiyallahu 'anhu","Ali bin Abi Thalib radhiyallahu 'anhu","Anas bin Malik radhiyallahu 'anhu"], k:1},
+ {q:"Di kitab mana Hadis Jibril diriwayatkan sebagai hadis no. 8?", o:["Shahih Al-Bukhari","Shahih Muslim","Sunan Abu Dawud","Sunan At-Tirmidzi"], k:1},
+ {q:"Berapa jumlah rukun Islam yang disebutkan dalam Hadis Jibril?", o:["3","4","5","6"], k:2},
+ {q:"Berapa jumlah rukun Iman yang disebutkan dalam Hadis Jibril?", o:["4","5","6","7"], k:2},
+ {q:"Apa definisi Ihsan menurut Hadis Jibril?", o:["Berpuasa di bulan Ramadhan","Beribadah kepada Allah seakan-akan melihat-Nya","Menunaikan zakat","Berhaji ke Baitullah"], k:1},
+ {q:"Siapa yang bertanya kepada Nabi ﷺ dalam Hadis Jibril?", o:["Seorang sahabat","Seorang laki-laki asing (Jibril)","Seorang Yahudi","Seorang Nasrani"], k:1},
+ {q:"Apa tanda kecil kiamat yang disebutkan dalam Hadis Jibril?", o:["Terbit matahari dari barat","Seorang budak melahirkan tuannya","Keluarnya Dajjal","Turunnya Isa bin Maryam"], k:1},
+ {q:"Apa sabda Nabi ﷺ di akhir Hadis Jibril?", o:["Itu adalah Mikail","Itu adalah Jibril, datang untuk mengajarkan agama kalian","Itu adalah Israfil","Itu adalah Izrail"], k:1},
+ {q:"Rukun Islam yang pertama adalah...", o:["Shalat","Zakat","Syahadat","Puasa"], k:2},
+ {q:"Apa makna 'muraqabah' dalam konteks Ihsan?", o:["Berpuasa sunnah","Merasa diawasi Allah","Berzakat","Berhaji"], k:1}
+];
+
+/* ---- SOAL ESSAY ---- */
+const ES = [
+ "Jelaskan Hadis Jibril secara lengkap! Mengapa para ulama menyebutnya sebagai 'induk sunnah' (umm as-sunnah)?",
+ "Bandingkan dan kontraskan tiga dimensi agama: Islam, Iman, dan Ihsan! Berikan contoh konkret untuk masing-masing dimensi!",
+ "Analisis hubungan antara rukun Islam dan rukun Iman! Mengapa keduanya harus berjalan bersama?",
+ "Jelaskan hakikat Ihsan dan maqam muraqabah! Bagaimana penerapannya dalam kehidupan pelajar sehari-hari?",
+ "Sebutkan tanda-tanda kecil kiamat yang disebutkan dalam Hadis Jibril! Bagaimana relevansinya dengan kondisi dunia modern saat ini?"
+];
+
+/* ============================================================ */
+const $ = s => document.querySelector(s);
+const pgWrap = $("#pgWrap"), esWrap = $("#esWrap");
+
+PG.forEach((item,i)=>{
+  let opts = item.o.map((op,j)=>`<label class="opt"><input type="radio" name="q${i+1}" value="${j}"> ${String.fromCharCode(97+j)}. ${op}</label>`).join("");
+  pgWrap.insertAdjacentHTML("beforeend", `<div class="q"><p>${i+1}. ${item.q}</p>${opts}</div>`);
+});
+ES.forEach((q,i)=>{
+  esWrap.insertAdjacentHTML("beforeend", `<div class="q"><p>${i+1}. ${q}</p><textarea name="Essay ${i+1}" placeholder="Tulis jawaban Anda di sini..."></textarea></div>`);
+});
+
+$("#emailShow").textContent = EMAIL_TUJUAN;
+$("#dTgl").valueAsDate = new Date();
+
+function hitungSkor(){
+  let s=0; PG.forEach((it,i)=>{ const v=document.querySelector(`input[name="q${i+1}"]:checked`); if(v && +v.value===it.k) s+=10; }); return s;
+}
+function dataLengkap(){
+  return $("#dNama").value.trim() && $("#dEmail").value.trim() && $("#dAsal").value.trim() && $("#dPeran").value && $("#dTgl").value;
+}
+function pgLengkap(){ return PG.every((_,i)=>document.querySelector(`input[name="q${i+1}"]:checked`)); }
+function esLengkap(){ return [...esWrap.querySelectorAll("textarea")].every(t=>t.value.trim().length>0); }
+
+function kumpulkan(){
+  const f = new FormData();
+  const add=(k,v)=>f.append(k,v);
+  add("_subject", `📚 Uji Formatif 2 – Hadis Arba'in | ${$("#dNama").value.trim()}`);
+  add("_template","table"); add("_captcha","false");
+  add("Pertemuan","2 – Islam, Iman, dan Ihsan (Hadis ke-2)");
+  add("Nama Lengkap", $("#dNama").value.trim());
+  add("Email", $("#dEmail").value.trim());
+  add("Asal Sekolah/Instansi", $("#dAsal").value.trim());
+  add("Peran", $("#dPeran").value);
+  add("Kelas/Rombel", $("#dKelas").value.trim() || "-");
+  add("Tanggal Uji", $("#dTgl").value);
+  add("Skor PG (Otomatis)", hitungSkor() + "/100");
+  PG.forEach((it,i)=>{
+    const v=document.querySelector(`input[name="q${i+1}"]:checked`);
+    add(`A${i+1}. ${it.q}`, v ? it.o[+v.value] : "-");
+  });
+  ES.forEach((q,i)=> add(`B${i+1}. ${q}`, esWrap.querySelectorAll("textarea")[i].value.trim()));
+  return f;
+}
+
+async function kirim(f, pesan){
+  const st = $("#rStatus"); st.className="status"; st.textContent="⏳ "+pesan;
+  try{
+    const res = await fetch(ENDPOINT,{method:"POST",headers:{Accept:"application/json"},body:f});
+    if(!res.ok) throw 0;
+    st.className="status ok"; st.textContent="✅ Jawaban berhasil dikirim ke email penulis.";
+    return true;
+  }catch(e){
+    st.className="status err"; st.textContent="❌ Gagal terkirim (kemungkinan belum diaktivasi). Silakan coba lagi atau hubungi penulis: "+EMAIL_TUJUAN;
+    return false;
+  }
+}
+
+$("#formUji").addEventListener("submit", async e=>{
+  e.preventDefault();
+  $("#wGlobal").classList.remove("show"); $("#wPG").classList.remove("show"); $("#wES").classList.remove("show");
+  if(!dataLengkap()){ $("#wGlobal").classList.add("show"); $("#wGlobal").scrollIntoView({behavior:"smooth",block:"center"}); return; }
+  if(!pgLengkap()){ $("#wPG").classList.add("show"); $("#wPG").scrollIntoView({behavior:"smooth",block:"center"}); return; }
+  if(!esLengkap()){ $("#wES").classList.add("show"); $("#wES").scrollIntoView({behavior:"smooth",block:"center"}); return; }
+
+  const skor = hitungSkor();
+  $("#result").classList.add("show");
+  $("#rBig").textContent = skor;
+  $("#rLine").textContent = `Bagian A (PG): ${skor}/100 | Bagian B (Essay): dinilai manual oleh penulis`;
+  await kirim(kumpulkan(), "Mengirim jawaban...");
+  $("#result").scrollIntoView({behavior:"smooth",block:"center"});
+});
+
+$("#btnEmail").addEventListener("click", async ()=>{
+  if(!dataLengkap()){ $("#wGlobal").classList.add("show"); return; }
+  await kirim(kumpulkan(), "Mengirim ringkasan ke penulis...");
+});
+
+$("#btnReset").addEventListener("click", ()=>{
+  $("#formUji").reset(); $("#dTgl").valueAsDate = new Date();
+  $("#result").classList.remove("show");
+  document.querySelectorAll(".warn").forEach(w=>w.classList.remove("show"));
+});
+
+$("#btnSkor").addEventListener("click", ()=>{
+  const skor = hitungSkor();
+  const txt = `HASIL UJI FORMATIF 2 – HADIS ARBA'IN\nIslam, Iman, dan Ihsan (Hadis Jibril)\n${"=".repeat(40)}\nNama: ${$("#dNama").value}\nAsal: ${$("#dAsal").value}\nTanggal: ${$("#dTgl").value}\nSkor PG: ${skor}/100\nEssay: dinilai manual oleh penulis\nPenulis: Ayu Annisa, S.Pd, Gr – SMP IT ABI Center`;
+  unduh("skor-uji-formatif-2.txt", txt, "text/plain");
+});
+
+$("#btnPdf").addEventListener("click", ()=>{
+  const skor = hitungSkor();
+  let html = `<h1>Uji Formatif 2 – Islam, Iman, dan Ihsan</h1><p><b>Hadis ke-2 Arba'in (Hadis Jibril) • Ayu Annisa, S.Pd, Gr • SMP IT ABI Center</b></p>
+  <p>Nama: <b>${$("#dNama").value||"-"}</b> • Email: ${$("#dEmail").value||"-"} • Asal: ${$("#dAsal").value||"-"} • Peran: ${$("#dPeran").value||"-"} • Kelas: ${$("#dKelas").value||"-"} • Tanggal: ${$("#dTgl").value||"-"}</p>
+  <h2>Bagian A – Pilihan Ganda (Skor: ${skor}/100)</h2><ol>`;
+  PG.forEach((it,i)=>{
+    const v=document.querySelector(`input[name="q${i+1}"]:checked`);
+    const benar = v && +v.value===it.k;
+    html += `<li>${it.q}<br><i>Jawaban: ${v?it.o[+v.value]:"-"}</i> — ${benar?"✅ Benar":"❌ Belum benar"}</li>`;
+  });
+  html += "</ol><h2>Bagian B – Essay (dinilai manual oleh penulis)</h2><ol>";
+  ES.forEach((q,i)=>{ html += `<li><b>${q}</b><br><pre style="white-space:pre-wrap">${esWrap.querySelectorAll("textarea")[i].value||"-"}</pre></li>`; });
+  html += "</ol><p style='margin-top:20px'><b>Daftar Pustaka:</b> Shahih Muslim (8), Jami'ul 'Ulum wal Hikam, Fathul Bari, Syarh Arba'in Ibnu Daqiq al-'Id, Riyadh ash-Shalihin.</p>";
+  const w = window.open("","_blank");
+  w.document.write(`<html><head><title>Uji Formatif 2</title><style>body{font-family:Arial;padding:40px;max-width:800px;margin:auto;line-height:1.6}h1{color:#0b3d2e}h2{color:#14663f;border-bottom:2px solid #c9a227;padding-bottom:4px}pre{font-family:Arial}</style></head><body>${html}<script>window.onload=()=>window.print()<\/script></body></html>`);
+  w.document.close();
+});
+
+function unduh(nama, isi, tipe){
+  const a=document.createElement("a");
+  a.href=URL.createObjectURL(new Blob([isi],{type:tipe}));
+  a.download=nama; a.click();
+}
+</script>
+</body>
+</html>
